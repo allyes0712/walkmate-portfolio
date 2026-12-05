@@ -6,7 +6,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-/** Material 3 typography aligned with docs/Design.md; Android font scaling remains enabled. */
+/** Material 3 typography with Android font scaling enabled. */
 fun appTypography(fontFamily: FontFamily): Typography = Typography(
     displayLarge = textStyle(fontFamily, FontWeight.Black, 28.8f, 36f, -0.3f),
     displayMedium = textStyle(fontFamily, FontWeight.Black, 25.2f, 32.4f, -0.2f),

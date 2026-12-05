@@ -4,7 +4,7 @@
 
 | 경험을 알려주는 대화 | 나중에 그 경험을 활용한 답변 |
 | --- | --- |
-| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](docs/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](docs/screens/05-temperature-matched-outfit.png) |
+| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) |
 
 ## 한 대화에서 기록과 기억을 쓰는 과정
 

@@ -48,7 +48,7 @@ SFT용 표현도 정확한 이동, 근사 이동, 달력 구간, 현재까지의
 | 출처와 함께 저장 | Room의 `atomic_claims`에 사실별로 한 행을 만들고 `sourceMessageId`로 원래 발화에 연결합니다. 연결된 산책·음악이 있으면 해당 ID도 보존합니다. 유형과 긍정·부정 평가를 별도 필드로 저장하므로, 한 번의 긍정적 경험과 지속적인 선호를 구별할 수 있습니다. | [저장 스키마](../Android/app/src/main/java/com/example/chatagent/feature/memory/data/db/AtomicClaimEntity.java) · [저장 트랜잭션](../Android/app/src/main/java/com/example/chatagent/feature/memory/data/AiMemoryRepository.kt) |
 | 다음 대화에 사용 | 저장한 사실을 주제에 연결하고 사실 간 대체·충돌 관계를 반영해 후보를 구성합니다. 현재 질문과 관련된 기억을 골라 최종 답변 프롬프트에 넣습니다. | [주제 분류](../Android/app/src/main/java/com/example/chatagent/feature/memory/classification/MemoryTopicClassifier.kt) · [후보 구성](../Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [검색과 프롬프트 주입](../Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt) |
 
-**실기기에서 놓친 사례.** 합성 산책 대화 S3에서 사용자는 “이제는 혼자 가랑비에 천천히 걸을 때 작은 우산보다 얇은 우비를 더 좋아해”라고 말했습니다. 모델은 우비 선호를 `preference`로 추출했지만, 다음 분류 단계에서 주제가 하나도 배정되지 않아 예전 우산 선호와 대체 관계를 만들지 못했습니다. 기본 검색은 두 기억을 모두 답변 프롬프트에 넣었고 캐릭터는 우산을 골랐습니다. 이 실험은 추출부터 답변까지 추적했고, DB 쓰기는 측정 범위에서 제외했습니다. 관계를 올바르게 부여했을 때의 효과는 별도 실험에서 확인했습니다. [S3 입력·모델 출력·답변 원문](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/report.html) · [시나리오별 집계](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/summary.json) · [관계 표시 전후 비교](#선호가-바뀌었을-때)
+**실기기에서 놓친 사례.** 합성 산책 대화 S3에서 사용자는 “이제는 혼자 가랑비에 천천히 걸을 때 작은 우산보다 얇은 우비를 더 좋아해”라고 말했습니다. 모델은 우비 선호를 `preference`로 추출했지만, 다음 분류 단계에서 주제가 하나도 배정되지 않아 예전 우산 선호와 대체 관계를 만들지 못했습니다. 기본 검색은 두 기억을 모두 답변 프롬프트에 넣었고 캐릭터는 우산을 골랐습니다. 이 실험은 추출부터 답변까지 추적했고, DB 쓰기는 측정 범위에서 제외했습니다. 관계를 올바르게 부여했을 때의 효과는 별도 실험에서 확인했습니다. [S3 발화와 추출·분류 결과](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/graph.json) · [검색 후보와 답변 원문](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/raw.json) · [시나리오별 집계](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/summary.json) · [관계 표시 전후 비교](#선호가-바뀌었을-때)
 
 ## 기억 검색 임계값 고르기
 
@@ -67,7 +67,7 @@ SFT용 표현도 정확한 이동, 근사 이동, 달력 구간, 현재까지의
 
 새 정보가 더 최신인 상황과 두 정보의 근거 시각이 같은 상황을 나눴습니다. 최근 시각에서는 최신 선호를 선택하는지, 같은 시각에 상충하면 어느 쪽인지 중립적으로 확인하는지를 판독했습니다. 합성 선호 네 쌍과 시각 조건 두 개에서 기기 모델이 기대 관계를 생성한 경우는 7/8이었습니다. 나머지 한 경우에는 사전 지정 관계를 사용해 관계가 올바르게 주어졌을 때의 효과도 측정했습니다.
 
-기본 검색에서 예전 선호의 주입은 4/4에서 0/4로 줄었지만 최신 선호로 답한 횟수는 1/4에 머물렀습니다. 근거 시각이 같은 충돌에서 중립적으로 확인하거나 답을 유보한 경우는 1/4에서 3/4로 늘었습니다. 각 조건의 생성 답변은 한 번씩 측정했습니다. 내려받은 HTML 보고서에는 시나리오별 입력, 검색 후보, 답변 원문, 판독 근거가 함께 있습니다. [HTML 보고서](memory/relations/report.html) · [답변 판독 원자료](memory/relations/review.json)
+기본 검색에서 예전 선호의 주입은 4/4에서 0/4로 줄었지만 최신 선호로 답한 횟수는 1/4에 머물렀습니다. 근거 시각이 같은 충돌에서 중립적으로 확인하거나 답을 유보한 경우는 1/4에서 3/4로 늘었습니다. 각 조건의 생성 답변은 한 번씩 측정했습니다. [시나리오별 검색 후보와 답변 원문](../Android/artifacts/memory-retrieval-eval/walk-profile/explicit-relations/raw.json) · [답변 판독 원자료](memory/relations/review.json)
 
 ## 사진을 다시 보는 비용
 

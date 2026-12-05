@@ -4,7 +4,7 @@
 
 1. **File → Open**에서 `settings.gradle.kts`가 있는 이 `Android/` 디렉터리를 선택합니다. SDK Manager에서 Android SDK Platform 37과 Build Tools 37.0.0을 설치하고 Gradle JDK는 21을 사용합니다. 프로젝트의 Gradle Wrapper로 동기화합니다.
 2. 실행 구성 **app**을 선택하고 Android 7.0(API 24) 이상 ARM64 기기 또는 하드웨어 그래픽 가속을 사용하는 x86_64 Android 에뮬레이터에서 **Run**을 누릅니다. 첫 실행에서는 **나중에 다운로드**로 온보딩을 진행할 수 있습니다. 3D 홈은 Filament를 사용하므로 AVD 그래픽은 **Hardware**로 설정하세요.
-3. **로컬 AI 대화**는 온보딩에서 지원 모델을 다운로드하거나 앱의 모델 관리에서 호환되는 대화용 GGUF를 불러옵니다. 임베딩 검색은 임베딩용 모델, 사진 대화는 호환되는 비전 모델과 mmproj GGUF까지 지정합니다. 시간 해석용 LinearSVC와 네이티브 추론 런타임은 저장소에 포함됩니다. [AI 모듈](modules/ai-engine/README.md) · [사진 대화](docs/multimodal.md)
+3. **로컬 AI 대화**는 온보딩에서 지원 모델을 다운로드하거나 앱의 모델 관리에서 호환되는 대화용 GGUF를 불러옵니다. 임베딩 검색은 임베딩용 모델, 사진 대화는 호환되는 비전 모델과 mmproj GGUF까지 지정합니다. 시간 해석용 LinearSVC와 네이티브 추론 런타임은 저장소에 포함됩니다. [AI 모듈](modules/ai-engine/README.md) · [사진 대화 구현](app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt)
 4. **날씨·지도·친구 공유**를 사용할 때는 자신의 `local.properties`에 필요한 키만 추가합니다. 기상청은 `kma.authKey`, Kakao Maps는 `kakao.nativeAppKey`, Google Maps는 `maps.apiKey`를 읽습니다. 실시간 카카오 지도는 ARM64 기기와 등록한 앱 키가 필요합니다. 산책 공유 서버 실행과 주소 설정은 [서버 안내](server/README.md)를 참고하세요. [Gradle 설정](app/build.gradle.kts)
 
 터미널에서는 이 폴더에서 실행합니다. Windows는 `gradlew.bat`, macOS·Linux는 `./gradlew`를 사용합니다.

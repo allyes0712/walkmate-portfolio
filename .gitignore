@@ -20,3 +20,13 @@ AI/prompt_lab/results/*
 !AI/prompt_lab/results/temp_resolver_prompt_test_v3.jsonl
 !AI/prompt_lab/results/temp_resolver_prompt_test_v3.summary.csv
 .last_generation_path
+
+# Development reports and local visualization exports
+/Android/docs/
+/Android/artifacts/**/*.html
+/Android/artifacts/**/findings.txt
+/Android/artifacts/**/protocol.txt
+/AI/memory/**/*.html
+/AI/prompt_lab/results/**/report.md
+/Android/visualizations/**/*.html
+!/Android/visualizations/**/template.html

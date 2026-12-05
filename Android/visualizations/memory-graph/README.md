@@ -7,6 +7,7 @@
 프로젝트 루트에서 다음을 실행합니다.
 
 ```bash
+python3 -X utf8 visualizations/memory-graph/build.py
 python3 visualizations/memory-graph/serve.py
 ```
 
