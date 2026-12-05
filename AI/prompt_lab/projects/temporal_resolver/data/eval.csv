@@ -1,0 +1,20 @@
+id,date_evidence,time_evidence,expected_scope,expected_direction,expected_amount,expected_unit,expected_mode,expected_approximate,notes
+1,3일 전,,point,-1,3,day,offset,false,명시적 수량 과거
+2,이틀 전에,,point,-1,2,day,offset,false,한국어 수량 표현
+3,며칠 전에,,point,-1,,day,offset,true,수량 불명확 amount=null
+4,,몇시간 전에,point,-1,,hour,offset,true,시간 수량 불명확
+5,,아까,,,,,,,recency-only lexical parser 대상
+6,지난주,,span,-1,1,week,calendar,false,이전 달력 주
+7,일주일 전,,point,-1,1,week,offset,false,현재 기준 1주 이전
+8,최근 일주일,,span,-1,1,week,window,false,현재까지 이어지는 1주 구간
+9,이번달,,span,0,0,month,calendar,false,현재 달력 달
+10,다음달,,span,1,1,month,calendar,false,다음 달력 달
+11,두 달 전,,point,-1,2,month,offset,false,달 단위 offset
+12,3일쯤 전,,point,-1,3,day,offset,true,명시적 근사 표현
+13,,지난 3시간,span,-1,3,hour,window,false,최근 3시간 구간
+14,어제,저녁에,span,-1,1,day,calendar,false,저녁은 별도 lexical parser 처리
+15,,저녁에,,,,,,,daypart-only resolver 출력 대상 아님
+16,어제,,span,-1,1,day,calendar,false,이전 달력 하루
+17,그저께,,span,-1,2,day,calendar,false,이전 달력 하루
+18,오늘,,span,0,0,day,calendar,false,현재 달력 하루
+19,내일,,span,1,1,day,calendar,false,다음 달력 하루

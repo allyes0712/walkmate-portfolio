@@ -1,0 +1,136 @@
+project:
+  name: temporal_resolver
+  version: 1
+
+provider:
+  type: ollama
+  base_url: http://localhost:11434
+
+models:
+  eval:
+    - qwen3:1.7b
+    - gemma4:e2b
+    - gemma4:31b
+
+prompt:
+  path: prompt.json
+
+data:
+  path: data/eval.csv
+  format: csv
+
+input:
+  fields:
+    - date_evidence
+    - time_evidence
+
+output:
+  schema:
+    type: object
+    required:
+      - temporal_conditions
+    fields:
+      temporal_conditions:
+        type: array
+        items:
+          type: object
+          required:
+            - evidence
+            - scope
+            - direction
+            - amount
+            - unit
+            - mode
+            - approximate
+          fields:
+            evidence:
+              type: string
+            scope:
+              type: enum
+              values:
+                - point
+                - span
+                - recurring
+                - null
+            direction:
+              type: enum
+              values:
+                - -1
+                - 0
+                - 1
+                - null
+            amount:
+              type: integer
+              nullable: true
+            unit:
+              type: enum
+              values:
+                - minute
+                - hour
+                - day
+                - week
+                - month
+                - year
+                - null
+            mode:
+              type: enum
+              values:
+                - offset
+                - calendar
+                - window
+                - null
+            approximate:
+              type: boolean
+
+evaluation:
+  enabled: true
+  fields:
+    - path: temporal_conditions[0].scope
+      expected_column: expected_scope
+    - path: temporal_conditions[0].direction
+      expected_column: expected_direction
+    - path: temporal_conditions[0].amount
+      expected_column: expected_amount
+    - path: temporal_conditions[0].unit
+      expected_column: expected_unit
+    - path: temporal_conditions[0].mode
+      expected_column: expected_mode
+    - path: temporal_conditions[0].approximate
+      expected_column: expected_approximate
+  metrics:
+    - valid_json
+    - schema_valid
+    - field_accuracy
+    - full_exact
+
+runner:
+  format: json
+  think: false
+  timeout_seconds: 300
+  options:
+    temperature: 0
+    seed: 42
+    num_predict: 128
+
+results:
+  root: ../../results
+
+generation:
+  enabled: true
+  plugin: temporal
+  pilot_size: 400
+  full_size: 8000
+  candidates_per_structure: 3
+  teacher_model: gemma4:31b
+  output_dir: ../../temporal_sft/data
+  buckets:
+    exact_offset: 0.25
+    approximate_offset: 0.20
+    calendar: 0.20
+    window: 0.20
+    hard_negative: 0.10
+    minimal_pair: 0.05
+  split:
+    train: 0.8
+    validation: 0.1
+    test: 0.1

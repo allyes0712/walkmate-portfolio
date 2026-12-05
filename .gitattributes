@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the bytes identified by the benchmark's SHA-256 manifest.
+AI/memory/results/*-raw.json -text

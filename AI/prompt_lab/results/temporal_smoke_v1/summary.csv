@@ -1,0 +1,4 @@
+﻿model,rows,valid_json,schema_valid,field_accuracy,full_exact,avg_latency_seconds,avg_tokens_per_second
+qwen3:1.7b,10,0,0,0,0,,
+gemma4:e2b,10,1.0,1.0,0.95,0.9,2.9943,243.374
+gemma4:31b,10,1.0,1.0,1.0,1.0,8.3926,22.959

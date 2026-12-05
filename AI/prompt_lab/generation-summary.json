@@ -1,0 +1,19 @@
+{
+  "run": "20260910_043026",
+  "accepted_rows": 8000,
+  "unique_expression_strings": 386,
+  "accepted_by_bucket": {
+    "exact_offset": 2000,
+    "approximate_offset": 1600,
+    "calendar": 1600,
+    "window": 1600,
+    "hard_negative": 800,
+    "minimal_pair": 400
+  },
+  "rejected_rows": 26,
+  "split_rows": {
+    "train": 7714,
+    "validation": 286,
+    "test": 0
+  }
+}

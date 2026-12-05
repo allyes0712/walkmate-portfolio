@@ -1,0 +1,15 @@
+{
+  "run_id": "20260910_005827",
+  "timestamp": "2026-09-09T15:58:27.561380+00:00",
+  "project": "temporal_resolver",
+  "project_version": 1,
+  "config_fingerprint": "ddaeec340ba7faa1e46a",
+  "prompt_fingerprint": "1c62faa1909771f86519",
+  "models": [
+    "qwen3:1.7b",
+    "gemma4:e2b",
+    "gemma4:31b"
+  ],
+  "git_commit": "c80180b785a24cb7a90427d2fe3ceeec24a397b0",
+  "git_dirty": true
+}
