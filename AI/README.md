@@ -5,6 +5,7 @@
 | 질문 | 비교와 판단 | 코드와 근거 |
 | --- | --- | --- |
 | 시간 해석에 생성 모델이 필요할까? | 처음에는 LLM에 미해석 단서를 보내 JSON을 생성했습니다. 합성 47문항에서 LinearSVC가 47개, KLUE RoBERTa-small이 46개를 맞혔고 CPU 단건 중앙값은 각각 0.35ms와 8.88ms였습니다. 앱은 수량 정규화를 포함한 LinearSVC를 사용합니다. | [실험 결과와 해석](#시간-해석을-llm에서-linearsvc로-전환) · [모델 전환 호출부](../Android/app/src/main/java/com/example/chatagent/feature/chat/retrieval/query/QueryInterpretationCoordinator.kt) |
+| 대화에서 드러난 사용자의 선호를 어떻게 저장할까? | 한 발화를 독립된 사실로 나누고, 지속적인 취향과 한 번의 행동을 구분합니다. 선호를 표현한 원문과 출처 메시지를 기억에 함께 남깁니다. | [저장 예시와 실기기 결과](#대화에서-드러난-사용자의-선호를-어떻게-저장할까) · [Room 저장 코드](../Android/app/src/main/java/com/example/chatagent/feature/memory/data/AiMemoryRepository.kt) |
 | 기억과 질문이 얼마나 비슷해야 답변에 넣을까? | 작은 합성 평가셋에서 기본 검색의 임계값을 높이면 정답 없는 질문의 오검색은 줄지만 정답 기억도 일부 빠졌습니다. 앱 기본값 0.4를 유지했습니다. | [선택 규칙](memory/frozen_thresholds.py) · [기기 측정 코드](../Android/app/src/androidTest/java/com/example/chatagent/feature/chat/MemoryRetrievalBenchmarkTest.kt) · [앱 검색 정책](../Android/app/src/main/java/com/example/chatagent/feature/memory/profile/RelevantProfileSelector.kt) |
 | 사용자의 선호가 바뀌면 옛 기억을 어떻게 다룰까? | 같은 두 문장과 질문에서 관계 표시만 바꿔 이전 기억 주입 여부와 최신 선호로 답했는지를 따로 집계했습니다. | [관계 판정 프롬프트](../Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_l3_relations.md) · [실험 코드](../Android/app/src/androidTest/java/com/example/chatagent/feature/chat/WalkExplicitRelations.kt) · [답변 판독](memory/relations/review.json) |
 | 사진 설명을 저장해 두면 후속 질문도 처리할 수 있을까? | 사진 한 장에서 설명에 빠진 이마 무늬를 텍스트 경로가 두 번 모두 놓쳤습니다. 앱은 시각적 후속 질문에서 원본을 다시 참조할 수 있도록 설계했습니다. | [벤치마크](../Android/app/src/androidTest/java/com/example/chatagent/platform/ai/runtime/PhotoContextBenchmark.kt) · [사진 대화](../Android/app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt) · [전환 테스트](../Android/app/src/test/java/com/example/chatagent/feature/chat/PhotoContextRouterTest.kt) |
@@ -36,6 +37,18 @@ CPU 수치는 모델을 준비한 뒤 30개 입력을 3회씩 단건 처리한 9
 E2B는 별도 어휘 처리 대상으로 둔 ‘아까’에 시간 조건을 생성했습니다. Qwen 요청은 HTTP 404로 실패했습니다. 평가기는 스키마와 첫 번째 조건의 지정 필드 6개를 비교합니다. 작은 스모크 테스트의 결과이므로 모델 전체의 한국어 이해 성능으로 일반화하기 어렵습니다. [문항별 오류](prompt_lab/results/temporal_smoke_v1/errors.csv) · [실제 E2B 출력](prompt_lab/results/temporal_smoke_v1/gemma4_e2b.jsonl)
 
 SFT용 표현도 정확한 이동, 근사 이동, 달력 구간, 현재까지의 구간, 시간 검색에서 제외할 표현, 최소 대립쌍으로 나눠 생성했습니다. 해당 실행의 채택 행은 8,000개, 고유 표현은 386개였고 최종 test 분할은 0행이었습니다. 이 기록이 뒷받침하는 범위는 데이터 생성과 검증입니다. [생성기](prompt_lab/temporal_sft/build_dataset.py) · [실제 생성 집계](prompt_lab/generation-summary.json)
+
+## 대화에서 드러난 사용자의 선호를 어떻게 저장할까?
+
+“소시지 좋아해서 사먹음”에는 다음 추천에 쓸 취향과 그날 있었던 일이 함께 들어 있습니다. 추출 프롬프트는 이 발화를 **“소시지를 좋아한다”**(`preference`)와 **“소시지를 사서 먹었다”**(`none`)로 나누도록 합니다. “요즘 몸이 안 좋아서 산책이 힘들다”처럼 당분간 이어지는 상태는 `current`로 둡니다. 그래서 “샀다”는 사실만으로 취향을 추정하지 않고, 사용자가 어떤 표현으로 선호를 밝혔는지 되짚을 수 있습니다. [추출 기준과 예시](../Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md)
+
+| 단계 | 앱에서 하는 일 | 확인할 자료 |
+| --- | --- | --- |
+| 발화에서 추출 | 모델이 기억마다 짧은 사실(`expression`), 원문 근거(`reason`), 주제(`topic`), 유형(`profile_type`)을 반환합니다. 파서는 사실·근거·주제 중 하나라도 비어 있으면 그 항목을 건너뜁니다. 모델이 `none`을 반환해도 “내가 좋아하는”처럼 명시적인 표현을 복구하는 경우를 테스트합니다. | [응답 파서](../Android/app/src/main/java/com/example/chatagent/feature/memory/extraction/AtomicClaimExtraction.kt) · [선호 보존·복구 테스트](../Android/app/src/test/java/com/example/chatagent/feature/chat/QwenAtomicClaimExtractorTest.kt) |
+| 출처와 함께 저장 | Room의 `atomic_claims`에 사실별로 한 행을 만들고 `sourceMessageId`로 원래 발화에 연결합니다. 연결된 산책·음악이 있으면 해당 ID도 보존합니다. 유형과 긍정·부정 평가를 별도 필드로 저장하므로, 한 번의 긍정적 경험과 지속적인 선호를 구별할 수 있습니다. | [저장 스키마](../Android/app/src/main/java/com/example/chatagent/feature/memory/data/db/AtomicClaimEntity.java) · [저장 트랜잭션](../Android/app/src/main/java/com/example/chatagent/feature/memory/data/AiMemoryRepository.kt) |
+| 다음 대화에 사용 | 저장한 사실을 주제에 연결하고 사실 간 대체·충돌 관계를 반영해 후보를 구성합니다. 현재 질문과 관련된 기억을 골라 최종 답변 프롬프트에 넣습니다. | [주제 분류](../Android/app/src/main/java/com/example/chatagent/feature/memory/classification/MemoryTopicClassifier.kt) · [후보 구성](../Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [검색과 프롬프트 주입](../Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt) |
+
+**실기기에서 놓친 사례.** 합성 산책 대화 S3에서 사용자는 “이제는 혼자 가랑비에 천천히 걸을 때 작은 우산보다 얇은 우비를 더 좋아해”라고 말했습니다. 모델은 우비 선호를 `preference`로 추출했지만, 다음 분류 단계에서 주제가 하나도 배정되지 않아 예전 우산 선호와 대체 관계를 만들지 못했습니다. 기본 검색은 두 기억을 모두 답변 프롬프트에 넣었고 캐릭터는 우산을 골랐습니다. 이 실험은 추출부터 답변까지 추적했고, DB 쓰기는 측정 범위에서 제외했습니다. 관계를 올바르게 부여했을 때의 효과는 별도 실험에서 확인했습니다. [S3 입력·모델 출력·답변 원문](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/report.html) · [시나리오별 집계](../Android/artifacts/memory-retrieval-eval/walk-profile/updates/summary.json) · [관계 표시 전후 비교](#선호가-바뀌었을-때)
 
 ## 기억 검색 임계값 고르기
 
