@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/modules/*/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local model archives (multi-GB; not source assets).
+/local-models/
+
+# Private local device database backups and classification audits.
+/local-backups/
+/recovery/
+
+# Kotlin compiler sessions and Python bytecode are regenerated locally.
+/.kotlin/
+__pycache__/
+*.pyc

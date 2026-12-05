@@ -1,0 +1,22 @@
+{
+  "app/build/outputs/apk/debug/app-debug.apk": {
+    "bytes": 222623029,
+    "sha256": "e4c2731c1965429dcb473cb087d3fce7915dae554a318ccdbd4347a1ae5e9d80"
+  },
+  "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": {
+    "bytes": 1598386,
+    "sha256": "c5a63157052235592f81814232484ba29e3871af15958cf009384cfeb104a6f9"
+  },
+  "app/src/main/java/com/example/chatagent/feature/memory/profile/RelevantProfileSelector.kt": {
+    "bytes": 7884,
+    "sha256": "0df1e4873081cf5eb7681abce891a95cf84bec23d35a9d07794fcc49a175d19b"
+  },
+  "app/src/main/java/com/example/chatagent/feature/memory/retrieval/HierarchySearchPolicy.kt": {
+    "bytes": 1749,
+    "sha256": "a4de531ac47b0013123758b6f462045876e710ab9fc903fc81f16eafc9d678ed"
+  },
+  "modules/ai-engine/libs/llamacpp-fixed.aar": {
+    "bytes": 25612051,
+    "sha256": "1a538d73791f19d9ea3dae7fbc2ac6147f6eeff927cb2be606aa34f8cb1a5672"
+  }
+}

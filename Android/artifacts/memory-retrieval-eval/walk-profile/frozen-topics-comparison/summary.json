@@ -1,0 +1,49 @@
+{
+  "8/FLAT": {
+    "first": 7,
+    "returned": 7,
+    "empty": 0,
+    "action": 7
+  },
+  "8/CONDITIONAL_HIERARCHY": {
+    "first": 7,
+    "returned": 7,
+    "empty": 0,
+    "action": 8
+  },
+  "8/L2_INDEX": {
+    "first": 5,
+    "returned": 5,
+    "empty": 0,
+    "action": 7
+  },
+  "40/FLAT": {
+    "first": 8,
+    "returned": 11,
+    "empty": 0,
+    "action": 8
+  },
+  "40/CONDITIONAL_HIERARCHY": {
+    "first": 8,
+    "returned": 12,
+    "empty": 0,
+    "action": 11
+  },
+  "40/L2_INDEX": {
+    "first": 4,
+    "returned": 4,
+    "empty": 0,
+    "action": 8
+  },
+  "8/stages": {
+    "multiple": 10,
+    "unavailable": 5,
+    "outsideTopic": 2,
+    "returned": 5
+  },
+  "40/stages": {
+    "multiple": 6,
+    "outsideTopic": 8,
+    "returned": 4
+  }
+}

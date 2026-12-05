@@ -1,0 +1,3186 @@
+[
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "swimming_other",
+      "drawing_main",
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "swimming_other",
+      "drawing_main",
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "swimming_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "swimming_unclassified",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "swimming_unclassified",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "swimming_main",
+      "swimming_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "camping_unclassified",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "camping_unclassified",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main",
+      "camping_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "swimming_unclassified",
+      "swimming_main",
+      "swimming_second"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "swimming_main",
+      "swimming_second",
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "drawing_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second",
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second",
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_unclassified",
+      "swimming_unclassified",
+      "gardening_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_unclassified",
+      "swimming_unclassified",
+      "gardening_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main",
+      "drawing_other",
+      "drawing_second"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "gardening_main",
+      "drawing_main",
+      "swimming_other"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "gardening_main",
+      "drawing_main",
+      "swimming_other"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "gardening_other",
+      "gardening_main",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "gardening_other",
+      "gardening_main",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "gardening_other",
+      "gardening_main",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "gardening_other",
+      "gardening_main",
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second",
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second",
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "gardening_unclassified",
+      "swimming_unclassified",
+      "camping_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "gardening_unclassified",
+      "swimming_unclassified",
+      "camping_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main",
+      "gardening_second",
+      "gardening_other"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main",
+      "gardening_second",
+      "gardening_other"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "gardening_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [
+      "gardening_other",
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "swimming_other",
+      "drawing_main",
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "swimming_other",
+      "drawing_main",
+      "swimming_main"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "swimming_second",
+      "swimming_main",
+      "swimming_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "swimming_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "camping_other",
+      "camping_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "camping_second",
+      "camping_main",
+      "camping_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "camping_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "camping_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "camping_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "camping_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "drawing_other",
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second",
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second",
+      "drawing_main",
+      "drawing_other"
+    ],
+    "hits": 2,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.6666666666666666,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "drawing_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "drawing_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "drawing_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "drawing_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_direct",
+    "category": "direct",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_paraphrase",
+    "category": "paraphrase",
+    "positive": true,
+    "selected": [
+      "gardening_main",
+      "gardening_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "gardening_other"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [
+      "gardening_other"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_subject",
+    "category": "subject",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_followup",
+    "category": "followup",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_multi",
+    "category": "multi",
+    "positive": true,
+    "selected": [
+      "gardening_second"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "gardening_unclassified",
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [
+      "gardening_unclassified",
+      "swimming_unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_unclassified",
+    "category": "unclassified",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_missing_attribute",
+    "category": "missing_attribute",
+    "positive": false,
+    "selected": [
+      "gardening_main"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "gardening_unrelated",
+    "category": "unrelated",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  }
+]

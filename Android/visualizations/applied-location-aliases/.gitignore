@@ -1,0 +1,6 @@
+# Derived artifacts include precise personal route and address data.
+/alias-data.json
+/index.html
+/preview*.png
+/basemap.geojson
+/__pycache__/

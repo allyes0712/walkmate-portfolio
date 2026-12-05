@@ -1,0 +1,9 @@
+{
+  "devRawSha256": "fbf029784790855d024512b2e21f59d0d4335ac2bf301a13243e5bf311bd2437",
+  "thresholds": {
+    "CONDITIONAL_HIERARCHY": 0.6,
+    "FLAT": 0.6,
+    "L2_INDEX": 0.6
+  },
+  "rule": "Recall loss <= .02 vs .4; minimize negative FPR; maximize returned precision; lower threshold tie-break"
+}

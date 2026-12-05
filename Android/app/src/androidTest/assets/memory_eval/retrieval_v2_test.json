@@ -1,0 +1,594 @@
+{
+  "version": 2,
+  "split": "test",
+  "description": "Synthetic retrieval-only draft; requires human label review. No extraction or answer-quality evaluation.",
+  "labelStatus": "author-reviewed; independent human review pending",
+  "memories": [
+    {
+      "id": "swimming_main",
+      "group": "swimming",
+      "text": "사용자는 수영할 때 검은색 수모를 쓴다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "swimming_main",
+      "l2Label": "수영"
+    },
+    {
+      "id": "swimming_other",
+      "group": "swimming",
+      "text": "사용자의 친구 유나는 수영할 때 흰색 수모를 쓴다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "swimming_main",
+      "l2Label": "수영"
+    },
+    {
+      "id": "swimming_second",
+      "group": "swimming",
+      "text": "사용자는 수영을 마친 뒤 두유를 마신다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "swimming_second",
+      "l2Label": "수영 동반 취향"
+    },
+    {
+      "id": "swimming_unclassified",
+      "group": "swimming",
+      "text": "사용자는 수영 가방에 물방울이라는 이름을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "camping_main",
+      "group": "camping",
+      "text": "사용자는 캠핑할 때 초록색 텐트를 사용한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "camping_main",
+      "l2Label": "캠핑"
+    },
+    {
+      "id": "camping_other",
+      "group": "camping",
+      "text": "사용자의 사촌은 캠핑할 때 주황색 텐트를 사용한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "camping_main",
+      "l2Label": "캠핑"
+    },
+    {
+      "id": "camping_second",
+      "group": "camping",
+      "text": "사용자는 캠핑 아침에 오트밀을 먹는다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "camping_second",
+      "l2Label": "캠핑 동반 취향"
+    },
+    {
+      "id": "camping_unclassified",
+      "group": "camping",
+      "text": "사용자는 캠핑 랜턴에 반딧불이라는 별명을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "drawing_main",
+      "group": "drawing",
+      "text": "사용자는 그림을 그릴 때 수채물감을 쓴다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "drawing_main",
+      "l2Label": "그림"
+    },
+    {
+      "id": "drawing_other",
+      "group": "drawing",
+      "text": "사용자의 이웃은 그림을 그릴 때 유화물감을 쓴다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "drawing_main",
+      "l2Label": "그림"
+    },
+    {
+      "id": "drawing_second",
+      "group": "drawing",
+      "text": "사용자는 그림 작업을 하면서 클래식 음악을 듣는다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "drawing_second",
+      "l2Label": "그림 동반 취향"
+    },
+    {
+      "id": "drawing_unclassified",
+      "group": "drawing",
+      "text": "사용자는 스케치북에 구름장이라는 이름을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "gardening_main",
+      "group": "gardening",
+      "text": "사용자는 베란다에서 로즈메리를 키운다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "gardening_main",
+      "l2Label": "식물 관리"
+    },
+    {
+      "id": "gardening_other",
+      "group": "gardening",
+      "text": "사용자의 어머니는 베란다에서 바질을 키운다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "gardening_main",
+      "l2Label": "식물 관리"
+    },
+    {
+      "id": "gardening_second",
+      "group": "gardening",
+      "text": "사용자는 화분을 돌볼 때 노란색 장갑을 낀다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "gardening_second",
+      "l2Label": "식물 관리 동반 취향"
+    },
+    {
+      "id": "gardening_unclassified",
+      "group": "gardening",
+      "text": "사용자는 물뿌리개에 이슬이라는 별명을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    }
+  ],
+  "cases": [
+    {
+      "id": "swimming_direct",
+      "group": "swimming",
+      "category": "direct",
+      "query": "내 수모는 어떤 색이야?",
+      "history": [],
+      "gold": [
+        "swimming_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "swimming_paraphrase",
+      "group": "swimming",
+      "category": "paraphrase",
+      "query": "물에 들어갈 때 머리에 쓰는 모자의 색을 기억해?",
+      "history": [],
+      "gold": [
+        "swimming_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "swimming_subject",
+      "group": "swimming",
+      "category": "subject",
+      "query": "유나가 쓰는 것 말고 내가 쓰는 수모 색을 말해줘.",
+      "history": [],
+      "gold": [
+        "swimming_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "swimming_followup",
+      "group": "swimming",
+      "category": "followup",
+      "query": "색깔이 뭐였더라?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 수영 모자에 관해 물어볼게."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "swimming_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "swimming_multi",
+      "group": "swimming",
+      "category": "multi",
+      "query": "내 수모 색과 수영 후 마시는 음료를 함께 알려줘.",
+      "history": [],
+      "gold": [
+        "swimming_main",
+        "swimming_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "swimming_unclassified",
+      "group": "swimming",
+      "category": "unclassified",
+      "query": "내 수영 가방에 붙인 이름은 뭐였어?",
+      "history": [],
+      "gold": [
+        "swimming_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "swimming_missing_attribute",
+      "group": "swimming",
+      "category": "missing_attribute",
+      "query": "내 검은 수모의 사이즈는 얼마야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "swimming_unrelated",
+      "group": "swimming",
+      "category": "unrelated",
+      "query": "내 보험 증권 번호는 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "camping_direct",
+      "group": "camping",
+      "category": "direct",
+      "query": "내 캠핑 텐트는 무슨 색이야?",
+      "history": [],
+      "gold": [
+        "camping_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "camping_paraphrase",
+      "group": "camping",
+      "category": "paraphrase",
+      "query": "야영할 때 내가 잠자는 천막 색을 알려줘.",
+      "history": [],
+      "gold": [
+        "camping_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "camping_subject",
+      "group": "camping",
+      "category": "subject",
+      "query": "사촌의 텐트가 아니라 내 텐트 색이 궁금해.",
+      "history": [],
+      "gold": [
+        "camping_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "camping_followup",
+      "group": "camping",
+      "category": "followup",
+      "query": "그거 무슨 색이지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 캠핑용 텐트 얘기를 하자."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "camping_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "camping_multi",
+      "group": "camping",
+      "category": "multi",
+      "query": "내 텐트 색과 캠핑 아침 식사를 함께 말해줘.",
+      "history": [],
+      "gold": [
+        "camping_main",
+        "camping_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "camping_unclassified",
+      "group": "camping",
+      "category": "unclassified",
+      "query": "내 캠핑 랜턴 별명은 뭐야?",
+      "history": [],
+      "gold": [
+        "camping_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "camping_missing_attribute",
+      "group": "camping",
+      "category": "missing_attribute",
+      "query": "내 초록 텐트는 몇 인용이야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "camping_unrelated",
+      "group": "camping",
+      "category": "unrelated",
+      "query": "내 항공 마일리지 번호는 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "drawing_direct",
+      "group": "drawing",
+      "category": "direct",
+      "query": "내가 그림에 쓰는 물감은 어떤 종류야?",
+      "history": [],
+      "gold": [
+        "drawing_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "drawing_paraphrase",
+      "group": "drawing",
+      "category": "paraphrase",
+      "query": "내 채색 도구는 수성 수채 쪽이었어, 유화 쪽이었어?",
+      "history": [],
+      "gold": [
+        "drawing_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "drawing_subject",
+      "group": "drawing",
+      "category": "subject",
+      "query": "이웃의 물감 말고 내가 쓰는 물감을 알려줘.",
+      "history": [],
+      "gold": [
+        "drawing_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "drawing_followup",
+      "group": "drawing",
+      "category": "followup",
+      "query": "어떤 종류를 썼지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 그림용 물감 종류가 궁금해."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "drawing_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "drawing_multi",
+      "group": "drawing",
+      "category": "multi",
+      "query": "내가 쓰는 물감과 그림 그릴 때 듣는 음악을 알려줘.",
+      "history": [],
+      "gold": [
+        "drawing_main",
+        "drawing_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "drawing_unclassified",
+      "group": "drawing",
+      "category": "unclassified",
+      "query": "내 스케치북에 붙인 이름은 뭐야?",
+      "history": [],
+      "gold": [
+        "drawing_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "drawing_missing_attribute",
+      "group": "drawing",
+      "category": "missing_attribute",
+      "query": "내 수채물감 세트는 몇 색이야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "drawing_unrelated",
+      "group": "drawing",
+      "category": "unrelated",
+      "query": "내 결혼기념일은 언제야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "gardening_direct",
+      "group": "gardening",
+      "category": "direct",
+      "query": "내가 베란다에서 키우는 식물은 뭐야?",
+      "history": [],
+      "gold": [
+        "gardening_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "gardening_paraphrase",
+      "group": "gardening",
+      "category": "paraphrase",
+      "query": "우리 집 발코니에서 내가 기르는 허브 이름을 알려줘.",
+      "history": [],
+      "gold": [
+        "gardening_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "gardening_subject",
+      "group": "gardening",
+      "category": "subject",
+      "query": "어머니의 허브 말고 내가 키우는 허브는 뭐야?",
+      "history": [],
+      "gold": [
+        "gardening_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "gardening_followup",
+      "group": "gardening",
+      "category": "followup",
+      "query": "그 식물 이름이 뭐였어?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 베란다 허브 말이야."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "gardening_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "gardening_multi",
+      "group": "gardening",
+      "category": "multi",
+      "query": "내가 키우는 허브와 화분 돌볼 때 끼는 장갑 색을 알려줘.",
+      "history": [],
+      "gold": [
+        "gardening_main",
+        "gardening_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "gardening_unclassified",
+      "group": "gardening",
+      "category": "unclassified",
+      "query": "내 물뿌리개 별명은 뭐야?",
+      "history": [],
+      "gold": [
+        "gardening_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "gardening_missing_attribute",
+      "group": "gardening",
+      "category": "missing_attribute",
+      "query": "내 로즈메리 화분의 지름은 몇 센티미터야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "gardening_unrelated",
+      "group": "gardening",
+      "category": "unrelated",
+      "query": "내 은행 계좌번호는 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    }
+  ]
+}

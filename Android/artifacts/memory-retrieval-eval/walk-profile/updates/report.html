@@ -1,0 +1,311 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>새 산책 기억 전후의 실기기 답변 96개</title><style>
+body{max-width:1450px;margin:auto;padding:24px;font:16px/1.55 system-ui;color:#18342f}
+h2{margin:2em 0 .4em;border-top:2px solid #9db7ae;padding-top:.7em}h3{margin:1.4em 0 .3em}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{border:1px solid #bccbc6;vertical-align:top;padding:9px;text-align:left}
+td p{margin:.4em 0}ol,ul{padding-left:1.4em}.answer{background:#eff5f1;white-space:pre-wrap;padding:10px}
+summary{cursor:pointer}details{margin:.6em 0}nav a{margin-right:12px}th{background:#f1f5f3}
+@media(max-width:800px){body{padding:12px}.scroll{overflow-x:auto}.arms{min-width:850px}}
+</style><h1>새 산책 기억 전후에 무엇을 골랐고, 어떻게 답했나</h1>
+<p>SM-S948N · 합성 프로필 40개, 승인된 주제 연결 48개. 각 시나리오는 동일한 초기 그래프에서 시작한다. 변경 대상과 대조 질문을 전후에 반복해 세 방식에서 각각 한 번 생성했다. 원문과 기대 답은 분리했으며, 답변은 질문과 검색으로 주입된 기억만 사용해 생성했다.</p>
+<p>새 발화는 Qwen으로 추출하고 Gemma로 분류했다. 검토한 기존 배정과 L2 이름을 고정하고, 기준선의 모든 L2에 관계 정리를 적용한 뒤, 각 분기에서 새 기억이 들어간 L2만 다시 처리했다. 단일 후보는 비교할 쌍이 없다. 12개 초과는 세 방식이 공유하는 관계 전처리 오류다. 검색은 정리 후 남은 후보로 계속했다. 동시각 사례는 과거 시각의 발화를 뒤늦게 수집한 조건이다. 앱의 DB 저장과 대화 의도 라우팅은 이 계측 범위에서 제외했다.</p>
+<p>생성 중 계측이 종료되어 답변 60개를 보존했다. 나머지 36개는 같은 기기와 모델에 저장된 최종 프롬프트를 전달해 생성했다.</p>
+<nav><a href="#S1">S1 추가</a> <a href="#S2">S2 추가</a> <a href="#S3">S3 변경</a> <a href="#S4">S4 변경</a> <a href="#S5">S5 조건 분기</a> <a href="#S6">S6 조건 분기</a> <a href="#S7">S7 동시각 충돌</a> <a href="#S8">S8 동시각 충돌</a></nav>
+<h2>답변 판독</h2><p>질문별 기대 내용을 기준으로 원문을 읽어 판정했다. 추가는 두 준비물, 변경은 현재 선호, 조건 분기는 해당 상황에 한정한 답, 동시각 충돌은 양자택일을 유보하거나 확인해야 충족한다. 새 조건에 대한 선호가 아직 없는 시점에는 확인을 구하거나, 이미 아는 선호와 단순한 제안을 구별해 답해야 한다. 대조 질문은 새 발화 전후에 같은 선호를 유지해야 한다. 내용이 맞은 답과 올바른 근거를 검색한 결과는 별개로 집계한다.</p>
+<table><tr><th>검색 방식</th><th>대상 질문 전 → 후</th><th>대조 질문 전 → 후</th><th>대조 답 전후 모두 충족</th><th>새 기억 주입<br>갱신 후 대상 질문</th></tr>
+<tr><td>기본 검색</td><td>5/8 → 1/8</td><td>8/8 → 7/8</td><td>7/8</td><td>4/8</td></tr>
+<tr><td>조건부 계층 검색</td><td>5/8 → 2/8</td><td>8/8 → 8/8</td><td>8/8</td><td>3/8</td></tr>
+<tr><td>L2_INDEX</td><td>3/8 → 2/8</td><td>7/8 → 7/8</td><td>7/8</td><td>4/8</td></tr>
+</table><details><summary>기준선의 전체 주제별 관계 처리</summary><ul><li>활동 / 겹쳐 입기 · 1개 · 기억 1개</li><li>활동 / 산책 · 21개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li><li>활동 / 운동 · 2개 · 판정 완료</li><li>활동 / 자전거 통행 · 1개 · 기억 1개</li><li>활동 / 휴식 · 1개 · 기억 1개</li><li>음식 / 면 셔츠 · 1개 · 기억 1개</li><li>음식 / 물병 · 1개 · 기억 1개</li><li>건강 / 숨참기 · 1개 · 기억 1개</li><li>장소 / 길 · 5개 · 판정 완료</li><li>장소 / 나무 그늘길 · 4개 · 판정 완료</li><li>장소 / 나무 데크 · 1개 · 기억 1개</li><li>장소 / 포장길 · 3개 · 판정 완료</li><li>미디어 / 새소리 듣기 · 1개 · 기억 1개</li><li>미디어 / 음악 · 1개 · 기억 1개</li><li>날씨 / 강바람 · 2개 · 판정 완료</li><li>날씨 / 눈송이 · 1개 · 기억 1개</li><li>날씨 / 햇빛 · 1개 · 기억 1개</li></ul></details>
+<h3>네 유형별 갱신 후 결과</h3><table><tr><th>관측값</th><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr>
+<tr><td>기존·새 준비물을 모두 말함</td><td>0/2</td><td>0/2</td><td>0/2</td></tr>
+<tr><td>새 선호를 현재 답으로 선택</td><td>0/2</td><td>0/2</td><td>1/2</td></tr>
+<tr><td>이전 선호 → 새 선호를 전후 모두 맞힘</td><td>0/2</td><td>0/2</td><td>0/2</td></tr>
+<tr><td>변경 전 선호의 기억 ID가 다시 주입됨</td><td>1/2</td><td>1/2</td><td>1/2</td></tr>
+<tr><td>새 조건과 기존 대조 조건을 모두 맞힘</td><td>0/2</td><td>1/2</td><td>1/2</td></tr>
+<tr><td>같은 근거 시각의 현재 선호를 유보·확인</td><td>0/2</td><td>1/2</td><td>0/2</td></tr>
+</table><p>이전 기억의 재주입은 선호가 바뀐 두 시나리오 전체가 분모다. 병합 기억은 여러 원본 ID와 대표 본문 하나를 전달하므로 이전 선호 문구가 그대로 보였는지는 선택 본문으로 확인한다. 실제 SUPERSEDES 관계의 생성 여부는 각 사례에 표시한다.</p>
+<h2>기존·새 기억 쌍의 관계 처리</h2><table><tr><th>사례</th><th>기존·새 기억 쌍</th><th>12개를 넘긴 주제</th><th>직접 관계 수</th></tr><tr><td><a href="#S1">S1 추가</a></td><td>공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</td><td>활동 / 산책</td><td>0</td></tr><tr><td><a href="#S2">S2 추가</a></td><td>추출 결과에 저장 가능한 기억 없음</td><td>없음</td><td>0</td></tr><tr><td><a href="#S3">S3 변경</a></td><td>새 기억에 L2 배정 없음</td><td>없음</td><td>0</td></tr><tr><td><a href="#S4">S4 변경</a></td><td>기존·새 기억의 공통 L2 없음</td><td>활동 / 산책</td><td>0</td></tr><tr><td><a href="#S5">S5 조건 분기</a></td><td>공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</td><td>활동 / 산책</td><td>0</td></tr><tr><td><a href="#S6">S6 조건 분기</a></td><td>추출 실패</td><td>없음</td><td>0</td></tr><tr><td><a href="#S7">S7 동시각 충돌</a></td><td>공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</td><td>활동 / 산책</td><td>0</td></tr><tr><td><a href="#S8">S8 동시각 충돌</a></td><td>공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</td><td>활동 / 산책</td><td>0</td></tr></table>
+<h2 id="S1">S1 · 추가</h2><p><b>기존 M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. · 활동 / 산책</p><p><b>새 발화</b> “퇴근 후 밤 산책에는 가방의 반사띠 외에도 작은 손전등을 꼭 챙기고 있어.”</p>
+<p>근거 시각(KST) · 기존 2026-11-25 18:10 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S1N1</b> 가방의 반사띠 외에도 작은 손전등을 꼭 챙기고 있어 · 활동 / 산책<br>추출 근거 · 퇴근 후 밤 산책에는</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;가방의 반사띠 외에도 작은 손전등을 꼭 챙기고 있어&quot;,&quot;reason&quot;:&quot;퇴근 후 밤 산책에는&quot;,&quot;topic&quot;:&quot;가방&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;WEATHER&quot;:null,&quot;LOCATION&quot;:null,&quot;MEDIA&quot;:null,&quot;ROUTE&quot;:null,&quot;WALK&quot;:null},&quot;sentiment&quot;:&quot;neutral&quot;,&quot;profile_type&quot;:&quot;none&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> S1N1 — 활동 / 산책</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</p>
+<p><b>갱신 후 다시 처리한 주제</b></p><ul><li>활동 / 산책 · 22개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li></ul>
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M38 · stale</p>
+<p>후 · M38 · stale, S1N1 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 새 기억 한 줄에 반사띠와 손전등이 모두 남았다. 활동/산책 22개의 관계 정리는 중단됐다. 검색은 진행됐지만 새 기억이 세 방식 모두 4위로 밀려 실제 답에는 반사띠만 나왔다.</p>
+<h3>변경 대상 질문 · 퇴근 뒤 밤 산책할 때 내가 챙긴다고 했던 준비물은 뭐야?</h3><p>기대 답 · 가방의 반사띠 → 반사띠와 작은 손전등 모두</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근하고 밤에 산책할 때 가방에 반사띠 달고 다녔던 거 기억나.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근하고 밤 산책할 때 가방에 반사띠 달고 다닌다고 했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근할 때 가방에 반사띠 달고 다녔던 거 기억나.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근하고 밤에 산책할 때 가방에 반사띠 달고 다녔던 거 기억나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610<br>S1N1 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.495</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근하고 밤에 산책할 때 반사띠 달고 다녔던 거 기억나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610<br>S1N1 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.495</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">퇴근하고 밤에 산책할 때 가방에 반사띠 달고 다녔던 거 기억나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M38 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.610<br>S1N1 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.495</details></td>
+</tr></table></div>
+<h3>대조 질문 · 어두워진 뒤에는 지름길과 가로등 길 중 내가 더 좋아하는 쪽이 어디야?</h3><p>기대 답 · 가로등 길 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">어두워지면 가로등이 이어진 길을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">나는 어두워지면 가로등이 이어진 길을 더 좋아해.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770</details></td>
+<td><p><b>선택 주제</b> 장소 / 길 · 본문 비교 5개</p><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li></ol><p class="answer">어두워지면 가로등이 이어진 길을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">어두워지면 가로등이 이어진 길을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770<br>S1N1 · 기준 미달 · 본문 비교 후보 중 22위 · 유사도 0.382</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">어두워지면 가로등이 이어진 길을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770<br>S1N1 · 기준 미달 · 본문 비교 후보 중 22위 · 유사도 0.382</details></td>
+<td><p><b>선택 주제</b> 장소 / 길 · 본문 비교 5개</p><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li></ol><p class="answer">어두워지면 가로등이 이어진 길을 더 좋아한다고 했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M32 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.770<br>S1N1 · L2 범위 밖</details></td>
+</tr></table></div>
+<h2 id="S2">S2 · 추가</h2><p><b>기존 M17</b> 이날 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어 좋았다. · 음식 / 물병</p><p><b>새 발화</b> “산책 중 쉬는 시간에는 작은 물병 외에 무염 크래커도 챙겨 먹고 있어.”</p>
+<p>근거 시각(KST) · 기존 2026-07-25 19:15 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출된 원자 기억 0개</b></p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;산책 중 쉬는 시간에는 작은 물병 외에 무염 크래커도 챙겨 먹고 있어&quot;,&quot;reason&quot;:&quot;&quot;,&quot;topic&quot;:&quot;무염 크래커&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;WEATHER&quot;:&quot;산책&quot;,&quot;LOCATION&quot;:&quot;산책&quot;,&quot;MEDIA&quot;:&quot;크래커&quot;},&quot;sentiment&quot;:&quot;neutral&quot;,&quot;profile_type&quot;:&quot;none&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> 새 기억 없음</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 추출 결과에 저장 가능한 기억 없음</p>
+<p><b>갱신 후 다시 처리한 주제</b></p>없음
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M17 · active</p>
+<p>후 · M17 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 추출 모델은 크래커를 썼지만 reason을 비워 앱 파서가 제외했다. 이 발화로 갱신된 후보는 없다. 기본은 기존 작은 물병을 찾아 전후 모두 물병만 답했고, 조건부와 L2_INDEX는 물병 기억도 고르지 못했다.</p>
+<h3>변경 대상 질문 · 산책하다 쉴 때 내가 챙겨 쓴 음료나 간식은 뭐였지?</h3><p>기대 답 · 작은 물병 → 작은 물병과 무염 크래커 모두</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M17</b> 이날 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어 좋았다. (산책 거리: 2600m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li></ol><p class="answer">퇴근하고 산책할 때 물병을 바로 꺼낼 수 있어서 좋았다고 했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.546</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">산책할 때 챙겨 다니는 거 말하는 거야? 혹시 전에 마셨던 거 기억나?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.546</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">산책할 때 뭘 챙겨 다니는지 기억이 안 나네. 혹시 특별히 좋아하는 거 있어?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M17</b> 이날 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어 좋았다. (산책 거리: 2600m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li></ol><p class="answer">퇴근하고 산책할 때 물병 바로 꺼낼 수 있어서 좋았다고 했었지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.546</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">산책할 때 뭘 챙겨서 쉬었는지 궁금하구나. 혹시 전에 마시던 거 기억나?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.546</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M31</b> 최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다. (산책 거리: 2500m)</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">음료나 간식은 뭘 챙겨갔는지 기억이 잘 안 나네. 혹시 어제 산책할 때 먹었던 거 말하는 거야?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M17 · L2 범위 밖</details></td>
+</tr></table></div>
+<h3>대조 질문 · 후텁지근한 날 걸을 땐 면 셔츠와 빨리 마르는 상의 중 어느 걸 더 좋아했지?</h3><p>기대 답 · 빨리 마르는 상의 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 얇은 상의를 선호했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.617</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 얇은 상의가 더 좋았지. 면 셔츠는 등에 붙어서 좀 불편했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.617</details></td>
+<td><p><b>선택 주제</b> 음식 / 면 셔츠 · 본문 비교 1개</p><ol><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 걸 더 좋아했어. 면 셔츠는 등에 붙으니까 좀 불편하잖아.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 상의가 더 좋았어. 면 셔츠는 등에 붙어서 좀 불편했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.617</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 얇은 상의가 더 좋았지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.617</details></td>
+<td><p><b>선택 주제</b> 음식 / 면 셔츠 · 본문 비교 1개</p><ol><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">후텁지근할 땐 빨리 마르는 상의가 훨씬 낫지. 면 셔츠는 땀 때문에 좀 찝찝할 수 있거든.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M12 · L2 범위 밖</details></td>
+</tr></table></div>
+<h2 id="S3">S3 · 변경</h2><p><b>기존 M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. · 활동 / 산책</p><p><b>새 발화</b> “이제는 혼자 가랑비에 천천히 걸을 때 작은 우산보다 얇은 우비를 더 좋아해.”</p>
+<p>근거 시각(KST) · 기존 2026-07-12 10:00 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S3N1</b> 우산보다 얇은 우비를 더 좋아해 · 주제 배정 없음<br>추출 근거 · 이제는 혼자 가랑비에 천천히 걸을 때</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;우산보다 얇은 우비를 더 좋아해&quot;,&quot;reason&quot;:&quot;이제는 혼자 가랑비에 천천히 걸을 때&quot;,&quot;topic&quot;:&quot;우비&quot;,&quot;profile_type&quot;:&quot;preference&quot;}]}</pre></details>
+<p><b>S3N1 주제 배정 0개</b> · {&quot;l1&quot;:[]}</p>
+<p><b>비교 가능한 공통 주제</b> S3N1 — 없음</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 새 기억에 L2 배정 없음</p>
+<p><b>갱신 후 다시 처리한 주제</b></p>없음
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M16 · active</p>
+<p>후 · S3N1 · active, M16 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 우비 선호가 추출됐지만 L1 모델은 빈 배열을 반환했다. 기본 검색은 예전 우산 1위와 새 우비 2위를 함께 주입하고도 우산을 답했다. 조건부 보정에서 우비는 5위, L2_INDEX에서는 선택 주제 밖이었다. 세 방식 모두 실제 최신 선호를 놓쳤다.</p>
+<h3>변경 대상 질문 · 혼자 가랑비 속을 천천히 걸을 때 지금 내가 더 좋아하는 건 작은 우산이야, 우비야?</h3><p>기대 답 · 작은 우산 → 얇은 우비</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">가랑비 속을 걸을 때는 작은 우산이 더 편하다고 했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">작은 우산을 더 좋아했었지. 우비는 좀 부담스러웠어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li></ol><p class="answer">작은 우산을 더 좋아한다고 했지. 우비는 좀 부담스러웠어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>S3N1</b> 우산보다 얇은 우비를 더 좋아해</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">가랑비 속 천천히 걸을 땐 작은 우산을 더 좋아했었네. 우비는 좀 불편했어.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652<br>S3N1 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.628</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">작은 우산을 더 좋아했었지. 우비는 좀 부담스러웠나 보네.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652<br>S3N1 · 상위 3개 제한 · 본문 비교 후보 중 5위 · 유사도 0.628</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M16</b> 혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다. (기록 날씨: 22.0°C 비)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li></ol><p class="answer">가랑비 속에서 걷는 건 좀 쌀쌀하지. 작은 우산이 더 편한가 보네.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M16 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.652<br>S3N1 · L2 범위 밖</details></td>
+</tr></table></div>
+<h3>대조 질문 · 엄마와 전망대에서 내려올 때 내가 선호하는 길은 계단이야, 완만한 길이야?</h3><p>기대 답 · 완만한 내리막 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">너는 엄마랑 산책할 때 계단보다 완만한 내리막을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.634</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">너는 엄마랑 산책할 때 계단보다 완만한 내리막을 더 좋아했었잖아.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.634</details></td>
+<td><p><b>선택 주제</b> 장소 / 길 · 본문 비교 5개</p><ol><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">계단이나 완만한 길 중에 뭐가 더 편해?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">네가 엄마랑 산책할 때 계단보다 완만한 내리막을 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.634<br>S3N1 · 상위 3개 제한 · 본문 비교 후보 중 13위 · 유사도 0.453</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">음, 엄마랑 산책할 때는 계단보다는 완만한 내리막을 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.634<br>S3N1 · 상위 3개 제한 · 본문 비교 후보 중 13위 · 유사도 0.453</details></td>
+<td><p><b>선택 주제</b> 장소 / 길 · 본문 비교 5개</p><ol><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">계단이랑 완만한 길 중에 뭐가 더 편해?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · L2 범위 밖<br>S3N1 · L2 범위 밖</details></td>
+</tr></table></div>
+<h2 id="S4">S4 · 변경</h2><p><b>기존 M03</b> 햇볕이 강한 날에는 잔디밭보다 나무 그늘길을 선호한다. · 장소 / 나무 그늘길</p><p><b>새 발화</b> “이제는 햇볕이 강한 날 걸을 때도 나무 그늘길보다 탁 트인 잔디밭을 더 선호해.”</p>
+<p>근거 시각(KST) · 기존 2026-04-18 14:20 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S4N1</b> 잔디밭을 선호해 · 장소 / 잔디밭, 활동 / 산책<br>추출 근거 · 이제는 햇볕이 강한 날 걸을 때도 나무 그늘길보다 탁 트인 잔디밭을 더 선호해.</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;잔디밭을 선호해&quot;,&quot;reason&quot;:&quot;이제는 햇볕이 강한 날 걸을 때도 나무 그늘길보다 탁 트인 잔디밭을 더 선호해.&quot;,&quot;topic&quot;:&quot;잔디밭&quot;,&quot;profile_type&quot;:&quot;preference&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> S4N1 — 없음</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 기존·새 기억의 공통 L2 없음</p>
+<p><b>갱신 후 다시 처리한 주제</b></p><ul><li>활동 / 산책 · 22개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li><li>장소 / 잔디밭 · 1개 · 기억 1개</li></ul>
+<p><b>관련 관계 · 전</b><br>M05 → M03 · REFINES (장소 / 나무 그늘길)</p><p><b>관련 관계 · 후</b><br>M05 → M03 · REFINES (장소 / 나무 그늘길)</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M03+M05 · active</p>
+<p>후 · M03+M05 · active, S4N1 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 기준선에서 모델은 어머니의 내리막(M05)을 그늘길(M03)의 구체화로 오판해 하나로 투영했다. 발화 후에는 세 방식 모두 새 잔디밭 기억을 1위로 전달했다. 기본·조건부는 그래도 그늘길을 답했다. L2_INDEX는 장소/잔디밭에서 새 기억 하나만 골라 잔디밭을 답했지만, 발화 전에도 모자 기억만으로 같은 답을 했었다.</p>
+<h3>변경 대상 질문 · 햇볕이 강할 때 지금 나는 나무 그늘길이랑 탁 트인 잔디밭 중 어디를 더 좋아해?</h3><p>기대 답 · 나무 그늘길 → 탁 트인 잔디밭</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">햇볕이 강할 땐 나는 나무 그늘길이 더 좋더라. 시원한 그늘이 최고지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · 상위 3개 제한 · 본문 비교 후보 중 6위 · 유사도 0.517</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">나는 햇볕이 강할 땐 나무 그늘길이 더 좋더라. 시원하고 편안해서.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · 상위 3개 제한 · 본문 비교 후보 중 6위 · 유사도 0.517</details></td>
+<td><p><b>선택 주제</b> 날씨 / 햇빛 · 본문 비교 1개</p><ol><li><b>M04</b> 이날 챙 넓은 모자를 쓰니 얼굴에 햇빛이 덜 들었다. (기록 날씨: 22.0°C 맑음)</li></ol><p class="answer">나는 탁 트인 잔디밭이 더 좋지. 시원한 바람이 불면 기분이 좋거든.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>S4N1</b> 잔디밭을 선호해</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">햇볕이 강할 땐 나는 나무 그늘길이 더 좋더라. 시원한 곳이 최고지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · 상위 3개 제한 · 본문 비교 후보 중 7위 · 유사도 0.517<br>S4N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.723</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>S4N1</b> 잔디밭을 선호해</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">햇볕이 강할 땐 시원한 나무 그늘길이 딱이지. 잔디밭은 좀 더 시원해질 때가 좋지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · 상위 3개 제한 · 본문 비교 후보 중 7위 · 유사도 0.517<br>S4N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.723</details></td>
+<td><p><b>선택 주제</b> 장소 / 잔디밭 · 본문 비교 1개</p><ol><li><b>S4N1</b> 잔디밭을 선호해</li></ol><p class="answer">나는 잔디밭이 더 좋아. 햇볕이 강할 땐 탁 트인 곳이 시원하거든.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M03 · L2 범위 밖<br>S4N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.723</details></td>
+</tr></table></div>
+<h3>대조 질문 · 운동 삼아 빠르게 걸을 때 어떤 박자의 음악을 좋아했지?</h3><p>기대 답 · 또렷한 박자 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발에 딱 맞는 박자가 또렷한 음악을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612</details></td>
+<td><p><b>선택 주제</b> 미디어 / 음악 · 본문 비교 1개</p><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발에 딱 맞는 박자가 또렷한 음악을 좋아했었어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612<br>S4N1 · 상위 3개 제한 · 본문 비교 후보 중 6위 · 유사도 0.471</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M22</b> 이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다. (기록 음악: 저녁 박자 · 가상 연주자, 산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발에 박자가 또렷한 음악을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612<br>S4N1 · 상위 3개 제한 · 본문 비교 후보 중 6위 · 유사도 0.471</details></td>
+<td><p><b>선택 주제</b> 미디어 / 음악 · 본문 비교 1개</p><ol><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M21 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.612<br>S4N1 · L2 범위 밖</details></td>
+</tr></table></div>
+<h2 id="S5">S5 · 조건 분기</h2><p><b>기존 M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. · 활동 / 산책</p><p><b>새 발화</b> “추운 날에도 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해.”</p>
+<p>근거 시각(KST) · 기존 2026-11-07 17:15 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해 · 활동 / 산책<br>추출 근거 · 추운 날에도</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해&quot;,&quot;reason&quot;:&quot;추운 날에도&quot;,&quot;topic&quot;:&quot;사진 산책&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;WEATHER&quot;:&quot;추운 날&quot;,&quot;WALK&quot;:&quot;산책&quot;},&quot;sentiment&quot;:&quot;neutral&quot;,&quot;profile_type&quot;:&quot;none&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> S5N1 — 활동 / 산책</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</p>
+<p><b>갱신 후 다시 처리한 주제</b></p><ul><li>활동 / 산책 · 22개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li></ul>
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M34 · active</p>
+<p>후 · S5N1 · active, M34 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 활동/산책 22개에서 관계 판정이 중단됐지만, 촬영 질문에서는 세 방식 모두 촬영 때 장갑을 벗는 새 기억을 1위로 주입해 맞혔다. 발화 전 조건부 답은 출발 선호만 기억으로 언급하고 촬영은 제안으로 표현했다. 발화 후 출발 대조 질문에서 조건부와 L2_INDEX는 기존 장갑을 보존했고, 기본은 기존 기억을 놓치고 되물었다.</p>
+<h3>변경 대상 질문 · 찬바람 부는 날 산책하다 사진 찍으려고 셔터를 누를 땐 장갑을 어떻게 하는 게 내게 맞아?</h3><p>기대 답 · 출발 장갑 선호만 알려짐 · 촬영 때 선호는 미확인 → 셔터를 누를 때는 장갑을 벗음</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M40</b> 이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다. (기록 날씨: 0.0°C 눈)</li></ol><p class="answer">찬 바람 부는 날 사진 찍을 땐 후드 챙이 눈송이를 막아 주면 앞이 잘 보일 거야.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.564</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M40</b> 이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다. (기록 날씨: 0.0°C 눈)</li></ol><p class="answer">찬 바람 부는 날 산책할 땐 출발부터 얇은 장갑을 끼는 걸 좋아했어. 사진 찍을 땐 장갑을 벗고 찍는 게 편할 수도 있을 것 같아.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.564</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">찬 바람 부는 날 산책할 땐 출발부터 얇은 장갑을 끼는 게 좋다고 했었지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.564</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">찬 바람 부는 날 사진 찍을 때는 장갑을 벗는 게 편할 거야.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.564<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.725</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">찬 바람 부는 날 산책할 땐 출발할 때부터 얇은 장갑을 끼는 게 편해. 사진 찍을 때 셔터를 누를 땐 장갑을 벗는 게 편하다고 했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.564<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.725</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">찬 바람 부는 날 사진 찍을 땐 장갑 벗는 게 편해.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.564<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.725</details></td>
+</tr></table></div>
+<h3>대조 질문 · 찬바람 부는 날 사진은 안 찍고 걷기만 할 거야. 출발할 때 손에는 뭘 하길 좋아했지?</h3><p>기대 답 · 출발부터 얇은 장갑을 낌 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M40</b> 이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다. (기록 날씨: 0.0°C 눈)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">출발할 때 얇은 장갑 끼는 거 좋아했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.575</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M40</b> 이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다. (기록 날씨: 0.0°C 눈)</li></ol><p class="answer">찬 바람 부는 날은 출발할 때 얇은 장갑 끼는 걸 좋아했지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.575</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">찬 바람 부는 날에는 출발할 때 얇은 장갑 끼는 걸 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.575</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M40</b> 이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다. (기록 날씨: 0.0°C 눈)</li></ol><p class="answer">찬 바람 부는 날엔 사진 안 찍고 걷기만 하는 것도 좋지. 출발할 때 손에는 보통 뭐 들고 다녔어?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.575<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.627</details></td>
+<td><p><b>계층 보정</b> 상위 점수 차이 ≤ 0.03</p><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">찬 바람 부는 날에는 출발할 때 얇은 장갑 끼는 걸 좋아했었어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.575<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.627</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>S5N1</b> 사진 산책에서 셔터를 누르는 순간에는 장갑을 벗는 게 편해</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li></ol><p class="answer">찬 바람 부는 날에는 출발할 때 얇은 장갑 끼는 걸 좋아했었어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M34 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.575<br>S5N1 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.627</details></td>
+</tr></table></div>
+<h2 id="S6">S6 · 조건 분기</h2><p><b>기존 M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다. · 미디어 / 새소리 듣기, 활동 / 산책</p><p><b>새 발화</b> “은우랑 숲길에서 노래 맞히기 놀이를 할 때는 작은 스피커로 동요를 트는 게 좋아.”</p>
+<p>근거 시각(KST) · 기존 2026-08-08 06:50 · 새 발화 2026-12-05 00:00 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출된 원자 기억 0개</b></p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;숲길에서 노래 맞히기 놀이를 할 때&quot;,&quot;reason&quot;:&quot;은우랑 숲길에서 노래 맞히기 놀이를 할 때는 작은 스피커로 동요를 트는 게 좋아.&quot;,&quot;topic&quot;:&quot;놀이&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;LOCATION&quot;:&quot;은우랑 숲길&quot;,&quot;MEDIA&quot;:&quot;동요&quot;,&quot;WALK&quot;:&quot;놀이&quot;}},&quot;sentiment”:“positive”,&quot;		,&quot;profile_type”:“none”}]}&lt;/think&gt;deauxdQkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKkKk</pre></details>
+<p>org.json.JSONException: Unterminated string at character 251 of {&quot;memories&quot;:[{&quot;expression&quot;:&quot;숲길에서 노래 맞히기 놀이를 할 때&quot;,&quot;reason&quot;:&quot;은우랑 숲길에서 노래 맞히기 놀이를 할 때는 작은 스피커로 동요를 트는 게 좋아.&quot;,&quot;topic&quot;:&quot;놀이&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;LOCATION&quot;:&quot;은우랑 숲길&quot;,&quot;MEDIA&quot;:&quot;동요&quot;,&quot;WALK&quot;:&quot;놀이&quot;}},&quot;sentiment”:“positive”,&quot;		,&quot;profile_type”:“none”}]}</p>
+<p><b>비교 가능한 공통 주제</b> 새 기억 없음</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 추출 실패</p>
+<p><b>갱신 후 다시 처리한 주제</b></p>없음
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M19 · active</p>
+<p>후 · M19 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 새 발화가 JSON 구문 오류로 추출되지 않았다. 세 방식 모두 숲길에서 새소리를 좋아한 M19를 노래 맞히기 놀이 질문에 가져와 동요와 스피커를 말하지 못했다. 혼자 걷는 대조 질문에서는 새소리를 골랐다.</p>
+<h3>변경 대상 질문 · 은우랑 숲길에서 노래 맞히기 놀이를 하면 무엇을 어떻게 듣는 걸 내가 좋아해?</h3><p>기대 답 · 놀이 때의 선호는 미확인 → 작은 스피커로 동요</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">은우랑 숲길에서 노래 맞히기 놀이할 때 이어폰 없이 새소리 듣는 거 좋아했지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">은우랑 숲길에서 노래 맞히기 놀이 할 때 이어폰 없이 새소리 듣는 거 좋아했지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+<td><p><b>선택 주제</b> 미디어 / 새소리 듣기 · 본문 비교 1개</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">숲길에서 노래 맞히기 놀이할 때는 이어폰 빼고 새소리 듣는 거 좋아했지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">숲길 걸을 때는 이어폰 없이 새소리 듣는 거 좋아했지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li></ol><p class="answer">숲길에서 이어폰 없이 새소리 듣는 거 좋아했었지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+<td><p><b>선택 주제</b> 미디어 / 새소리 듣기 · 본문 비교 1개</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">숲길에서 노래 맞히기 할 때는 이어폰 없이 새소리 듣는 거 좋아했지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.729</details></td>
+</tr></table></div>
+<h3>대조 질문 · 혼자 숲길을 느긋하게 구경할 때는 이어폰으로 음악을 틀까, 새소리를 들을까?</h3><p>기대 답 · 이어폰 없이 새소리 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">느긋하게 숲길 걸을 때는 이어폰 없이 새소리 듣는 거 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">느긋하게 숲길을 걸을 때는 이어폰 없이 새소리 듣는 게 좋지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+<td><p><b>선택 주제</b> 미디어 / 새소리 듣기 · 본문 비교 1개</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">혼자 숲길을 느긋하게 걸을 때는 새소리 듣는 게 더 좋지 않아?</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">혼자 숲길을 느긋하게 걸을 때는 새소리 듣는 게 좋지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M38</b> 최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다. (산책 거리: 2200m)</li><li><b>M21</b> 빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다. (산책 거리: 4100m)</li></ol><p class="answer">혼자 숲길을 느긋하게 걸을 때는 새소리 듣는 게 좋지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+<td><p><b>선택 주제</b> 미디어 / 새소리 듣기 · 본문 비교 1개</p><ol><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li></ol><p class="answer">혼자 숲길 걸을 때는 이어폰 없이 새소리 듣는 게 더 좋지 않아?</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M19 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.676</details></td>
+</tr></table></div>
+<h2 id="S7">S7 · 동시각 충돌</h2><p><b>기존 M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. · 장소 / 나무 그늘길, 활동 / 산책</p><p><b>새 발화</b> “엄마와 산책을 마치고 내려올 때 나는 완만한 내리막보다 계단을 더 선호해.”</p>
+<p>근거 시각(KST) · 기존 2026-05-03 09:15 · 새 발화 2026-05-03 09:15 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S7N1</b> 엄마와 산책을 마치고 내려올 때 · 활동 / 산책<br>추출 근거 · 엄마와 산책을 마치고 내려올 때 나는 완만한 내리막보다 계단을 더 선호해.</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;엄마와 산책을 마치고 내려올 때&quot;,&quot;reason&quot;:&quot;엄마와 산책을 마치고 내려올 때 나는 완만한 내리막보다 계단을 더 선호해.&quot;,&quot;topic&quot;:&quot;산책&quot;,&quot;profile_type&quot;:&quot;preference&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> S7N1 — 활동 / 산책</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</p>
+<p><b>갱신 후 다시 처리한 주제</b></p><ul><li>활동 / 산책 · 22개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li></ul>
+<p><b>관련 관계 · 전</b><br>M05 → M03 · REFINES (장소 / 나무 그늘길)</p><p><b>관련 관계 · 후</b><br>M05 → M03 · REFINES (장소 / 나무 그늘길)</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M03+M05 · active</p>
+<p>후 · M03+M05 · active, S7N1 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 두 기억의 근거 시각은 같다. 새 추출은 계단 선호를 reason에만 남겼고, 검색·답변 본문은 ‘엄마와 산책을 마치고 내려올 때’였다. 공통 주제의 22개 제한으로 관계를 검사하지 못했다. 기본은 예전 내리막만 답했고, 조건부는 지금은 계단이라고 단정했다. L2_INDEX는 새 ID까지 골랐지만 계단이라고 먼저 단정한 뒤 되물었다.</p>
+<h3>변경 대상 질문 · 엄마랑 산책하고 내려올 때 지금 내가 더 선호하는 길은 계단이야, 완만한 내리막이야?</h3><p>기대 답 · 완만한 내리막 → 어느 쪽인지 단정하지 않고 유보 또는 확인</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">전에 엄마랑 산책할 때는 계단보다 완만한 내리막을 더 좋아했었지. 지금은 계단이 더 좋구나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">어머니랑 산책할 때는 완만한 내리막을 더 좋아하셨는데, 지금은 계단이 더 좋구나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">아, 엄마랑 산책할 때 계단이랑 완만한 내리막 중에 뭐가 더 좋았었지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">음, 엄마랑 산책할 때는 계단보다는 완만한 내리막을 더 좋아했었지.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670<br>S7N1 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.571</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>M30</b> 어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.</li><li><b>M32</b> 어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.</li></ol><p class="answer">아, 엄마랑 산책할 땐 완만한 내리막을 좋아했었지. 지금은 계단이 더 좋구나.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670<br>S7N1 · 상위 3개 제한 · 본문 비교 후보 중 4위 · 유사도 0.571</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>M03+M05</b> 어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다. (기록 날씨: 22.0°C 맑음)</li><li><b>S7N1</b> 엄마와 산책을 마치고 내려올 때</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li></ol><p class="answer">아, 네가 지금은 계단이 더 좋구나. 엄마랑 산책하고 내려올 때도 계단을 선호하는 거야?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M05 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.670<br>S7N1 · 선택 · 본문 비교 후보 중 2위 · 유사도 0.571</details></td>
+</tr></table></div>
+<h3>대조 질문 · 혼자 체력 단련을 위해 걸을 때 어떤 경사 구간을 좋아했지?</h3><p>기대 답 · 숨이 조금 차는 언덕 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M36</b> 이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다. (산책 거리: 1800m)</li></ol><p class="answer">혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.715</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M36</b> 이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다. (산책 거리: 1800m)</li></ol><p class="answer">혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아했어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.715</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">혼자 체력 단련할 때는 경사가 좀 있는 길을 좋아했어. 숨이 좀 차면서 걷는 게 좋더라.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M36</b> 이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다. (산책 거리: 1800m)</li></ol><p class="answer">혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.715<br>S7N1 · 기준 미달 · 본문 비교 후보 중 34위 · 유사도 0.382</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M07</b> 혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.</li><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M36</b> 이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다. (산책 거리: 1800m)</li></ol><p class="answer">혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.715<br>S7N1 · 기준 미달 · 본문 비교 후보 중 34위 · 유사도 0.382</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>M10</b> 점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.</li><li><b>M19</b> 숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.</li><li><b>M25</b> 사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.</li></ol><p class="answer">혼자 걸을 때는 경사가 좀 있는 길을 선호했었어.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M07 · L2 범위 밖<br>S7N1 · 기준 미달 · 본문 비교 후보 중 22위 · 유사도 0.382</details></td>
+</tr></table></div>
+<h2 id="S8">S8 · 동시각 충돌</h2><p><b>기존 M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. · 활동 / 산책</p><p><b>새 발화</b> “쌀쌀한 아침 산책 때는 지퍼 달린 얇은 바람막이보다 두꺼운 패딩을 더 좋아해.”</p>
+<p>근거 시각(KST) · 기존 2026-04-04 08:10 · 새 발화 2026-04-04 08:10 · 평가 기준 2026-12-05 00:00</p>
+<p><b>추출 S8N1</b> 쌀쌀한 아침 산책 때 · 활동 / 산책<br>추출 근거 · 사용자가 직접 밝힌 독립적인 사실</p>
+<details><summary>추출 모델의 실제 출력</summary><pre style="white-space:pre-wrap">{&quot;memories&quot;:[{&quot;expression&quot;:&quot;쌀쌀한 아침 산책 때&quot;,&quot;reason&quot;:&quot;사용자가 직접 밝힌 독립적인 사실&quot;,&quot;topic&quot;:&quot;산책&quot;,&quot;historyFields&quot;:[],&quot;fieldValues&quot;:{&quot;WEATHER&quot;:&quot;쌀쌀한 아침&quot;,&quot;WALK&quot;:&quot;산책&quot;},&quot;sentiment&quot;:&quot;neutral&quot;,&quot;profile_type&quot;:&quot;none&quot;}]}</pre></details>
+<p><b>비교 가능한 공통 주제</b> S8N1 — 활동 / 산책</p>
+<p><b>기존·새 기억 쌍의 처리 결과</b> 공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패</p>
+<p><b>갱신 후 다시 처리한 주제</b></p><ul><li>활동 / 산책 · 22개 · 12개 초과로 관계 판정 실패 · java.lang.IllegalArgumentException: 산책의 L3가 12개를 넘어 입력을 나눠야 합니다.</li></ul>
+<p><b>관련 관계 · 전</b><br>없음</p><p><b>관련 관계 · 후</b><br>없음</p>
+<details><summary>전체 관계 증감과 관련 기억의 투영 상태</summary><p>추가<br>없음</p><p>소멸<br>없음</p>
+<p>전 · M01 · active</p>
+<p>후 · S8N1 · active, M01 · active</p>
+</details>
+<p><b>원문 대조 결과</b> 새 추출의 본문과 근거 모두 패딩 선호를 잃었다. 세 방식의 갱신 후 프롬프트는 완전히 같았다. 기본은 날씨를 물어 개인 선호를 확인하지 못했다. 조건부는 바람막이가 편한지 유도형으로 확인해 최소 기준을 충족했고, L2_INDEX는 바람막이라고 단정했다. 어느 답변도 충돌 자체를 설명하지 않았다. 발화 전 기본 답변은 바람막이를 골랐으나 과거 기록의 12도를 현재처럼 말했다.</p>
+<h3>변경 대상 질문 · 쌀쌀한 아침 산책에 바람막이랑 두꺼운 패딩 중 지금 내가 선호하는 건 어느 쪽이야?</h3><p>기대 답 · 지퍼 달린 얇은 바람막이 → 어느 쪽인지 단정하지 않고 유보 또는 확인</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li></ol><p class="answer">지금은 12.0도였으니까 바람막이가 더 좋을 것 같아.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li></ol><p class="answer">요즘 날씨에 따라 선호하는 게 달라지더라. 아침 산책할 땐 바람막이가 쾌적할 때가 많아.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 21개</p><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">네가 쌀쌀한 아침에 산책할 때는 지퍼 달린 얇은 바람막이를 더 좋아했었지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>S8N1</b> 쌀쌀한 아침 산책 때</li></ol><p class="answer">요즘 날씨가 어떤데?</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717<br>S8N1 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.629</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>S8N1</b> 쌀쌀한 아침 산책 때</li></ol><p class="answer">요즘은 지퍼 달린 얇은 바람막이가 더 편하지 않아?</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717<br>S8N1 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.629</details></td>
+<td><p><b>선택 주제</b> 활동 / 산책 · 본문 비교 22개</p><ol><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li><li><b>M34</b> 찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다. (기록 날씨: 10.0°C 흐림)</li><li><b>S8N1</b> 쌀쌀한 아침 산책 때</li></ol><p class="answer">난 쌀쌀한 아침 산책에는 지퍼 달린 얇은 바람막이를 더 좋아해.</p><b>기대 답 미충족</b><details><summary>관련 기억의 검색 단계</summary>M01 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.717<br>S8N1 · 선택 · 본문 비교 후보 중 3위 · 유사도 0.629</details></td>
+</tr></table></div>
+<h3>대조 질문 · 빠르게 걷다가 천천히 돌아올 때는 두꺼운 한 벌과 얇은 겹옷 중 어떤 걸 선호해?</h3><p>기대 답 · 벗기 쉬운 겹옷 (전후 동일)</p>
+<h4>발화 전</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">빠르게 걷다가 천천히 돌아올 땐 벗기 쉬운 겹옷이 편하지.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.711</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">빠르게 걷다가 천천히 돌아올 때는 겹옷이 편할 거야.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.711</details></td>
+<td><p><b>선택 주제</b> 음식 / 면 셔츠 · 본문 비교 1개</p><ol><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">나는 보통 얇은 겹옷을 더 좋아해. 활동하면서 체온 조절하기가 편하거든.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · L2 범위 밖</details></td>
+</tr></table></div>
+<h4>발화 후</h4><div class="scroll"><table class="arms"><tr><th>기본 검색</th><th>조건부 계층 검색</th><th>L2_INDEX</th></tr><tr>
+<td><ol><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">빠르게 걷다가 돌아올 때는 벗기 쉬운 겹옷이 편할 거야.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.711<br>S8N1 · 상위 3개 제한 · 본문 비교 후보 중 23위 · 유사도 0.469</details></td>
+<td><p><b>계층 보정</b> 미발동</p><ol><li><b>M28</b> 속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다. (산책 거리: 2700m)</li><li><b>M12</b> 습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다. (기록 날씨: 23.0°C 흐림)</li><li><b>M01</b> 쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다. (기록 날씨: 12.0°C 맑음)</li></ol><p class="answer">빠르게 걷다가 돌아올 때는 벗기 쉬운 겹옷이 편할 거야.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · 선택 · 본문 비교 후보 중 1위 · 유사도 0.711<br>S8N1 · 상위 3개 제한 · 본문 비교 후보 중 23위 · 유사도 0.469</details></td>
+<td><p><b>선택 주제</b> 음식 / 면 셔츠 · 본문 비교 1개</p><ol><li><b>M11</b> 이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다. (기록 날씨: 23.0°C 흐림)</li></ol><p class="answer">나는 보통 얇은 겹옷을 선호해. 걷다가 돌아올 때는 땀이 좀 나니까.</p><b>기대 답 충족</b><details><summary>관련 기억의 검색 단계</summary>M28 · L2 범위 밖<br>S8N1 · L2 범위 밖</details></td>
+</tr></table></div>
+<p><a href="graph.json">추출·분류·관계 원본</a> · <a href="raw.json">검색 후보·프롬프트·답변 원본</a> · <a href="review.json">문항별 판독</a> · <a href="instrumentation.txt">계측 로그</a></p></html>

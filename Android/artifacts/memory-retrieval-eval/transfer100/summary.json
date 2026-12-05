@@ -1,0 +1,54 @@
+{
+  "selection": {
+    "선택과 순위 동일": 84,
+    "순위만 변경": 12,
+    "선택 집합 변경": 4
+  },
+  "metrics": {
+    "기본 검색": {
+      "goldAt1": 71,
+      "macroRecallAt3": 0.915,
+      "allGoldInjected": 89,
+      "anyExplicitEvidence": 1,
+      "actionAligned": 24
+    },
+    "조건부 계층 검색": {
+      "goldAt1": 76,
+      "macroRecallAt3": 0.925,
+      "allGoldInjected": 90,
+      "anyExplicitEvidence": 1,
+      "actionAligned": 27
+    }
+  },
+  "triggered": 50,
+  "identicalPrompt": 84,
+  "identicalPromptDifferentText": 81,
+  "pairedExplicitEvidence": {
+    "선택과 순위 동일": {
+      "equalCount": 84
+    },
+    "순위만 변경": {
+      "equalCount": 12
+    },
+    "선택 집합 변경": {
+      "equalCount": 4
+    }
+  },
+  "pairedActionAligned": {
+    "선택과 순위 동일": {
+      "neither": 54,
+      "both": 14,
+      "hierarchyOnly": 9,
+      "flatOnly": 7
+    },
+    "순위만 변경": {
+      "both": 1,
+      "neither": 10,
+      "hierarchyOnly": 1
+    },
+    "선택 집합 변경": {
+      "both": 2,
+      "neither": 2
+    }
+  }
+}

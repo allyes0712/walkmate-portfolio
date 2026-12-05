@@ -1,0 +1,6354 @@
+[
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "walk_time",
+      "cold"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "cold",
+      "quiet"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.3,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.3,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.3,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "walk_time",
+      "cold"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "cold",
+      "quiet"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.35,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.35,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.35,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "cold"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "cold"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.4,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.4,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown",
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 3,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.4,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "milk"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified",
+      "song",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song"
+    ],
+    "hits": 0,
+    "selectedCount": 1,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.45,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.45,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [
+      "song",
+      "dog_brown"
+    ],
+    "hits": 0,
+    "selectedCount": 2,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.45,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain",
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.5,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.5,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.5,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white",
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river",
+      "hill",
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold",
+      "song",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk",
+      "jazz"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe",
+      "cat_visit",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.55,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.55,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.55,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name",
+      "cat_visit"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "song_other"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese",
+      "milk"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.6,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.6,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.6,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_visit",
+      "cat_white"
+    ],
+    "hits": 1,
+    "selectedCount": 2,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cat_name"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song",
+      "jazz",
+      "rock"
+    ],
+    "hits": 1,
+    "selectedCount": 3,
+    "goldCount": 2,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 0.5,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cold"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "rain"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cafe"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.65,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.65,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.65,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "river"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "cheese"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "unclassified"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.7,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.7,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.7,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.75,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.75,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.75,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "cat_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "cat_name",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "song_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [
+      "song"
+    ],
+    "hits": 1,
+    "selectedCount": 1,
+    "goldCount": 1,
+    "precisionAtK": 0.3333333333333333,
+    "recall": 1.0,
+    "empty": false
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "quiet_and_music",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 2,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "route_followup",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "cold_outfit",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "rain_plan",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "cheese",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "cafe_location",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "unclassified",
+    "category": "legacy",
+    "positive": true,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 1,
+    "precisionAtK": 0.0,
+    "recall": 0.0,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "negative_phone",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "CONDITIONAL_HIERARCHY",
+    "threshold": 0.8,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "FLAT",
+    "threshold": 0.8,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  },
+  {
+    "mode": "L2_INDEX",
+    "threshold": 0.8,
+    "case": "negative_medical",
+    "category": "legacy",
+    "positive": false,
+    "selected": [],
+    "hits": 0,
+    "selectedCount": 0,
+    "goldCount": 0,
+    "precisionAtK": 0.0,
+    "recall": null,
+    "empty": true
+  }
+]

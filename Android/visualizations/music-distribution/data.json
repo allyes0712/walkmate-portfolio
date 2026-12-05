@@ -1,0 +1,69 @@
+{
+  "source": "합성 청취 예시",
+  "overall": {
+    "n": 2,
+    "tracks": 1,
+    "histories": 1,
+    "genres": {
+      "Pop": 2
+    },
+    "artists": [
+      [
+        "예시 연주자",
+        2
+      ]
+    ],
+    "songs": [
+      [
+        "예시 산책곡",
+        2
+      ]
+    ]
+  },
+  "weather": {
+    "맑음": {
+      "n": 2,
+      "tracks": 1,
+      "histories": 1,
+      "genres": {
+        "Pop": 2
+      },
+      "artists": [
+        [
+          "예시 연주자",
+          2
+        ]
+      ],
+      "songs": [
+        [
+          "예시 산책곡",
+          2
+        ]
+      ]
+    }
+  },
+  "place": {
+    "예시 공원": {
+      "n": 2,
+      "tracks": 1,
+      "histories": 1,
+      "genres": {
+        "Pop": 2
+      },
+      "artists": [
+        [
+          "예시 연주자",
+          2
+        ]
+      ],
+      "songs": [
+        [
+          "예시 산책곡",
+          2
+        ]
+      ]
+    }
+  },
+  "bpm": {},
+  "period": {}
+}

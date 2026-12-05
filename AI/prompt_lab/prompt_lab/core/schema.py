@@ -53,3 +53,4 @@ def _validate_schema_node(schema: Any, path: str, errors: list[SchemaError]) -> 
     elif schema_type == "enum":
         if "values" not in schema or not isinstance(schema["values"], list):
             errors.append(SchemaError(path + ".values", "missing_enum_values", "array", schema.get("values")))
+

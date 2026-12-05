@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><title>장소별 기록 셀</title>
+<main><h1>장소별 기록 셀</h1><div id="places"></div></main>
+<script id="cells" type="application/json">__DATA__</script>
+<script>
+const places = JSON.parse(document.querySelector('#cells').textContent).places;
+const container = document.querySelector('#places');
+if (!places.length) container.textContent = '이 장소에 해당하는 기록이 없습니다.';
+for (const place of places) {
+  const section = document.createElement('section');
+  const title = document.createElement('h2');
+  title.textContent = place.query;
+  const summary = document.createElement('p');
+  summary.textContent = `조회 기록 ${place.records}건 · 일치 셀 ${place.matched}개 · 검색 대상 셀 ${place.eligible}개`;
+  const list = document.createElement('ul');
+  for (const cell of place.cells.filter(cell => cell.match)) {
+    const item = document.createElement('li');
+    item.textContent = `${cell.names.join(', ')} · ${cell.id} · 연결 기록 ${cell.eligibleRecords}건`;
+    list.append(item);
+  }
+  section.append(title, summary, list);
+  container.append(section);
+}
+</script></html>

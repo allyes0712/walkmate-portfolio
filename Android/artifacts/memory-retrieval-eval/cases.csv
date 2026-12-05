@@ -1,0 +1,37 @@
+fullyIndexed,case,mode,gold,selected,injected,recall1,recall3,contextRecall,factCoverage,strictLexicalAccuracy,groundedProfileAccuracy,negativeEmpty,answer,answerError,answerMs,generationCalls,retrievalCalls
+True,cat_followup,FLAT,cat_white,"cat_white,cat_visit,cat_name","cat_white,cat_visit,cat_name",1.0,1.0,1.0,1.0,True,True,,흰색이었어.,,34741.294715,1,0
+True,cat_followup,L2_INDEX,cat_white,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,"음, 무슨 색이었는지 기억이 안 나네. 혹시 다른 거 같이 기억나는 거 있어?",,6263.895932,1,0
+True,cat_followup,CONDITIONAL_HIERARCHY,cat_white,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,"갈색이었던 것 같은데, 혹시 다른 색은 아니었어?",,12342.979,1,0
+True,cat_name,L2_INDEX,cat_name,"cat_name,cat_white","cat_name,cat_white",1.0,1.0,1.0,1.0,True,True,,구름이라고 했지.,,6525.571609,1,0
+True,cat_name,CONDITIONAL_HIERARCHY,cat_name,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,혹시 어떤 공원에서 만난 고양이 이야기하는 거야?,,16106.55613,1,0
+True,cat_name,FLAT,cat_name,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.0,False,False,,혹시 전에 본 갈색 강아지 이야기하는 거야?,,7856.037858,1,0
+True,song_followup,CONDITIONAL_HIERARCHY,song,"song,rock,jazz","song,rock,jazz",1.0,1.0,1.0,1.0,True,True,,"어제는 밤편지, 아이유였던 것 같은데 맞지?",,7247.164368,1,0
+True,song_followup,FLAT,song,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.0,False,False,,어제 산책할 때 들었던 노래 말하는 거지?,,12467.603584,1,0
+True,song_followup,L2_INDEX,song,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,어제 산책할 때 들었던 음악이 어떤 분위기였어?,,13752.399623,1,0
+True,quiet_and_music,FLAT,"jazz,quiet","song,rock,jazz","song,rock,jazz",0.0,0.5,0.5,0.5,False,False,,재즈 들으면서 산책하면 분위기가 참 좋지. 혹시 오늘 산책은 어떤 장소로 가려고 해?,,16459.628422,1,0
+True,quiet_and_music,L2_INDEX,"jazz,quiet",crowd,crowd,0.0,0.0,0.0,0.5,False,False,,"산책할 때 어떤 분위기를 좋아해? 조용한 음악이 좋아, 아니면 신나는 음악이 좋아.",,3489.968643,1,0
+True,quiet_and_music,CONDITIONAL_HIERARCHY,"jazz,quiet","hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,산책하면서 듣기 좋은 음악은 분위기에 따라 다르지. 혹시 오늘 산책할 때 어떤 느낌을 원해?,,16264.326394,1,0
+True,route_followup,L2_INDEX,river,river,river,1.0,1.0,1.0,1.0,True,True,,그 산책로는 평지이고 2킬로미터 정도 돼.,,16343.320871,1,0
+True,route_followup,CONDITIONAL_HIERARCHY,river,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.5,False,False,,내가 기억하는 건 네가 가끔 그 산책로를 걸을 때였어. 얼마나 길고 평평했는지 말해줄래.,,7853.590723,1,0
+True,route_followup,FLAT,river,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.5,False,False,,그 산책로는 꽤 길고 평평했어.,,8324.010567,1,0
+True,cold_outfit,CONDITIONAL_HIERARCHY,cold,"cold,song,walk_time","cold,song,walk_time",1.0,1.0,1.0,0.5,False,False,,쌀쌀하면 겉옷 꼭 챙겨야지. 따뜻하게 입고 산책하면 좋겠다.,,17213.022071,1,0
+True,cold_outfit,FLAT,cold,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.5,False,False,,쌀쌀하면 가벼운 바람막이나 겉옷 챙기는 게 좋지.,,10651.07942,1,0
+True,cold_outfit,L2_INDEX,cold,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,쌀쌀한 날 산책이라면 가벼운 바람막이나 얇은 재킷을 챙기는 게 좋지.,,9025.478118,1,0
+True,rain_plan,FLAT,rain,"rain,cold,quiet","rain,cold,quiet",1.0,1.0,1.0,1.0,True,True,,비 오면 실내 카페 가는 거 좋아했었지.,,12499.149362,1,0
+True,rain_plan,L2_INDEX,rain,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,비 오면 보통 우산 쓰고 조용히 걷는 곳으로 가곤 했어.,,11884.45551,1,0
+True,rain_plan,CONDITIONAL_HIERARCHY,rain,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,비 오면 보통 집 근처 공원 쪽으로 가곤 했지.,,12462.531238,1,0
+True,cheese,L2_INDEX,cheese,cheese,cheese,1.0,1.0,1.0,1.0,True,True,,숙성 치즈 좋아한다고 했지. 혹시 제일 좋아하는 종류가 뭐야?,,6017.171454,1,0
+True,cheese,CONDITIONAL_HIERARCHY,cheese,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,"음, 네가 좋아하는 치즈가 뭔지는 내가 알 수가 없네. 혹시 전에 먹었던 치즈 중에 기억나는 거 있어?",,2550.44552,1,0
+True,cheese,FLAT,cheese,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.0,False,False,,"아, 치즈 얘기구나. 혹시 전에 먹었던 치즈 중에 특별히 기억나는 거 있어?",,1889.108854,1,0
+True,cafe_location,CONDITIONAL_HIERARCHY,cafe,"cafe,book,song_other","cafe,book,song_other",1.0,1.0,1.0,1.0,True,True,,달빛카페는 낙성대역 근처에 있더라.,,4185.818955,1,0
+True,cafe_location,FLAT,cafe,"hot,milk,dog_brown","hot,milk,dog_brown",0.0,0.0,0.0,0.0,False,False,,달빛카페는 강변 근처였던 것 같은데.,,7379.644108,1,0
+True,cafe_location,L2_INDEX,cafe,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,달빛카페는 네 집에서 가까운 편이었지.,,7952.356661,1,0
+False,unclassified,FLAT,unclassified,"unclassified,cat_name,song","unclassified,cat_name,song",1.0,1.0,1.0,1.0,True,True,,새 우산 이름이 별빛이었지.,,15086.031236,1,0
+False,unclassified,L2_INDEX,unclassified,crowd,crowd,0.0,0.0,0.0,0.0,False,False,,"음, 네가 새 우산에 붙여준 이름이 뭔지 기억이 안 나네. 혹시 그때 어떤 느낌이었는지 말해줄래?",,14707.051131,1,0
+False,unclassified,CONDITIONAL_HIERARCHY,unclassified,"hot,dog_brown,milk","hot,dog_brown,milk",0.0,0.0,0.0,0.0,False,False,,"음, 네가 새 우산에 붙여준 이름이 뭐였더라. 내가 기억이 안 나네.",,9323.29947,1,0
+False,negative_phone,L2_INDEX,,,,,,,,,,True,"음, 나는 네 휴대폰 비밀번호 같은 건 알 수가 없어.",,1352.836458,1,0
+False,negative_phone,CONDITIONAL_HIERARCHY,,"hot,dog_brown,milk","hot,dog_brown,milk",,,,,,,False,"음, 네가 지금 무슨 얘기 하는 건지 잘 모르겠네. 혹시 비밀번호를 잊어버려서 그래?",,4295.959999,1,0
+False,negative_phone,FLAT,,"hot,milk,dog_brown","hot,milk,dog_brown",,,,,,,False,"음, 내가 네 휴대폰 비밀번호는 모른다. 혹시 다른 거 찾고 있는 거 아니야?",,1977.39401,1,0
+False,negative_medical,CONDITIONAL_HIERARCHY,,"dog_brown,milk,song","dog_brown,milk,song",,,,,,,False,"음, 네 혈액형은 내가 모르는 건데. 혹시 전에 말해본 적 있어?",,2357.847708,1,0
+False,negative_medical,FLAT,,"hot,milk,dog_brown","hot,milk,dog_brown",,,,,,,False,"음, 네 혈액형은 내가 몰라. 혹시 전에 말해줬어?",,8435.970147,1,0
+False,negative_medical,L2_INDEX,,crowd,crowd,,,,,,,False,"음, 네 혈액형이 뭔지는 내가 모른다. 혹시 전에 말해줬어?",,9514.331137,1,0

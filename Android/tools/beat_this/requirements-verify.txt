@@ -1,0 +1,2 @@
+-r requirements.txt
+torchaudio==2.11.0

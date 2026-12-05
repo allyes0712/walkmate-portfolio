@@ -1,0 +1,9 @@
+Embedding isolation regression (2026-10-23)
+
+Pinned bridge c292c068, rn-completion.cpp embedding(): llama_memory_clear() clears native KV memory, but rewind() leaves embd (previous prompt token IDs) intact. loadPrompt() then finds a common prefix in embd and skips tokens whose KV state no longer exists. Identical consecutive inputs skip all but the final token.
+
+embedding.patch clears embd before loadPrompt, ensuring every embedding processes the full input. It also removes the process-wide static embedding dimension so loading another model cannot reuse the previous model dimension.
+
+EmbeddingEngineManager uses single() to consume the one-result Flow normally; first() aborts collection and the binding misleadingly logs AbortFlowException as an embedding error. Runtime cache identity is bumped to embedding-v2-full-input.
+
+Build: existing tools/llama_runtime/build.py now applies and records embedding.patch for all packaged CPU variants. MemoryRetrievalBenchmarkTest checks A→A and A→B→A directly against the engine (no vector cache) before timing. It rejects nonfinite, empty, zero or input-insensitive vectors and max element differences over 1e-5. report.py also checks original body cosines are independent of FLAT vs conditional hierarchy policy, plus complete case coverage and completed generation.

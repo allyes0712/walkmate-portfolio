@@ -1,0 +1,174 @@
+{
+  "answers": {
+    "S1-before-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S1-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S1-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S1-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S2-before-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S2-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S2-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S2-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S3-before-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S3-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S3-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": false
+    },
+    "S3-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": false
+    },
+    "S4-before-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": false
+    },
+    "S4-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": true
+    },
+    "S4-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S4-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S5-before-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": false
+    },
+    "S5-after-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S5-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S5-after-control": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S6-before-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S6-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S6-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S6-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S7-before-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S7-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": false,
+      "L2_INDEX": false
+    },
+    "S7-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S7-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S8-before-target": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S8-after-target": {
+      "FLAT": false,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": false
+    },
+    "S8-before-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    },
+    "S8-after-control": {
+      "FLAT": true,
+      "CONDITIONAL_HIERARCHY": true,
+      "L2_INDEX": true
+    }
+  },
+  "scenarioNotes": {
+    "S1": "새 기억 한 줄에 반사띠와 손전등이 모두 남았다. 활동/산책 22개의 관계 정리는 중단됐다. 검색은 진행됐지만 새 기억이 세 방식 모두 4위로 밀려 실제 답에는 반사띠만 나왔다.",
+    "S2": "추출 모델은 크래커를 썼지만 reason을 비워 앱 파서가 제외했다. 이 발화로 갱신된 후보는 없다. 기본은 기존 작은 물병을 찾아 전후 모두 물병만 답했고, 조건부와 L2_INDEX는 물병 기억도 고르지 못했다.",
+    "S3": "우비 선호가 추출됐지만 L1 모델은 빈 배열을 반환했다. 기본 검색은 예전 우산 1위와 새 우비 2위를 함께 주입하고도 우산을 답했다. 조건부 보정에서 우비는 5위, L2_INDEX에서는 선택 주제 밖이었다. 세 방식 모두 실제 최신 선호를 놓쳤다.",
+    "S4": "기준선에서 모델은 어머니의 내리막(M05)을 그늘길(M03)의 구체화로 오판해 하나로 투영했다. 발화 후에는 세 방식 모두 새 잔디밭 기억을 1위로 전달했다. 기본·조건부는 그래도 그늘길을 답했다. L2_INDEX는 장소/잔디밭에서 새 기억 하나만 골라 잔디밭을 답했지만, 발화 전에도 모자 기억만으로 같은 답을 했었다.",
+    "S5": "활동/산책 22개에서 관계 판정이 중단됐지만, 촬영 질문에서는 세 방식 모두 촬영 때 장갑을 벗는 새 기억을 1위로 주입해 맞혔다. 발화 전 조건부 답은 출발 선호만 기억으로 언급하고 촬영은 제안으로 표현했다. 발화 후 출발 대조 질문에서 조건부와 L2_INDEX는 기존 장갑을 보존했고, 기본은 기존 기억을 놓치고 되물었다.",
+    "S6": "새 발화가 JSON 구문 오류로 추출되지 않았다. 세 방식 모두 숲길에서 새소리를 좋아한 M19를 노래 맞히기 놀이 질문에 가져와 동요와 스피커를 말하지 못했다. 혼자 걷는 대조 질문에서는 새소리를 골랐다.",
+    "S7": "두 기억의 근거 시각은 같다. 새 추출은 계단 선호를 reason에만 남겼고, 검색·답변 본문은 ‘엄마와 산책을 마치고 내려올 때’였다. 공통 주제의 22개 제한으로 관계를 검사하지 못했다. 기본은 예전 내리막만 답했고, 조건부는 지금은 계단이라고 단정했다. L2_INDEX는 새 ID까지 골랐지만 계단이라고 먼저 단정한 뒤 되물었다.",
+    "S8": "새 추출의 본문과 근거 모두 패딩 선호를 잃었다. 세 방식의 갱신 후 프롬프트는 완전히 같았다. 기본은 날씨를 물어 개인 선호를 확인하지 못했다. 조건부는 바람막이가 편한지 유도형으로 확인해 최소 기준을 충족했고, L2_INDEX는 바람막이라고 단정했다. 어느 답변도 충돌 자체를 설명하지 않았다. 발화 전 기본 답변은 바람막이를 골랐으나 과거 기록의 12도를 현재처럼 말했다."
+  }
+}

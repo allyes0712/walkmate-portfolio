@@ -24,3 +24,4 @@ def generate(
         teacher_model=teacher_model or generation.get("teacher_model") or "gemma4:31b",
     )
     return build_dataset(ns)
+

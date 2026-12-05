@@ -1,0 +1,87 @@
+{
+  "testRawSha256": "a62080f9a9f96d08b12451ff672dfb1160afb3fabad07565379ba2be46ea6df6",
+  "frozen": {
+    "devRawSha256": "fbf029784790855d024512b2e21f59d0d4335ac2bf301a13243e5bf311bd2437",
+    "thresholds": {
+      "CONDITIONAL_HIERARCHY": 0.6,
+      "FLAT": 0.6,
+      "L2_INDEX": 0.6
+    },
+    "rule": "Recall loss <= .02 vs .4; minimize negative FPR; maximize returned precision; lower threshold tie-break"
+  },
+  "results": [
+    {
+      "mode": "CONDITIONAL_HIERARCHY",
+      "threshold": 0.4,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.38888888888888884,
+      "positiveMacroRecallAtK": 1.0,
+      "allQueryMicroReturnedPrecision": 0.30434782608695654,
+      "negativeFalseRetrievalRate": 0.875,
+      "positiveEmptyRate": 0
+    },
+    {
+      "mode": "CONDITIONAL_HIERARCHY",
+      "threshold": 0.6,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.3333333333333333,
+      "positiveMacroRecallAtK": 0.8541666666666666,
+      "allQueryMicroReturnedPrecision": 0.5581395348837209,
+      "negativeFalseRetrievalRate": 0.375,
+      "positiveEmptyRate": 0.08333333333333333
+    },
+    {
+      "mode": "FLAT",
+      "threshold": 0.4,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.38888888888888884,
+      "positiveMacroRecallAtK": 1.0,
+      "allQueryMicroReturnedPrecision": 0.30434782608695654,
+      "negativeFalseRetrievalRate": 0.875,
+      "positiveEmptyRate": 0
+    },
+    {
+      "mode": "FLAT",
+      "threshold": 0.6,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.3333333333333333,
+      "positiveMacroRecallAtK": 0.8541666666666666,
+      "allQueryMicroReturnedPrecision": 0.5581395348837209,
+      "negativeFalseRetrievalRate": 0.375,
+      "positiveEmptyRate": 0.08333333333333333
+    },
+    {
+      "mode": "L2_INDEX",
+      "threshold": 0.4,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.16666666666666666,
+      "positiveMacroRecallAtK": 0.4166666666666667,
+      "allQueryMicroReturnedPrecision": 0.2553191489361702,
+      "negativeFalseRetrievalRate": 0.625,
+      "positiveEmptyRate": 0
+    },
+    {
+      "mode": "L2_INDEX",
+      "threshold": 0.6,
+      "cases": 32,
+      "positiveCases": 24,
+      "negativeCases": 8,
+      "positiveMacroPrecisionAtK": 0.16666666666666666,
+      "positiveMacroRecallAtK": 0.4166666666666667,
+      "allQueryMicroReturnedPrecision": 0.5454545454545454,
+      "negativeFalseRetrievalRate": 0.375,
+      "positiveEmptyRate": 0.4583333333333333
+    }
+  ],
+  "caveat": "Small synthetic, author-labeled set; no human label review, no latency remeasurement."
+}

@@ -25,3 +25,4 @@ def parse_json_object(text: str) -> tuple[Any | None, bool, str | None]:
             except json.JSONDecodeError as exc:
                 return None, False, f"invalid_json: {exc}"
         return None, False, "invalid_json"
+

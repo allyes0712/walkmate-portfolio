@@ -1,0 +1,154 @@
+{
+  "workspaceId": "walkmate-public-sample",
+  "source": "합성 예시 · 가랑비 산책",
+  "model": null,
+  "state": {
+    "version": 1,
+    "domains": [
+      {
+        "id": "WEATHER",
+        "label": "날씨",
+        "source": "history",
+        "fields": [
+          "WEATHER"
+        ]
+      },
+      {
+        "id": "LOCATION",
+        "label": "장소",
+        "source": "history",
+        "fields": [
+          "LOCATION"
+        ]
+      },
+      {
+        "id": "ROUTE",
+        "label": "경로",
+        "source": "history",
+        "fields": [
+          "ROUTE"
+        ]
+      },
+      {
+        "id": "MEDIA",
+        "label": "미디어",
+        "source": "history",
+        "fields": [
+          "MEDIA"
+        ]
+      },
+      {
+        "id": "ACTIVITY",
+        "label": "활동",
+        "source": "history",
+        "fields": [
+          "WALK"
+        ]
+      },
+      {
+        "id": "TIME",
+        "label": "시간",
+        "source": "history",
+        "fields": [
+          "TIME"
+        ]
+      },
+      {
+        "id": "PHOTO",
+        "label": "사진",
+        "source": "history",
+        "fields": [
+          "PHOTO"
+        ]
+      },
+      {
+        "id": "VISUAL_THEME",
+        "label": "시각 테마",
+        "source": "history",
+        "fields": [
+          "VISUAL_THEME"
+        ]
+      },
+      {
+        "id": "COLOR_FIND",
+        "label": "색상 탐색",
+        "source": "history",
+        "fields": [
+          "COLOR_FIND"
+        ]
+      },
+      {
+        "id": "MOOD",
+        "label": "감정",
+        "source": "semantic",
+        "fields": []
+      },
+      {
+        "id": "PHYSICAL",
+        "label": "신체",
+        "source": "semantic",
+        "fields": []
+      },
+      {
+        "id": "RELATIONSHIP",
+        "label": "관계",
+        "source": "semantic",
+        "fields": []
+      },
+      {
+        "id": "WORK",
+        "label": "업무",
+        "source": "semantic",
+        "fields": []
+      },
+      {
+        "id": "FOOD",
+        "label": "음식",
+        "source": "semantic",
+        "fields": []
+      },
+      {
+        "id": "OTHER",
+        "label": "미분류",
+        "source": "semantic",
+        "fields": []
+      }
+    ],
+    "claims": [
+      {
+        "id": "sample-claim",
+        "expression": "가랑비에는 작은 우산을 선호한다.",
+        "reason": "가랑비에는 작은 우산이 편해.",
+        "topic": "가랑비 산책",
+        "sentiment": "positive",
+        "profile_type": "preference",
+        "sourceMessageId": "sample-message",
+        "historyId": "sample-walk",
+        "mediaId": null,
+        "historyFields": [
+          "WEATHER"
+        ],
+        "createdAt": 0,
+        "origin": "import"
+      }
+    ],
+    "topics": [
+      {
+        "id": "topic_8bc38019-93ed-4b2d-ac4d-0de6def16c60",
+        "name": "가랑비 산책",
+        "parent": "WEATHER",
+        "aliases": [],
+        "mergedInto": null
+      }
+    ],
+    "links": [
+      {
+        "claimId": "sample-claim",
+        "topicId": "topic_8bc38019-93ed-4b2d-ac4d-0de6def16c60",
+        "method": "합성 예시"
+      }
+    ],
+    "merges": []
+  },
+  "audit": []
+}

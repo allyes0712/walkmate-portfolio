@@ -1,0 +1,1 @@
+-keep class com.example.chatagent.platform.ai.runtime.NativeGemmaTokenizer { *; }

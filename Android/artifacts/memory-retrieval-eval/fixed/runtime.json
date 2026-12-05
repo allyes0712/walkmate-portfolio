@@ -1,0 +1,18 @@
+{
+  "llama_commit": "c479922ac520a08969b4c1dc154d7bbb3c386d85",
+  "bridge_commit": "c292c068bdd258203dd41fc6d0f08578eddd59f3",
+  "ndk": "29.0.13846066",
+  "embedding_patch_sha256": "3e42b7d2af8bd98c249cf7d7919f0f33894fe6fe0c0181e8caab9c8bc2047ace",
+  "performance_patch_sha256": "9f014ddd1d1b0aca09b4b2527994238f04d721bed9dc566751a5833000181fe3",
+  "bridge_patch_sha256": "31c98fac2d31c4dba82f61fd91870502a1b8329318e64ebe723b5cb62ead1fc7",
+  "libraries": {
+    "jni/arm64-v8a/librnllama.so": "1f67a1ac05d41f18e1b5563454b6f3e93734939859e2864387a4023a1de480cb",
+    "jni/arm64-v8a/librnllama_v8.so": "1f67a1ac05d41f18e1b5563454b6f3e93734939859e2864387a4023a1de480cb",
+    "jni/arm64-v8a/librnllama_v8_2.so": "9753948985f5431a8120f0b3c5e7d417e6cdcd3d4bab98d18ba9a625037250aa",
+    "jni/arm64-v8a/librnllama_v8_2_dotprod.so": "8ed413a5aa3ed3b5eb6ac3cb799b92d2e71901c85de2ed4e42124f0f03b76685",
+    "jni/arm64-v8a/librnllama_v8_2_i8mm.so": "a708ad897cffc205494530c6a6e04acc3f35cda71502f8f592af15a705b4651b",
+    "jni/arm64-v8a/librnllama_v8_2_dotprod_i8mm.so": "2a8dcd1e4db4ffa129d0930a558f374d6cca00b7ccf104a172a75d833b225c20",
+    "jni/x86_64/librnllama.so": "2270f77bb3bb28957ef19741b44a1c3b99412853604114ecb9bf8d7fa25d2064",
+    "jni/x86_64/librnllama_x86_64.so": "2270f77bb3bb28957ef19741b44a1c3b99412853604114ecb9bf8d7fa25d2064"
+  }
+}

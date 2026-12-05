@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>경로에 연결된 주소 alias</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+<main id="alias-viewer">
+  <header>
+    <div><h1>경로에 연결된 주소 alias</h1><p id="snapshot" class="secondary"></p></div>
+    <span class="offline">오프라인 · 읽기 전용 스냅샷</span>
+  </header>
+  <div class="controls">
+    <label>기록 선택<select id="history-select"></select></label>
+    <label>주소 alias 검색<input id="alias-search" type="search" placeholder="주소·도로명·주변 장소명" autocomplete="off"></label>
+    <label>저장된 alias 유형<select id="type-select"><option value="">전체 유형</option></select></label>
+    <button id="clear" type="button">전체 보기</button>
+  </div>
+  <p id="result-summary" aria-live="polite"></p>
+  <div class="workspace">
+    <section class="map-area" aria-label="경로와 주소 조회 셀 지도">
+      <div class="map-wrap">
+        <svg id="map" role="img" aria-labelledby="map-title map-description">
+          <title id="map-title">실제 기록 경로와 연결된 50m 주소 셀</title>
+          <desc id="map-description">빨간 원은 경로 시작, 파란 네모는 경로 끝입니다. 주소 셀을 누르면 저장된 alias를 확인할 수 있습니다. 동일한 정보는 우측 목록에서도 조회할 수 있습니다.</desc>
+        </svg>
+        <div class="map-buttons"><button id="zoom-in" aria-label="지도 확대">＋</button><button id="zoom-out" aria-label="지도 축소">−</button><button id="fit">범위 맞춤</button></div>
+        <div id="tooltip" role="tooltip" hidden></div>
+        <div class="map-bottom"><span id="scale"></span><span>배경: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a> · <a href="https://download.geofabrik.de/asia/south-korea.html" target="_blank" rel="noreferrer">Geofabrik</a></span></div>
+      </div>
+      <div class="legend">
+        <span><i class="route-key"></i>실제 기록 경로</span><span><i class="start-key"></i>시작</span><span><i class="end-key"></i>끝</span>
+        <span><i class="slow-key"></i>SLOW 셀</span><span><i class="fast-key"></i>FAST 출발·도착 셀</span><span><i class="match-key"></i>alias 일치</span>
+      </div>
+      <p class="secondary">셀은 주소를 조회한 위치이며, alias 장소 자체의 좌표가 아닙니다. 경로·셀·alias는 실제 Room DB에서 가져왔습니다.</p>
+      <details id="history-detail"><summary>선택한 기록 / 연결된 기록</summary><div id="history-info"></div></details>
+    </section>
+    <aside aria-label="저장된 주소 alias 상세">
+      <div id="selection" aria-live="polite"></div>
+      <div class="list-heading"><h2 id="list-title">연결된 alias</h2><span id="list-count" class="secondary"></span></div>
+      <p id="list-note" class="secondary">이름을 누르면 해당 alias와 연결된 셀을 강조합니다.</p>
+      <div id="alias-list"></div>
+      <button id="show-more" type="button" hidden>더 보기</button>
+    </aside>
+  </div>
+  <footer>개인 위치 데이터가 포함되어 있습니다. 이 파일은 네트워크 없이 열리며, 기록이나 위치를 외부로 전송하지 않습니다. DB 이후 변경은 자동 반영되지 않습니다.</footer>
+</main>
+<script id="alias-data" type="application/json">__DATA__</script>
+<script id="basemap-data" type="application/json">__BASEMAP__</script>
+<script>/* __D3_LICENSE__ */
+__D3__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>

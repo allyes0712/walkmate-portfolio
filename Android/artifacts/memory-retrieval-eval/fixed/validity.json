@@ -1,0 +1,9 @@
+{
+  "validForMethodComparison": true,
+  "tolerance": 0.0001,
+  "probePassed": true,
+  "coveragePassed": true,
+  "complete": true,
+  "mismatchedCases": [],
+  "note": "동일 질문·본문의 원래 유사도는 방식 간 같아야 함. 불일치 시 지표는 현재 런타임 관측값일 뿐 검색 정책의 우열을 검증하지 못함."
+}

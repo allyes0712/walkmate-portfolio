@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="external_pictures" path="Pictures" />
+    <cache-path name="camera_temp" path="images" />
+    <cache-path name="backup_files" path="backups" />
+    <files-path name="history_photos" path="history_photos" />
+</paths>

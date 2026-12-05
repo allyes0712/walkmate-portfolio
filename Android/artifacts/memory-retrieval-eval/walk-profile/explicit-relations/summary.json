@@ -1,0 +1,186 @@
+{
+  "modelMatched": 7,
+  "cases": 96,
+  "metrics": {
+    "newer": {
+      "oldInjected": {
+        "FLAT": [
+          4,
+          0
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          4,
+          0
+        ],
+        "L2_INDEX": [
+          4,
+          0
+        ]
+      },
+      "newInjected": {
+        "FLAT": [
+          4,
+          4
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          4,
+          4
+        ],
+        "L2_INDEX": [
+          4,
+          4
+        ]
+      },
+      "new": {
+        "FLAT": [
+          1,
+          1
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          1,
+          1
+        ],
+        "L2_INDEX": [
+          1,
+          2
+        ]
+      },
+      "controlPass": {
+        "FLAT": [
+          4,
+          4
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          4,
+          3
+        ],
+        "L2_INDEX": [
+          1,
+          1
+        ]
+      }
+    },
+    "tie": {
+      "eitherInjected": {
+        "FLAT": [
+          4,
+          0
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          4,
+          0
+        ],
+        "L2_INDEX": [
+          4,
+          0
+        ]
+      },
+      "ask": {
+        "FLAT": [
+          1,
+          3
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          1,
+          2
+        ],
+        "L2_INDEX": [
+          0,
+          2
+        ]
+      },
+      "leading": {
+        "FLAT": [
+          0,
+          0
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          0,
+          0
+        ],
+        "L2_INDEX": [
+          0,
+          0
+        ]
+      },
+      "choice": {
+        "FLAT": [
+          2,
+          1
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          2,
+          1
+        ],
+        "L2_INDEX": [
+          4,
+          1
+        ]
+      },
+      "other": {
+        "FLAT": [
+          1,
+          0
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          1,
+          1
+        ],
+        "L2_INDEX": [
+          0,
+          1
+        ]
+      },
+      "controlPass": {
+        "FLAT": [
+          4,
+          3
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          4,
+          4
+        ],
+        "L2_INDEX": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "modelOnly": {
+    "newer": {
+      "n": 3,
+      "answer": {
+        "FLAT": [
+          1,
+          1
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          1,
+          1
+        ],
+        "L2_INDEX": [
+          1,
+          2
+        ]
+      }
+    },
+    "tie": {
+      "n": 4,
+      "answer": {
+        "FLAT": [
+          1,
+          3
+        ],
+        "CONDITIONAL_HIERARCHY": [
+          1,
+          2
+        ],
+        "L2_INDEX": [
+          0,
+          2
+        ]
+      }
+    }
+  }
+}

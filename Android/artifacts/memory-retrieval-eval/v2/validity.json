@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "validForMethodComparison": true,
+    "tolerance": 0.0001,
+    "probePassed": true,
+    "coveragePassed": true,
+    "complete": true,
+    "mismatchedCases": [],
+    "note": "\ub3d9\uc77c \uc9c8\ubb38\u00b7\ubcf8\ubb38\uc758 \uc6d0\ub798 \uc720\uc0ac\ub3c4\ub294 \ubc29\uc2dd \uac04 \uac19\uc544\uc57c \ud568. \ubd88\uc77c\uce58 \uc2dc \uc9c0\ud45c\ub294 \ud604\uc7ac \ub7f0\ud0c0\uc784 \uad00\uce21\uac12\uc77c \ubfd0 \uac80\uc0c9 \uc815\ucc45\uc758 \uc6b0\uc5f4\uc744 \uac80\uc99d\ud558\uc9c0 \ubabb\ud568."
+  },
+  "test": {
+    "validForMethodComparison": true,
+    "tolerance": 0.0001,
+    "probePassed": true,
+    "coveragePassed": true,
+    "complete": true,
+    "mismatchedCases": [],
+    "note": "\ub3d9\uc77c \uc9c8\ubb38\u00b7\ubcf8\ubb38\uc758 \uc6d0\ub798 \uc720\uc0ac\ub3c4\ub294 \ubc29\uc2dd \uac04 \uac19\uc544\uc57c \ud568. \ubd88\uc77c\uce58 \uc2dc \uc9c0\ud45c\ub294 \ud604\uc7ac \ub7f0\ud0c0\uc784 \uad00\uce21\uac12\uc77c \ubfd0 \uac80\uc0c9 \uc815\ucc45\uc758 \uc6b0\uc5f4\uc744 \uac80\uc99d\ud558\uc9c0 \ubabb\ud568."
+  }
+}

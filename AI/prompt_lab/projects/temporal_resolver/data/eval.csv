@@ -18,3 +18,4 @@ id,date_evidence,time_evidence,expected_scope,expected_direction,expected_amount
 17,그저께,,span,-1,2,day,calendar,false,이전 달력 하루
 18,오늘,,span,0,0,day,calendar,false,현재 달력 하루
 19,내일,,span,1,1,day,calendar,false,다음 달력 하루
+

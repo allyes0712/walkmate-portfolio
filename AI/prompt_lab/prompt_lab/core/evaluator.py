@@ -101,3 +101,4 @@ def coerce_expected(value: Any) -> Any:
         return int(text)
     except ValueError:
         return text
+

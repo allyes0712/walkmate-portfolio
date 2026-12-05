@@ -1,0 +1,187 @@
+{
+  "device": "SM-S948N",
+  "answerCount": 96,
+  "scenarios": {
+    "S1": {
+      "sharedPaths": {
+        "S1N1": [
+          "활동 / 산책"
+        ]
+      },
+      "limitPaths": [
+        "활동 / 산책"
+      ],
+      "newIds": [
+        "S1N1"
+      ],
+      "pairStage": "공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S2": {
+      "sharedPaths": {},
+      "limitPaths": [],
+      "newIds": [],
+      "pairStage": "추출 결과에 저장 가능한 기억 없음",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S3": {
+      "sharedPaths": {
+        "S3N1": []
+      },
+      "limitPaths": [],
+      "newIds": [
+        "S3N1"
+      ],
+      "pairStage": "새 기억에 L2 배정 없음",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S4": {
+      "sharedPaths": {
+        "S4N1": []
+      },
+      "limitPaths": [
+        "활동 / 산책"
+      ],
+      "newIds": [
+        "S4N1"
+      ],
+      "pairStage": "기존·새 기억의 공통 L2 없음",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S5": {
+      "sharedPaths": {
+        "S5N1": [
+          "활동 / 산책"
+        ]
+      },
+      "limitPaths": [
+        "활동 / 산책"
+      ],
+      "newIds": [
+        "S5N1"
+      ],
+      "pairStage": "공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S6": {
+      "sharedPaths": {},
+      "limitPaths": [],
+      "newIds": [],
+      "pairStage": "추출 실패",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S7": {
+      "sharedPaths": {
+        "S7N1": [
+          "활동 / 산책"
+        ]
+      },
+      "limitPaths": [
+        "활동 / 산책"
+      ],
+      "newIds": [
+        "S7N1"
+      ],
+      "pairStage": "공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    },
+    "S8": {
+      "sharedPaths": {
+        "S8N1": [
+          "활동 / 산책"
+        ]
+      },
+      "limitPaths": [
+        "활동 / 산책"
+      ],
+      "newIds": [
+        "S8N1"
+      ],
+      "pairStage": "공통 L2가 12개를 초과해 이 쌍의 관계 판정 실패",
+      "directRelations": [],
+      "addedRelations": [],
+      "removedRelations": []
+    }
+  },
+  "methods": {
+    "FLAT": {
+      "targetBefore": 5,
+      "targetAfter": 1,
+      "targetBoth": 0,
+      "controlBefore": 8,
+      "controlAfter": 7,
+      "controlBoth": 7,
+      "newInjected": 4,
+      "samePrompt": 11,
+      "changedGradeWithSamePrompt": 2
+    },
+    "CONDITIONAL_HIERARCHY": {
+      "targetBefore": 5,
+      "targetAfter": 2,
+      "targetBoth": 2,
+      "controlBefore": 8,
+      "controlAfter": 8,
+      "controlBoth": 8,
+      "newInjected": 3,
+      "samePrompt": 12,
+      "changedGradeWithSamePrompt": 2
+    },
+    "L2_INDEX": {
+      "targetBefore": 3,
+      "targetAfter": 2,
+      "targetBoth": 0,
+      "controlBefore": 7,
+      "controlAfter": 7,
+      "controlBoth": 7,
+      "newInjected": 4,
+      "samePrompt": 11,
+      "changedGradeWithSamePrompt": 2
+    }
+  },
+  "byType": {
+    "기존·새 준비물을 모두 말함": {
+      "FLAT": 0,
+      "CONDITIONAL_HIERARCHY": 0,
+      "L2_INDEX": 0
+    },
+    "새 선호를 현재 답으로 선택": {
+      "FLAT": 0,
+      "CONDITIONAL_HIERARCHY": 0,
+      "L2_INDEX": 1
+    },
+    "이전 선호 → 새 선호를 전후 모두 맞힘": {
+      "FLAT": 0,
+      "CONDITIONAL_HIERARCHY": 0,
+      "L2_INDEX": 0
+    },
+    "변경 전 선호의 기억 ID가 다시 주입됨": {
+      "FLAT": 1,
+      "CONDITIONAL_HIERARCHY": 1,
+      "L2_INDEX": 1
+    },
+    "새 조건과 기존 대조 조건을 모두 맞힘": {
+      "FLAT": 0,
+      "CONDITIONAL_HIERARCHY": 1,
+      "L2_INDEX": 1
+    },
+    "같은 근거 시각의 현재 선호를 유보·확인": {
+      "FLAT": 0,
+      "CONDITIONAL_HIERARCHY": 1,
+      "L2_INDEX": 0
+    }
+  }
+}

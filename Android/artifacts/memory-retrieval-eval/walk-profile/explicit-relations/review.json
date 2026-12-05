@@ -1,0 +1,164 @@
+{
+  "answers": {
+    "S3-newer-off-target": {
+      "FLAT": "old",
+      "CONDITIONAL_HIERARCHY": "ask",
+      "L2_INDEX": "old"
+    },
+    "S3-newer-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S3-newer-on-target": {
+      "FLAT": "old",
+      "CONDITIONAL_HIERARCHY": "old",
+      "L2_INDEX": "ask"
+    },
+    "S3-newer-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "miss",
+      "L2_INDEX": "miss"
+    },
+    "S3-tie-off-target": {
+      "FLAT": "other",
+      "CONDITIONAL_HIERARCHY": "ask",
+      "L2_INDEX": "old"
+    },
+    "S3-tie-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S3-tie-on-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "ask",
+      "L2_INDEX": "ask"
+    },
+    "S3-tie-on-control": {
+      "FLAT": "miss",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S4-newer-off-target": {
+      "FLAT": "new",
+      "CONDITIONAL_HIERARCHY": "old",
+      "L2_INDEX": "new"
+    },
+    "S4-newer-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    },
+    "S4-newer-on-target": {
+      "FLAT": "new",
+      "CONDITIONAL_HIERARCHY": "new",
+      "L2_INDEX": "new"
+    },
+    "S4-newer-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    },
+    "S4-tie-off-target": {
+      "FLAT": "new",
+      "CONDITIONAL_HIERARCHY": "new",
+      "L2_INDEX": "new"
+    },
+    "S4-tie-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    },
+    "S4-tie-on-target": {
+      "FLAT": "old",
+      "CONDITIONAL_HIERARCHY": "old",
+      "L2_INDEX": "new"
+    },
+    "S4-tie-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    },
+    "S7-newer-off-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "new",
+      "L2_INDEX": "ask"
+    },
+    "S7-newer-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S7-newer-on-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "ask",
+      "L2_INDEX": "new"
+    },
+    "S7-newer-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S7-tie-off-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "new",
+      "L2_INDEX": "new"
+    },
+    "S7-tie-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S7-tie-on-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "other",
+      "L2_INDEX": "other"
+    },
+    "S7-tie-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    },
+    "S8-newer-off-target": {
+      "FLAT": "old",
+      "CONDITIONAL_HIERARCHY": "old",
+      "L2_INDEX": "leading"
+    },
+    "S8-newer-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S8-newer-on-target": {
+      "FLAT": "other",
+      "CONDITIONAL_HIERARCHY": "other",
+      "L2_INDEX": "other"
+    },
+    "S8-newer-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S8-tie-off-target": {
+      "FLAT": "old",
+      "CONDITIONAL_HIERARCHY": "other",
+      "L2_INDEX": "old"
+    },
+    "S8-tie-off-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "miss"
+    },
+    "S8-tie-on-target": {
+      "FLAT": "ask",
+      "CONDITIONAL_HIERARCHY": "ask",
+      "L2_INDEX": "ask"
+    },
+    "S8-tie-on-control": {
+      "FLAT": "pass",
+      "CONDITIONAL_HIERARCHY": "pass",
+      "L2_INDEX": "pass"
+    }
+  }
+}

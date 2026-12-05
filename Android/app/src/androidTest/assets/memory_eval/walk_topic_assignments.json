@@ -1,0 +1,348 @@
+{
+  "inputSHA256": {
+    "seo-yujin.json": "6f6ea922ca1eb2623c64b7c5d03ef1f32c83a9afcb3730c4609fe4793d8f51dd",
+    "memory_topic_l1.md": "a0d244170f04a325f07f90c3e8135a4543d4c512f3c36a486043c0464b2135fa",
+    "memory_topic_l2.md": "9b9d65d8b5f127f67f372547488fb1f2cf6895cd8d5c25500702742934a72854"
+  },
+  "device": "SM-S948N",
+  "model": "google_gemma-4-E2B-it-Q4_K_M.gguf",
+  "assignments": [
+    {
+      "claimId": "M01",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M02",
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "강바람",
+      "l2Label": "강바람"
+    },
+    {
+      "claimId": "M03",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "나무그늘길",
+      "l2Label": "나무 그늘길"
+    },
+    {
+      "claimId": "M04",
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "햇빛",
+      "l2Label": "햇빛"
+    },
+    {
+      "claimId": "M05",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M05",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "나무그늘길",
+      "l2Label": "나무 그늘길"
+    },
+    {
+      "claimId": "M06",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M07",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "운동",
+      "l2Label": "운동"
+    },
+    {
+      "claimId": "M07",
+      "l1Key": "HEALTH",
+      "l1Label": "건강",
+      "l2Key": "숨참기",
+      "l2Label": "숨참기"
+    },
+    {
+      "claimId": "M08",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "자전거통행",
+      "l2Label": "자전거 통행"
+    },
+    {
+      "claimId": "M09",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M10",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M10",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "나무그늘길",
+      "l2Label": "나무 그늘길"
+    },
+    {
+      "claimId": "M11",
+      "l1Key": "FOOD",
+      "l1Label": "음식",
+      "l2Key": "면셔츠",
+      "l2Label": "면 셔츠"
+    },
+    {
+      "claimId": "M12",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M13",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "나무데크",
+      "l2Label": "나무 데크"
+    },
+    {
+      "claimId": "M14",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "포장길",
+      "l2Label": "포장길"
+    },
+    {
+      "claimId": "M15",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M16",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M17",
+      "l1Key": "FOOD",
+      "l1Label": "음식",
+      "l2Key": "물병",
+      "l2Label": "물병"
+    },
+    {
+      "claimId": "M18",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M19",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M19",
+      "l1Key": "MEDIA",
+      "l1Label": "미디어",
+      "l2Key": "새소리듣기",
+      "l2Label": "새소리 듣기"
+    },
+    {
+      "claimId": "M20",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M20",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "나무그늘길",
+      "l2Label": "나무 그늘길"
+    },
+    {
+      "claimId": "M21",
+      "l1Key": "MEDIA",
+      "l1Label": "미디어",
+      "l2Key": "음악",
+      "l2Label": "음악"
+    },
+    {
+      "claimId": "M21",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M22",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M23",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "길",
+      "l2Label": "길"
+    },
+    {
+      "claimId": "M24",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M25",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M25",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "길",
+      "l2Label": "길"
+    },
+    {
+      "claimId": "M26",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "포장길",
+      "l2Label": "포장길"
+    },
+    {
+      "claimId": "M27",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M28",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "겹쳐입기",
+      "l2Label": "겹쳐 입기"
+    },
+    {
+      "claimId": "M29",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M30",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "길",
+      "l2Label": "길"
+    },
+    {
+      "claimId": "M30",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "휴식",
+      "l2Label": "휴식"
+    },
+    {
+      "claimId": "M31",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M32",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "길",
+      "l2Label": "길"
+    },
+    {
+      "claimId": "M33",
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "강바람",
+      "l2Label": "강바람"
+    },
+    {
+      "claimId": "M34",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M35",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M36",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "운동",
+      "l2Label": "운동"
+    },
+    {
+      "claimId": "M37",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "길",
+      "l2Label": "길"
+    },
+    {
+      "claimId": "M38",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "산책",
+      "l2Label": "산책"
+    },
+    {
+      "claimId": "M39",
+      "l1Key": "LOCATION",
+      "l1Label": "장소",
+      "l2Key": "포장길",
+      "l2Label": "포장길"
+    },
+    {
+      "claimId": "M40",
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "눈송이",
+      "l2Label": "눈송이"
+    }
+  ],
+  "unassigned": []
+}

@@ -66,3 +66,4 @@ def _validate(value: Any, schema: dict[str, Any], path: str, errors: list[Schema
 
 def _enum_allows_null(schema: dict[str, Any]) -> bool:
     return schema.get("type") == "enum" and None in schema.get("values", [])
+

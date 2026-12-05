@@ -13,7 +13,10 @@ local.properties
 *.apk
 .env
 .env.*
-AI/prompt_lab/temporal_sft/data/
+!Android/modules/ai-engine/libs/llamacpp-fixed.aar
+!Android/modules/ai-engine/src/androidTest/assets/native-metrics-fixture.gguf
 AI/prompt_lab/results/*
 !AI/prompt_lab/results/temporal_smoke_v1/
+!AI/prompt_lab/results/temp_resolver_prompt_test_v3.jsonl
+!AI/prompt_lab/results/temp_resolver_prompt_test_v3.summary.csv
 .last_generation_path

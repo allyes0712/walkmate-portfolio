@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">walkmate</string>
+    <string name="compare_similar_walk">이 길과 비슷한 다른 길</string>
+    <string name="compare_selected_walk">선택한 산책과 비슷한 길</string>
+    <string name="course_comparison_title">비슷한 걷기 구간</string>
+    <string name="course_loading">걸었던 구간을 비교하고 있어요…</string>
+    <string name="course_record_missing">기준 산책 기록을 찾을 수 없어요.</string>
+    <string name="course_missing_walk">이 기록에는 위치와 시간이 연속으로 관측된 %1$dm 이상의 걷기 구간이 없어요.</string>
+    <string name="course_no_alternative">시작점이 가깝고 이 길과 일부가 겹치는 다른 길이 아직 없어요.</string>
+    <string name="course_base">기준 구간 · %1$s</string>
+    <string name="course_choose_base">기준 구간 변경</string>
+    <string name="course_candidate">추천 구간 · %1$s</string>
+    <string name="course_stats">%1$dm · 기록 시간 %2$s</string>
+    <string name="course_delta">거리 %1$+dm · 기록 시간 %2$s</string>
+    <string name="course_overlap">두 출발점 사이 직선거리 %1$dm · 추천 구간의 %2$d%%가 겹쳐요.</string>
+    <string name="course_longer">조금 더 길게</string>
+    <string name="course_shorter">조금 더 짧게</string>
+    <string name="course_map">기준 걷기 구간과 추천 구간 비교 지도</string>
+    <string name="course_legend_base">기준 길</string>
+    <string name="course_legend_shared">겹치는 길</string>
+    <string name="course_legend_new">추천 길에만 있음</string>
+    <string name="course_open_history">추천 구간의 원본 기록으로 새 대화</string>
+    <string name="course_close">닫기</string>
+</resources>

@@ -1,0 +1,60 @@
+project:
+  name: example_project
+  version: 1
+
+provider:
+  type: ollama
+  base_url: http://localhost:11434
+
+models:
+  eval:
+    - qwen3:1.7b
+
+prompt:
+  path: prompt.txt
+
+data:
+  path: data/eval.csv
+  format: csv
+
+input:
+  fields:
+    - text
+
+output:
+  schema:
+    type: object
+    required:
+      - label
+    fields:
+      label:
+        type: enum
+        values:
+          - positive
+          - negative
+      confidence:
+        type: number
+        nullable: true
+
+evaluation:
+  enabled: true
+  fields:
+    - path: label
+      expected_column: expected_label
+  metrics:
+    - valid_json
+    - schema_valid
+    - field_accuracy
+    - full_exact
+
+runner:
+  format: json
+  think: false
+  timeout_seconds: 300
+  options:
+    temperature: 0
+    num_predict: 128
+
+results:
+  root: ../../results
+

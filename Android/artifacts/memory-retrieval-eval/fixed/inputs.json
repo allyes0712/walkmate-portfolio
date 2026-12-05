@@ -1,0 +1,9 @@
+{
+  "app/src/androidTest/assets/memory_eval/fixture.json": "35b70c4238d21911a0ae5e1c4aa78fe03242a0005fd4f9529e9cc1d27dbea32b",
+  "app/src/main/java/com/example/chatagent/feature/memory/retrieval/HierarchySearchPolicy.kt": "a4de531ac47b0013123758b6f462045876e710ab9fc903fc81f16eafc9d678ed",
+  "app/src/main/java/com/example/chatagent/feature/memory/profile/RelevantProfileSelector.kt": "0df1e4873081cf5eb7681abce891a95cf84bec23d35a9d07794fcc49a175d19b",
+  "app/src/androidTest/java/com/example/chatagent/feature/chat/MemoryRetrievalBenchmarkTest.kt": "86e2742801947486f92e1572ea46471424786e7da815a686f3d58c07b71dd7cd",
+  "modules/ai-engine/libs/llamacpp-fixed.aar": "1a538d73791f19d9ea3dae7fbc2ac6147f6eeff927cb2be606aa34f8cb1a5672",
+  "modules/ai-engine/src/main/java/com/example/chatagent/platform/ai/runtime/EmbeddingEngineManager.kt": "6eec0363625829c253e904ba2736013c413312ea7f9efd73fdeaace8a443af40",
+  "tools/llama_runtime/embedding.patch": "3e42b7d2af8bd98c249cf7d7919f0f33894fe6fe0c0181e8caab9c8bc2047ace"
+}

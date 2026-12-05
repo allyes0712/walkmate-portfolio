@@ -1,0 +1,8 @@
+{
+  "input": "artifacts/memory-retrieval-eval/fixed/raw.json",
+  "sha256": "742a702d1f5eaf5984590e040faabf0d0dc5a25684611dd1c73860819e68e1ee",
+  "scope": "Exploratory replay; fixed candidate pools, ranking and hierarchy triggers. No latency/answer remeasurement.",
+  "precisionAtK": "Positive-query macro: relevant returned / k; unfilled slots count as zero.",
+  "returnedPrecision": "All-query micro: correct returned / all returned; null if none.",
+  "warning": "Legacy set is not held out. No production threshold is selected or changed."
+}

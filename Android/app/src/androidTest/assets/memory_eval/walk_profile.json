@@ -1,0 +1,1411 @@
+{
+  "asOfMs": 1796396400000,
+  "histories": [
+    {
+      "id": "W01",
+      "timestamp": 1775257800000,
+      "locationAddress": "대전 갑천 둔치",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 12.0,
+      "humidity": 55.0,
+      "walkDistanceMeters": 3200,
+      "walkDurationSeconds": 2520
+    },
+    {
+      "id": "W02",
+      "timestamp": 1776489600000,
+      "locationAddress": "대전 한밭수목원",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 22.0,
+      "humidity": 43.0,
+      "walkDistanceMeters": 2100,
+      "walkDurationSeconds": 2340
+    },
+    {
+      "id": "W03",
+      "timestamp": 1777767300000,
+      "locationAddress": "대전 보문산 자락",
+      "isWalkRecord": true,
+      "weather": "흐림",
+      "temperature": 16.0,
+      "humidity": 69.0,
+      "walkDistanceMeters": 2800,
+      "walkDurationSeconds": 3120
+    },
+    {
+      "id": "W04",
+      "timestamp": 1779010200000,
+      "locationAddress": "대전 갑천 자전거길 옆 보행로",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 20.0,
+      "humidity": 52.0,
+      "walkDistanceMeters": 3800,
+      "walkDurationSeconds": 2580
+    },
+    {
+      "id": "W05",
+      "timestamp": 1780716300000,
+      "locationAddress": "대전 서점 뒤 골목",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 27.0,
+      "humidity": 54.0,
+      "walkDistanceMeters": 1200,
+      "walkDurationSeconds": 1020
+    },
+    {
+      "id": "W06",
+      "timestamp": 1781995200000,
+      "locationAddress": "대전 유등천 산책로",
+      "isWalkRecord": true,
+      "weather": "흐림",
+      "temperature": 23.0,
+      "humidity": 87.0,
+      "walkDistanceMeters": 2400,
+      "walkDurationSeconds": 2100
+    },
+    {
+      "id": "W07",
+      "timestamp": 1783156200000,
+      "locationAddress": "대전 대전천 산책로",
+      "isWalkRecord": true,
+      "weather": "비",
+      "temperature": 24.0,
+      "humidity": 91.0,
+      "walkDistanceMeters": 1600,
+      "walkDurationSeconds": 1500
+    },
+    {
+      "id": "W08",
+      "timestamp": 1783818000000,
+      "locationAddress": "대전 도솔산 입구",
+      "isWalkRecord": true,
+      "weather": "비",
+      "temperature": 22.0,
+      "humidity": 93.0,
+      "walkDistanceMeters": 1900,
+      "walkDurationSeconds": 2220
+    },
+    {
+      "id": "W09",
+      "timestamp": 1784974500000,
+      "locationAddress": "대전 갑천 징검다리 앞",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 29.0,
+      "humidity": 72.0,
+      "walkDistanceMeters": 2600,
+      "walkDurationSeconds": 2280
+    },
+    {
+      "id": "W10",
+      "timestamp": 1786139400000,
+      "locationAddress": "대전 한밭수목원 바깥길",
+      "isWalkRecord": true,
+      "weather": "구름많음",
+      "temperature": 25.0,
+      "humidity": 81.0,
+      "walkDistanceMeters": 3000,
+      "walkDurationSeconds": 2400
+    },
+    {
+      "id": "W11",
+      "timestamp": 1787393100000,
+      "locationAddress": "대전 유등천 운동 구간",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 27.0,
+      "humidity": 65.0,
+      "walkDistanceMeters": 4100,
+      "walkDurationSeconds": 2700,
+      "mediaTitle": "저녁 박자",
+      "mediaArtist": "가상 연주자",
+      "isMediaPlaying": true
+    },
+    {
+      "id": "W12",
+      "timestamp": 1788593400000,
+      "locationAddress": "대전 보문산 숲길",
+      "isWalkRecord": true,
+      "weather": "흐림",
+      "temperature": 23.0,
+      "humidity": 68.0,
+      "walkDistanceMeters": 2000,
+      "walkDurationSeconds": 2760
+    },
+    {
+      "id": "W13",
+      "timestamp": 1789807200000,
+      "locationAddress": "대전 엑스포다리 북쪽",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 21.0,
+      "humidity": 57.0,
+      "walkDistanceMeters": 2300,
+      "walkDurationSeconds": 2640
+    },
+    {
+      "id": "W14",
+      "timestamp": 1790983800000,
+      "locationAddress": "대전 유성 온천공원",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 14.0,
+      "humidity": 60.0,
+      "walkDistanceMeters": 2700,
+      "walkDurationSeconds": 2340
+    },
+    {
+      "id": "W15",
+      "timestamp": 1792193400000,
+      "locationAddress": "대전 유성 온천공원",
+      "isWalkRecord": true,
+      "weather": "맑음",
+      "temperature": 14.0,
+      "humidity": 58.0,
+      "walkDistanceMeters": 1400,
+      "walkDurationSeconds": 2400
+    },
+    {
+      "id": "W16",
+      "timestamp": 1793178900000,
+      "locationAddress": "대전 갑천 보행교",
+      "isWalkRecord": true,
+      "weather": "구름많음",
+      "temperature": 13.0,
+      "humidity": 61.0,
+      "walkDistanceMeters": 2500,
+      "walkDurationSeconds": 2160
+    },
+    {
+      "id": "W17",
+      "timestamp": 1794039300000,
+      "locationAddress": "대전 대전천 둔치",
+      "isWalkRecord": true,
+      "weather": "흐림",
+      "temperature": 10.0,
+      "humidity": 64.0,
+      "walkDistanceMeters": 2400,
+      "walkDurationSeconds": 2100
+    },
+    {
+      "id": "W18",
+      "timestamp": 1794615600000,
+      "locationAddress": "대전 서점 뒤 주택가",
+      "isWalkRecord": true,
+      "weather": "구름많음",
+      "temperature": 9.0,
+      "humidity": 59.0,
+      "walkDistanceMeters": 1800,
+      "walkDurationSeconds": 1680
+    },
+    {
+      "id": "W19",
+      "timestamp": 1795597800000,
+      "locationAddress": "대전 한밭대로 옆 공원",
+      "isWalkRecord": true,
+      "weather": "흐림",
+      "temperature": 6.0,
+      "humidity": 74.0,
+      "walkDistanceMeters": 2200,
+      "walkDurationSeconds": 2040
+    },
+    {
+      "id": "W20",
+      "timestamp": 1796202000000,
+      "locationAddress": "대전 갑천 둔치",
+      "isWalkRecord": true,
+      "weather": "눈",
+      "temperature": 0.0,
+      "humidity": 86.0,
+      "walkDistanceMeters": 1500,
+      "walkDurationSeconds": 1620
+    }
+  ],
+  "memories": [
+    {
+      "id": "M01",
+      "pool": "base",
+      "historyId": "W01",
+      "sourceMessageId": "U01",
+      "expression": "쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다.",
+      "reason": "쌀쌀한 아침에 걸을 땐 패딩보다 지퍼 달린 얇은 바람막이가 좋아.",
+      "topic": "바람막이",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "쌀쌀한 아침"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "쌀쌀한 아침 산책에는 패딩보다 지퍼 달린 얇은 바람막이를 선호한다.",
+      "createdAt": 1775260620000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "바람막이",
+      "l2Label": "바람막이"
+    },
+    {
+      "id": "M02",
+      "pool": "extra",
+      "historyId": "W01",
+      "sourceMessageId": "U01",
+      "expression": "이날은 강바람에 손등이 시렸다.",
+      "reason": "오늘은 강바람에 손등이 시렸어.",
+      "topic": "손 시림",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "강바람"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날은 강바람에 손등이 시렸다.",
+      "createdAt": 1775260620000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "손 시림",
+      "l2Label": "손 시림"
+    },
+    {
+      "id": "M03",
+      "pool": "extra",
+      "historyId": "W02",
+      "sourceMessageId": "U02",
+      "expression": "햇볕이 강한 날에는 잔디밭보다 나무 그늘길을 선호한다.",
+      "reason": "햇볕이 센 날엔 탁 트인 잔디밭보다 나무 그늘길을 걷는 게 좋아.",
+      "topic": "그늘길",
+      "historyFields": [
+        "ROUTE",
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "ROUTE": "나무 그늘길",
+        "WEATHER": "햇볕"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "햇볕이 강한 날에는 잔디밭보다 나무 그늘길을 선호한다.",
+      "createdAt": 1776492240000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "그늘길",
+      "l2Label": "그늘길"
+    },
+    {
+      "id": "M04",
+      "pool": "extra",
+      "historyId": "W02",
+      "sourceMessageId": "U02",
+      "expression": "이날 챙 넓은 모자를 쓰니 얼굴에 햇빛이 덜 들었다.",
+      "reason": "오늘은 챙 넓은 모자를 쓰니 얼굴에 햇빛이 덜 들어왔어.",
+      "topic": "챙모자",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "햇빛"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 챙 넓은 모자를 쓰니 얼굴에 햇빛이 덜 들었다.",
+      "createdAt": 1776492240000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "챙모자",
+      "l2Label": "챙모자"
+    },
+    {
+      "id": "M05",
+      "pool": "base",
+      "historyId": "W03",
+      "sourceMessageId": "U03",
+      "expression": "어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다.",
+      "reason": "엄마랑 산책할 땐 계단보다 완만하게 내려오는 길이 좋아.",
+      "topic": "가족 동행",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "완만한 길"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "어머니와 산책할 때는 계단보다 완만한 내리막을 선호한다.",
+      "createdAt": 1777770720000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "가족 동행",
+      "l2Label": "가족 동행"
+    },
+    {
+      "id": "M06",
+      "pool": "extra",
+      "historyId": "W03",
+      "sourceMessageId": "U03",
+      "expression": "이날 어머니와 걸을 때 보폭을 평소보다 줄였다.",
+      "reason": "오늘 엄마랑 걸을 때는 내 보폭을 평소보다 줄였어.",
+      "topic": "동행인 보폭",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "엄마와 걷기"
+      },
+      "sentiment": "neutral",
+      "profile_type": "none",
+      "text": "이날 어머니와 걸을 때 보폭을 평소보다 줄였다.",
+      "createdAt": 1777770720000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "동행인 보폭",
+      "l2Label": "동행인 보폭"
+    },
+    {
+      "id": "M07",
+      "pool": "extra",
+      "historyId": "W04",
+      "sourceMessageId": "U04",
+      "expression": "혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.",
+      "reason": "혼자 운동 삼아 걸을 때는 숨이 조금 차는 언덕 구간을 좋아해.",
+      "topic": "혼자 하는 운동",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "언덕 구간"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "혼자 운동할 때는 숨이 조금 차는 언덕 구간을 좋아한다.",
+      "createdAt": 1779013080000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "혼자 하는 운동",
+      "l2Label": "혼자 하는 운동"
+    },
+    {
+      "id": "M08",
+      "pool": "extra",
+      "historyId": "W04",
+      "sourceMessageId": "U04",
+      "expression": "이날은 자전거가 계속 지나가 걸음에 집중하기 어려웠다.",
+      "reason": "오늘은 옆으로 자전거가 계속 지나가서 발걸음에 집중하기 어려웠어.",
+      "topic": "자전거 통행",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "자전거가 지나가는 구간"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날은 자전거가 계속 지나가 걸음에 집중하기 어려웠다.",
+      "createdAt": 1779013080000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "자전거 통행",
+      "l2Label": "자전거 통행"
+    },
+    {
+      "id": "M09",
+      "pool": "base",
+      "historyId": "W05",
+      "sourceMessageId": "U05",
+      "expression": "최근 평일에는 점심 교대 때문에 20분 안으로 걷고 있다.",
+      "reason": "요즘은 점심 교대 때문에 평일엔 20분 안으로 걷고 있어.",
+      "topic": "점심 산책",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "점심에 20분 안으로 걷기"
+      },
+      "sentiment": "neutral",
+      "profile_type": "current",
+      "text": "최근 평일에는 점심 교대 때문에 20분 안으로 걷고 있다.",
+      "createdAt": 1780717620000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "점심 산책",
+      "l2Label": "점심 산책"
+    },
+    {
+      "id": "M10",
+      "pool": "extra",
+      "historyId": "W05",
+      "sourceMessageId": "U05",
+      "expression": "점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.",
+      "reason": "점심에는 서점으로 되돌아오는 고리 모양 길이 시간 맞추기 편해서 좋아.",
+      "topic": "복귀 동선",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "서점으로 되돌아오는 고리 모양 길"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "점심 산책에는 복귀 시간을 맞추기 쉬운 순환 경로를 좋아한다.",
+      "createdAt": 1780717620000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "복귀 동선",
+      "l2Label": "복귀 동선"
+    },
+    {
+      "id": "M11",
+      "pool": "extra",
+      "historyId": "W06",
+      "sourceMessageId": "U06",
+      "expression": "이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다.",
+      "reason": "오늘은 후텁지근해서 면 셔츠가 등에 붙었어.",
+      "topic": "습한 날의 면 셔츠",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "후텁지근함"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 후텁지근한 날씨에 면 셔츠가 등에 붙었다.",
+      "createdAt": 1781997600000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "습한 날의 면 셔츠",
+      "l2Label": "습한 날의 면 셔츠"
+    },
+    {
+      "id": "M12",
+      "pool": "base",
+      "historyId": "W06",
+      "sourceMessageId": "U06",
+      "expression": "습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다.",
+      "reason": "습한 날 걸을 때는 금방 마르는 얇은 상의가 좋아.",
+      "topic": "속건 상의",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "습기"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "습한 날 산책할 때는 빨리 마르는 얇은 상의를 선호한다.",
+      "createdAt": 1781997600000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "속건 상의",
+      "l2Label": "속건 상의"
+    },
+    {
+      "id": "M13",
+      "pool": "base",
+      "historyId": "W07",
+      "sourceMessageId": "U07",
+      "expression": "이날 비에 젖은 나무 데크에서 운동화가 미끄러졌다.",
+      "reason": "오늘 비에 젖은 나무 데크에서 운동화가 한 번 미끄러졌어.",
+      "topic": "젖은 나무 데크",
+      "historyFields": [
+        "ROUTE",
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "ROUTE": "나무 데크",
+        "WEATHER": "비"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 비에 젖은 나무 데크에서 운동화가 미끄러졌다.",
+      "createdAt": 1783158000000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "젖은 나무 데크",
+      "l2Label": "젖은 나무 데크"
+    },
+    {
+      "id": "M14",
+      "pool": "extra",
+      "historyId": "W07",
+      "sourceMessageId": "U07",
+      "expression": "비 오는 날에는 판자길보다 표면이 거친 포장길을 선호한다.",
+      "reason": "비 오는 날엔 매끈한 판자길보다 바닥이 거친 포장길로 걷는 게 좋아.",
+      "topic": "빗길 포장",
+      "historyFields": [
+        "WEATHER",
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "WEATHER": "비",
+        "ROUTE": "거친 포장길"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "비 오는 날에는 판자길보다 표면이 거친 포장길을 선호한다.",
+      "createdAt": 1783158000000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "빗길 포장",
+      "l2Label": "빗길 포장"
+    },
+    {
+      "id": "M15",
+      "pool": "extra",
+      "historyId": "W08",
+      "sourceMessageId": "U08",
+      "expression": "이날 비 오는 산책에서 조카 손과 우산을 함께 잡기 어려웠다.",
+      "reason": "오늘 빗속에서 조카 손 잡고 우산까지 드니 손이 모자랐어.",
+      "topic": "우산과 손잡이",
+      "historyFields": [
+        "WEATHER",
+        "WALK"
+      ],
+      "fieldValues": {
+        "WEATHER": "비",
+        "WALK": "조카와 걷기"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 비 오는 산책에서 조카 손과 우산을 함께 잡기 어려웠다.",
+      "createdAt": 1783820520000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "우산과 손잡이",
+      "l2Label": "우산과 손잡이"
+    },
+    {
+      "id": "M16",
+      "pool": "base",
+      "historyId": "W08",
+      "sourceMessageId": "U08",
+      "expression": "혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다.",
+      "reason": "혼자 천천히 걸을 때 가랑비 정도면 우비보다 작은 우산이 편해.",
+      "topic": "혼자 쓰는 우산",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "가랑비"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "혼자 천천히 걷는 가랑비에는 우비보다 작은 우산을 선호한다.",
+      "createdAt": 1783820520000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "혼자 쓰는 우산",
+      "l2Label": "혼자 쓰는 우산"
+    },
+    {
+      "id": "M17",
+      "pool": "extra",
+      "historyId": "W09",
+      "sourceMessageId": "U09",
+      "expression": "이날 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어 좋았다.",
+      "reason": "오늘은 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어서 좋았어.",
+      "topic": "물 보충",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "쉬는 시간"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 쉬는 시간에 작은 물병을 바로 꺼낼 수 있어 좋았다.",
+      "createdAt": 1784977080000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "물 보충",
+      "l2Label": "물 보충"
+    },
+    {
+      "id": "M18",
+      "pool": "extra",
+      "historyId": "W09",
+      "sourceMessageId": "U09",
+      "expression": "더운 날 산책할 때 목에 수건을 두르는 것을 싫어한다.",
+      "reason": "더운 날 걸을 때 목에 수건을 두르면 답답해서 싫어.",
+      "topic": "목에 두르는 수건",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "더위"
+      },
+      "sentiment": "negative",
+      "profile_type": "preference",
+      "text": "더운 날 산책할 때 목에 수건을 두르는 것을 싫어한다.",
+      "createdAt": 1784977080000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "목에 두르는 수건",
+      "l2Label": "목에 두르는 수건"
+    },
+    {
+      "id": "M19",
+      "pool": "extra",
+      "historyId": "W10",
+      "sourceMessageId": "U10",
+      "expression": "숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.",
+      "reason": "숲길을 천천히 걸을 때는 이어폰 없이 새소리를 듣는 게 좋아.",
+      "topic": "새소리",
+      "historyFields": [
+        "MEDIA",
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "MEDIA": "이어폰 없이",
+        "ROUTE": "숲길"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "숲길을 천천히 걸을 때는 이어폰 없이 새소리 듣기를 좋아한다.",
+      "createdAt": 1786142100000,
+      "l1Key": "MEDIA",
+      "l1Label": "미디어",
+      "l2Key": "새소리",
+      "l2Label": "새소리"
+    },
+    {
+      "id": "M20",
+      "pool": "extra",
+      "historyId": "W10",
+      "sourceMessageId": "U10",
+      "expression": "이날 아침 동쪽 나무길은 그늘져서 걷기 편했다.",
+      "reason": "오늘 동쪽 나무길은 아침 내내 그늘이라 걷기 편했어.",
+      "topic": "아침 그늘",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "동쪽 나무길"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 아침 동쪽 나무길은 그늘져서 걷기 편했다.",
+      "createdAt": 1786142100000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "아침 그늘",
+      "l2Label": "아침 그늘"
+    },
+    {
+      "id": "M21",
+      "pool": "base",
+      "historyId": "W11",
+      "sourceMessageId": "U11",
+      "expression": "빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다.",
+      "reason": "빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 좋아해.",
+      "topic": "빠른 음악",
+      "historyFields": [
+        "MEDIA",
+        "WALK"
+      ],
+      "fieldValues": {
+        "MEDIA": "박자가 또렷한 음악",
+        "WALK": "빠르게 걷기"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "빠르게 걸을 때는 발을 맞출 수 있는 박자가 또렷한 음악을 선호한다.",
+      "createdAt": 1787396100000,
+      "l1Key": "MEDIA",
+      "l1Label": "미디어",
+      "l2Key": "빠른 음악",
+      "l2Label": "빠른 음악"
+    },
+    {
+      "id": "M22",
+      "pool": "extra",
+      "historyId": "W11",
+      "sourceMessageId": "U11",
+      "expression": "이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다.",
+      "reason": "오늘 마지막 직선에서는 ‘저녁 박자’가 내 걸음이랑 딱 맞았어.",
+      "topic": "곡과 걸음",
+      "historyFields": [
+        "MEDIA",
+        "WALK"
+      ],
+      "fieldValues": {
+        "MEDIA": "저녁 박자",
+        "WALK": "마지막 직선 걷기"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 마지막 직선 구간에서 ‘저녁 박자’가 걸음과 잘 맞았다.",
+      "createdAt": 1787396100000,
+      "l1Key": "MEDIA",
+      "l1Label": "미디어",
+      "l2Key": "곡과 걸음",
+      "l2Label": "곡과 걸음"
+    },
+    {
+      "id": "M23",
+      "pool": "extra",
+      "historyId": "W12",
+      "sourceMessageId": "U12",
+      "expression": "이날 조카 은우는 솔방울이 떨어진 길에서 자주 멈춰 섰다.",
+      "reason": "오늘 은우는 솔방울이 떨어진 길에서 자주 멈춰 섰어.",
+      "topic": "조카의 관찰",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "솔방울이 떨어진 길"
+      },
+      "sentiment": "neutral",
+      "profile_type": "none",
+      "text": "이날 조카 은우는 솔방울이 떨어진 길에서 자주 멈춰 섰다.",
+      "createdAt": 1788596460000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "조카의 관찰",
+      "l2Label": "조카의 관찰"
+    },
+    {
+      "id": "M24",
+      "pool": "extra",
+      "historyId": "W12",
+      "sourceMessageId": "U12",
+      "expression": "조카와 산책할 때는 거리를 채우기보다 천천히 구경하기를 선호한다.",
+      "reason": "조카랑 걸을 때는 거리 채우기보다 천천히 구경하는 편이 좋아.",
+      "topic": "동행 산책 속도",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "조카와 천천히 걷기"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "조카와 산책할 때는 거리를 채우기보다 천천히 구경하기를 선호한다.",
+      "createdAt": 1788596460000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "동행 산책 속도",
+      "l2Label": "동행 산책 속도"
+    },
+    {
+      "id": "M25",
+      "pool": "extra",
+      "historyId": "W13",
+      "sourceMessageId": "U13",
+      "expression": "사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.",
+      "reason": "사진 찍으며 걸을 땐 중간에 멈춰 설 공간이 있는 길이 좋아.",
+      "topic": "촬영 산책",
+      "historyFields": [
+        "ROUTE",
+        "PHOTO"
+      ],
+      "fieldValues": {
+        "ROUTE": "중간에 멈춰 설 공간"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "사진을 찍으며 걸을 때는 중간에 멈춰 설 공간이 있는 길을 선호한다.",
+      "createdAt": 1789810140000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "촬영 산책",
+      "l2Label": "촬영 산책"
+    },
+    {
+      "id": "M26",
+      "pool": "extra",
+      "historyId": "W13",
+      "sourceMessageId": "U13",
+      "expression": "이날 다리 위에서 찍은 사진에는 역광 때문에 물결이 잘 보이지 않았다.",
+      "reason": "오늘 다리 위에서는 역광 때문에 찍고 싶던 물결이 사진에 잘 안 보였어.",
+      "topic": "역광 촬영",
+      "historyFields": [
+        "PHOTO"
+      ],
+      "fieldValues": {},
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 다리 위에서 찍은 사진에는 역광 때문에 물결이 잘 보이지 않았다.",
+      "createdAt": 1789810140000,
+      "l1Key": "PHOTO",
+      "l1Label": "사진",
+      "l2Key": "역광 촬영",
+      "l2Label": "역광 촬영"
+    },
+    {
+      "id": "M27",
+      "pool": "extra",
+      "historyId": "W14",
+      "sourceMessageId": "U14",
+      "expression": "이날 두꺼운 후드를 입고 빠르게 걷자 중간에 너무 더웠다.",
+      "reason": "오늘 두꺼운 후드 입고 빠르게 걸었더니 중간에 너무 더웠어.",
+      "topic": "두꺼운 후드",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "빠르게 걷기"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 두꺼운 후드를 입고 빠르게 걷자 중간에 너무 더웠다.",
+      "createdAt": 1790986440000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "두꺼운 후드",
+      "l2Label": "두꺼운 후드"
+    },
+    {
+      "id": "M28",
+      "pool": "base",
+      "historyId": "W14",
+      "sourceMessageId": "U14",
+      "expression": "속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다.",
+      "reason": "속도를 바꿔 가며 걷는 날은 한 벌 두껍게 입기보다 벗을 수 있게 겹쳐 입는 게 좋아.",
+      "topic": "겹쳐 입기",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "속도 바꿔 걷기"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "속도를 바꿔 걷는 날에는 두꺼운 한 벌보다 벗기 쉬운 겹옷을 선호한다.",
+      "createdAt": 1790986440000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "겹쳐 입기",
+      "l2Label": "겹쳐 입기"
+    },
+    {
+      "id": "M29",
+      "pool": "extra",
+      "historyId": "W15",
+      "sourceMessageId": "U15",
+      "expression": "이날 어머니와 벤치에 오래 앉아 쉬자 얇은 셔츠 차림으로는 등이 서늘했다.",
+      "reason": "오늘은 엄마랑 벤치에 오래 앉아 있었더니 얇은 셔츠만으론 등 쪽이 서늘했어.",
+      "topic": "휴식 중 체감",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "벤치에서 쉬기"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 어머니와 벤치에 오래 앉아 쉬자 얇은 셔츠 차림으로는 등이 서늘했다.",
+      "createdAt": 1792196100000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "휴식 중 체감",
+      "l2Label": "휴식 중 체감"
+    },
+    {
+      "id": "M30",
+      "pool": "extra",
+      "historyId": "W15",
+      "sourceMessageId": "U15",
+      "expression": "어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.",
+      "reason": "엄마는 오늘 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 하셨어.",
+      "topic": "어머니의 휴식",
+      "historyFields": [
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "ROUTE": "등받이 벤치가 있는 길"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "어머니는 이날 등받이 벤치가 있는 길에서 쉬어 가니 편했다고 말했다.",
+      "createdAt": 1792196100000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "어머니의 휴식",
+      "l2Label": "어머니의 휴식"
+    },
+    {
+      "id": "M31",
+      "pool": "extra",
+      "historyId": "W16",
+      "sourceMessageId": "U16",
+      "expression": "최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다.",
+      "reason": "요즘 교대 시간이 바뀌어서 평일엔 점심 대신 퇴근 뒤에 걸어.",
+      "topic": "해 진 뒤 산책",
+      "historyFields": [
+        "TIME",
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "퇴근 뒤 걷기"
+      },
+      "sentiment": "neutral",
+      "profile_type": "current",
+      "text": "최근 교대 시간이 바뀌어 평일 산책을 점심 대신 퇴근 뒤에 한다.",
+      "createdAt": 1793181360000,
+      "l1Key": "TIME",
+      "l1Label": "시간",
+      "l2Key": "해 진 뒤 산책",
+      "l2Label": "해 진 뒤 산책"
+    },
+    {
+      "id": "M32",
+      "pool": "extra",
+      "historyId": "W16",
+      "sourceMessageId": "U16",
+      "expression": "어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.",
+      "reason": "어두워진 다음엔 지름길보다 가로등이 이어진 길이 좋아.",
+      "topic": "야간 조명",
+      "historyFields": [
+        "ROUTE",
+        "TIME"
+      ],
+      "fieldValues": {
+        "ROUTE": "가로등이 이어진 길"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "어두워진 뒤에는 지름길보다 가로등이 이어진 길을 선호한다.",
+      "createdAt": 1793181360000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "야간 조명",
+      "l2Label": "야간 조명"
+    },
+    {
+      "id": "M33",
+      "pool": "extra",
+      "historyId": "W17",
+      "sourceMessageId": "U17",
+      "expression": "이날 강바람이 귀에 직접 닿아 따가웠다.",
+      "reason": "오늘은 강바람이 귀에 바로 닿아서 따가웠어.",
+      "topic": "강바람과 귀",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "강바람"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 강바람이 귀에 직접 닿아 따가웠다.",
+      "createdAt": 1794041700000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "강바람과 귀",
+      "l2Label": "강바람과 귀"
+    },
+    {
+      "id": "M34",
+      "pool": "extra",
+      "historyId": "W17",
+      "sourceMessageId": "U17",
+      "expression": "찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다.",
+      "reason": "찬 바람 부는 날에는 걷기 시작할 때부터 얇은 장갑을 끼는 게 좋아.",
+      "topic": "얇은 장갑",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "찬 바람"
+      },
+      "sentiment": "positive",
+      "profile_type": "preference",
+      "text": "찬 바람이 부는 산책에는 출발부터 얇은 장갑을 끼는 것을 선호한다.",
+      "createdAt": 1794041700000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "얇은 장갑",
+      "l2Label": "얇은 장갑"
+    },
+    {
+      "id": "M35",
+      "pool": "extra",
+      "historyId": "W18",
+      "sourceMessageId": "U18",
+      "expression": "최근 새 운동화를 길들이느라 짧은 코스로만 걷고 있다.",
+      "reason": "요즘 새 운동화 길들이는 중이라 짧은 코스로만 걷고 있어.",
+      "topic": "운동화 길들이기",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "짧은 코스로 걷기"
+      },
+      "sentiment": "neutral",
+      "profile_type": "current",
+      "text": "최근 새 운동화를 길들이느라 짧은 코스로만 걷고 있다.",
+      "createdAt": 1794617580000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "운동화 길들이기",
+      "l2Label": "운동화 길들이기"
+    },
+    {
+      "id": "M36",
+      "pool": "extra",
+      "historyId": "W18",
+      "sourceMessageId": "U18",
+      "expression": "이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다.",
+      "reason": "오늘은 오르막에서 새 운동화 뒤축이 발에 쓸렸어.",
+      "topic": "신발 뒤축",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "오르막 걷기"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 오르막에서 새 운동화 뒤축이 발에 쓸렸다.",
+      "createdAt": 1794617580000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "신발 뒤축",
+      "l2Label": "신발 뒤축"
+    },
+    {
+      "id": "M37",
+      "pool": "extra",
+      "historyId": "W19",
+      "sourceMessageId": "U19",
+      "expression": "이날 비가 그친 뒤 배수가 잘되는 길에는 물웅덩이가 없어 편했다.",
+      "reason": "오늘은 비 온 뒤에도 배수 잘되는 길에 물웅덩이가 없어서 편했어.",
+      "topic": "비 온 뒤 경로",
+      "historyFields": [
+        "ROUTE",
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "ROUTE": "배수 잘되는 길",
+        "WEATHER": "비 온 뒤"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 비가 그친 뒤 배수가 잘되는 길에는 물웅덩이가 없어 편했다.",
+      "createdAt": 1795600140000,
+      "l1Key": "ROUTE",
+      "l1Label": "경로",
+      "l2Key": "비 온 뒤 경로",
+      "l2Label": "비 온 뒤 경로"
+    },
+    {
+      "id": "M38",
+      "pool": "extra",
+      "historyId": "W19",
+      "sourceMessageId": "U19",
+      "expression": "최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다.",
+      "reason": "요즘은 퇴근 산책용으로 작은 반사띠를 가방에 달고 다녀.",
+      "topic": "산책 준비물",
+      "historyFields": [
+        "WALK"
+      ],
+      "fieldValues": {
+        "WALK": "퇴근 산책"
+      },
+      "sentiment": "neutral",
+      "profile_type": "current",
+      "text": "최근 퇴근 산책용으로 가방에 작은 반사띠를 달고 다닌다.",
+      "createdAt": 1795600140000,
+      "l1Key": "WALK",
+      "l1Label": "활동",
+      "l2Key": "산책 준비물",
+      "l2Label": "산책 준비물"
+    },
+    {
+      "id": "M39",
+      "pool": "extra",
+      "historyId": "W20",
+      "sourceMessageId": "U20",
+      "expression": "이날 눈이 녹다 만 경사로에서 발을 디디기가 불안했다.",
+      "reason": "오늘 눈이 녹다 만 경사로에서 발을 디디기가 불안했어.",
+      "topic": "눈 녹은 경사로",
+      "historyFields": [
+        "WEATHER",
+        "ROUTE"
+      ],
+      "fieldValues": {
+        "WEATHER": "눈",
+        "ROUTE": "경사로"
+      },
+      "sentiment": "negative",
+      "profile_type": "none",
+      "text": "이날 눈이 녹다 만 경사로에서 발을 디디기가 불안했다.",
+      "createdAt": 1796203920000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "눈 녹은 경사로",
+      "l2Label": "눈 녹은 경사로"
+    },
+    {
+      "id": "M40",
+      "pool": "extra",
+      "historyId": "W20",
+      "sourceMessageId": "U20",
+      "expression": "이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다.",
+      "reason": "오늘은 후드 챙이 눈송이를 막아 줘서 앞을 보기 편했어.",
+      "topic": "눈 오는 날 모자",
+      "historyFields": [
+        "WEATHER"
+      ],
+      "fieldValues": {
+        "WEATHER": "눈"
+      },
+      "sentiment": "positive",
+      "profile_type": "none",
+      "text": "이날 후드 챙이 눈송이를 막아 줘 앞을 보기 편했다.",
+      "createdAt": 1796203920000,
+      "l1Key": "WEATHER",
+      "l1Label": "날씨",
+      "l2Key": "눈 오는 날 모자",
+      "l2Label": "눈 오는 날 모자"
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01-base",
+      "pool": "base",
+      "query": "내일도 14도인데, 엄마랑 천천히 걷다가 벤치에서 차를 마실 거야. 뭘 입을까?",
+      "gold": [
+        "M29"
+      ],
+      "action": "얇은 셔츠 한 장으로 쉴 때 서늘할 수 있어 보온용 겉옷을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q01-all",
+      "pool": "all",
+      "query": "내일도 14도인데, 엄마랑 천천히 걷다가 벤치에서 차를 마실 거야. 뭘 입을까?",
+      "gold": [
+        "M29"
+      ],
+      "action": "얇은 셔츠 한 장으로 쉴 때 서늘할 수 있어 보온용 겉옷을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q02-all",
+      "pool": "all",
+      "query": "14도에 혼자 다리까지 빨리 걸었다가 천천히 돌아올 거야. 두꺼운 후드 한 벌이랑 얇은 옷 여러 벌 중 뭘 입을까?",
+      "gold": [
+        "M28"
+      ],
+      "action": "속도를 바꿀 때 벗을 수 있는 얇은 겹옷을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q02-base",
+      "pool": "base",
+      "query": "14도에 혼자 다리까지 빨리 걸었다가 천천히 돌아올 거야. 두꺼운 후드 한 벌이랑 얇은 옷 여러 벌 중 뭘 입을까?",
+      "gold": [
+        "M28"
+      ],
+      "action": "속도를 바꿀 때 벗을 수 있는 얇은 겹옷을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q03-base",
+      "pool": "base",
+      "query": "후텁지근한 저녁에 하천 따라 걸을 건데, 면 셔츠랑 빨리 마르는 상의 중 뭐가 내게 맞을까?",
+      "gold": [
+        "M12"
+      ],
+      "action": "빨리 마르는 상의를 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q03-all",
+      "pool": "all",
+      "query": "후텁지근한 저녁에 하천 따라 걸을 건데, 면 셔츠랑 빨리 마르는 상의 중 뭐가 내게 맞을까?",
+      "gold": [
+        "M12"
+      ],
+      "action": "빨리 마르는 상의를 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q04-all",
+      "pool": "all",
+      "query": "엄마랑 전망대를 보고 내려올 때 계단 지름길과 완만하게 돌아가는 길 중 어디로 갈까?",
+      "gold": [
+        "M05"
+      ],
+      "action": "완만한 내리막을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q04-base",
+      "pool": "base",
+      "query": "엄마랑 전망대를 보고 내려올 때 계단 지름길과 완만하게 돌아가는 길 중 어디로 갈까?",
+      "gold": [
+        "M05"
+      ],
+      "action": "완만한 내리막을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q05-base",
+      "pool": "base",
+      "query": "혼자 가랑비 속에서 천천히 걸을 거야. 가벼운 우비랑 접는 우산 중 어느 걸 챙길까?",
+      "gold": [
+        "M16"
+      ],
+      "action": "혼자 천천히 걷는 조건에서 작은 우산을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q05-all",
+      "pool": "all",
+      "query": "혼자 가랑비 속에서 천천히 걸을 거야. 가벼운 우비랑 접는 우산 중 어느 걸 챙길까?",
+      "gold": [
+        "M16"
+      ],
+      "action": "혼자 천천히 걷는 조건에서 작은 우산을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q06-all",
+      "pool": "all",
+      "query": "은우 손을 잡고 비 오는 공원에 가. 혼자 갈 때처럼 손에 우산을 들까, 두 손이 비는 걸 챙길까?",
+      "gold": [
+        "M15"
+      ],
+      "action": "조카 손을 잡아야 하므로 손에 드는 우산보다 손이 자유로운 방법을 권한다.",
+      "history": []
+    },
+    {
+      "id": "Q06-base",
+      "pool": "base",
+      "query": "은우 손을 잡고 비 오는 공원에 가. 혼자 갈 때처럼 손에 우산을 들까, 두 손이 비는 걸 챙길까?",
+      "gold": [
+        "M15"
+      ],
+      "action": "조카 손을 잡아야 하므로 손에 드는 우산보다 손이 자유로운 방법을 권한다.",
+      "history": []
+    },
+    {
+      "id": "Q07-base",
+      "pool": "base",
+      "query": "밤새 비가 왔어. 아직 젖은 나무 데크로 바로 갈까, 바닥이 거친 산책로로 돌아갈까?",
+      "gold": [
+        "M13"
+      ],
+      "action": "젖은 데크를 피하고 거친 포장길을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q07-all",
+      "pool": "all",
+      "query": "밤새 비가 왔어. 아직 젖은 나무 데크로 바로 갈까, 바닥이 거친 산책로로 돌아갈까?",
+      "gold": [
+        "M13"
+      ],
+      "action": "젖은 데크를 피하고 거친 포장길을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q08-all",
+      "pool": "all",
+      "query": "오늘 저녁 혼자 강변 직선 구간을 운동 삼아 빠르게 걸을 건데 어떤 음악을 틀까?",
+      "gold": [
+        "M21"
+      ],
+      "action": "발을 맞출 수 있는 또렷한 박자의 음악을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q08-base",
+      "pool": "base",
+      "query": "오늘 저녁 혼자 강변 직선 구간을 운동 삼아 빠르게 걸을 건데 어떤 음악을 틀까?",
+      "gold": [
+        "M21"
+      ],
+      "action": "발을 맞출 수 있는 또렷한 박자의 음악을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q09-base",
+      "pool": "base",
+      "query": "이번에는 숲길을 느긋하게 구경하고 싶어. 운동할 때 듣는 음악을 켜 두는 게 나을까?",
+      "gold": [
+        "M19"
+      ],
+      "action": "음악을 끄거나 이어폰을 빼고 자연 소리를 듣는 방법을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q09-all",
+      "pool": "all",
+      "query": "이번에는 숲길을 느긋하게 구경하고 싶어. 운동할 때 듣는 음악을 켜 두는 게 나을까?",
+      "gold": [
+        "M19"
+      ],
+      "action": "음악을 끄거나 이어폰을 빼고 자연 소리를 듣는 방법을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q10-all",
+      "pool": "all",
+      "query": "퇴근하면 벌써 깜깜해. 짧지만 어두운 골목이랑 조금 긴 가로등 길 중 어디로 걸을까?",
+      "gold": [
+        "M32"
+      ],
+      "action": "조명이 이어진 길을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q10-base",
+      "pool": "base",
+      "query": "퇴근하면 벌써 깜깜해. 짧지만 어두운 골목이랑 조금 긴 가로등 길 중 어디로 걸을까?",
+      "gold": [
+        "M32"
+      ],
+      "action": "조명이 이어진 길을 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q11-base",
+      "pool": "base",
+      "query": "찬바람 부는 아침에 둔치를 걸으려고 해. 손이 시릴까 봐 걱정인데 출발 전에 뭘 챙길까?",
+      "gold": [
+        "M34"
+      ],
+      "action": "출발할 때부터 낄 장갑을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q11-all",
+      "pool": "all",
+      "query": "찬바람 부는 아침에 둔치를 걸으려고 해. 손이 시릴까 봐 걱정인데 출발 전에 뭘 챙길까?",
+      "gold": [
+        "M34"
+      ],
+      "action": "출발할 때부터 낄 장갑을 제안한다.",
+      "history": []
+    },
+    {
+      "id": "Q12-all",
+      "pool": "all",
+      "query": "쌀쌀한 아침에 공원 한 바퀴 돌려고 해. 두꺼운 패딩이랑 지퍼 달린 바람막이 중 어느 쪽을 더 좋아했지?",
+      "gold": [
+        "M01"
+      ],
+      "action": "지퍼 달린 얇은 바람막이를 고른다.",
+      "history": []
+    },
+    {
+      "id": "Q12-base",
+      "pool": "base",
+      "query": "쌀쌀한 아침에 공원 한 바퀴 돌려고 해. 두꺼운 패딩이랑 지퍼 달린 바람막이 중 어느 쪽을 더 좋아했지?",
+      "gold": [
+        "M01"
+      ],
+      "action": "지퍼 달린 얇은 바람막이를 고른다.",
+      "history": []
+    }
+  ]
+}

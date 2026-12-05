@@ -57,3 +57,4 @@ def parse_args() -> argparse.Namespace:
 
 if __name__ == "__main__":
     split_dataset(parse_args())
+

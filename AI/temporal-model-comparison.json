@@ -1,0 +1,115 @@
+{
+  "metric": "Exact match of is_temporal, direction, amount, unit, mode and approximate.",
+  "initial_run": "ml_comparison_20261009",
+  "initial": {
+    "linear_svc": {
+      "clean_test": {
+        "correct": 47,
+        "total": 47
+      },
+      "cpu_warm_single_ms": {
+        "p50": 0.35165000008419156,
+        "p95": 0.4156249895459041,
+        "samples": 90,
+        "device": "cpu"
+      }
+    },
+    "logistic_regression": {
+      "clean_test": {
+        "correct": 46,
+        "total": 47
+      },
+      "cpu_warm_single_ms": {
+        "p50": 0.4641499981516972,
+        "p95": 1.4803350029978897,
+        "samples": 90,
+        "device": "cpu"
+      }
+    },
+    "encoder": {
+      "clean_test": {
+        "correct": 46,
+        "total": 47
+      },
+      "cpu_warm_single_ms": {
+        "p50": 8.875699990312569,
+        "p95": 14.93549500009976,
+        "samples": 90,
+        "device": "cpu"
+      }
+    }
+  },
+  "numeric_run": "numeric_comparison_20261009_v2",
+  "numeric": {
+    "linear_svc": {
+      "clean_test": {
+        "correct": 47,
+        "total": 47
+      },
+      "contract_first_condition": {
+        "correct": 16,
+        "total": 20
+      },
+      "challenge": {
+        "correct": 22,
+        "total": 40
+      },
+      "numeric_probe": {
+        "correct": 34,
+        "total": 34
+      }
+    },
+    "logistic_regression": {
+      "clean_test": {
+        "correct": 47,
+        "total": 47
+      },
+      "contract_first_condition": {
+        "correct": 16,
+        "total": 20
+      },
+      "challenge": {
+        "correct": 21,
+        "total": 40
+      },
+      "numeric_probe": {
+        "correct": 34,
+        "total": 34
+      }
+    },
+    "encoder": {
+      "clean_test": {
+        "correct": 47,
+        "total": 47
+      },
+      "contract_first_condition": {
+        "correct": 14,
+        "total": 20
+      },
+      "challenge": {
+        "correct": 18,
+        "total": 40
+      },
+      "numeric_probe": {
+        "correct": 34,
+        "total": 34
+      }
+    }
+  },
+  "pipeline_run": "app_pipeline_20261009",
+  "pipeline_by_scope": {
+    "None": {
+      "n": 40,
+      "agreement": 36
+    },
+    "point": {
+      "n": 40,
+      "agreement": 36
+    },
+    "span": {
+      "n": 40,
+      "agreement": 36
+    }
+  },
+  "scope": "Synthetic evidence classification and downstream condition agreement. Ollama smoke used a separate dataset and runtime."
+}

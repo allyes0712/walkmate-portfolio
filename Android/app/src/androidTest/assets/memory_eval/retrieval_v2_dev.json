@@ -1,0 +1,594 @@
+{
+  "version": 2,
+  "split": "dev",
+  "description": "Synthetic retrieval-only draft; requires human label review. No extraction or answer-quality evaluation.",
+  "labelStatus": "author-reviewed; independent human review pending",
+  "memories": [
+    {
+      "id": "coffee_main",
+      "group": "coffee",
+      "text": "사용자는 커피를 주문할 때 디카페인 원두를 고른다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "coffee_main",
+      "l2Label": "커피"
+    },
+    {
+      "id": "coffee_other",
+      "group": "coffee",
+      "text": "사용자의 동료 민수는 커피를 주문할 때 일반 원두를 고른다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "coffee_main",
+      "l2Label": "커피"
+    },
+    {
+      "id": "coffee_second",
+      "group": "coffee",
+      "text": "사용자는 카페에서 창가 자리를 선호한다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "coffee_second",
+      "l2Label": "커피 동반 취향"
+    },
+    {
+      "id": "coffee_unclassified",
+      "group": "coffee",
+      "text": "사용자는 개인 텀블러에 작은달이라는 이름을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "cycling_main",
+      "group": "cycling",
+      "text": "사용자는 자전거를 탈 때 파란색 헬멧을 착용한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "cycling_main",
+      "l2Label": "자전거"
+    },
+    {
+      "id": "cycling_other",
+      "group": "cycling",
+      "text": "사용자의 형은 자전거를 탈 때 빨간색 헬멧을 착용한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "cycling_main",
+      "l2Label": "자전거"
+    },
+    {
+      "id": "cycling_second",
+      "group": "cycling",
+      "text": "사용자는 자전거를 타기 전에 바나나를 먹는다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "cycling_second",
+      "l2Label": "자전거 동반 취향"
+    },
+    {
+      "id": "cycling_unclassified",
+      "group": "cycling",
+      "text": "사용자는 자전거에 바람개비라는 별명을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "reading_main",
+      "group": "reading",
+      "text": "사용자는 책을 읽을 때 종이책을 선호한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "reading_main",
+      "l2Label": "독서"
+    },
+    {
+      "id": "reading_other",
+      "group": "reading",
+      "text": "사용자의 친구 지수는 책을 읽을 때 전자책을 선호한다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "reading_main",
+      "l2Label": "독서"
+    },
+    {
+      "id": "reading_second",
+      "group": "reading",
+      "text": "사용자는 독서 중에 보리차를 마신다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "reading_second",
+      "l2Label": "독서 동반 취향"
+    },
+    {
+      "id": "reading_unclassified",
+      "group": "reading",
+      "text": "사용자는 개인 책갈피에 잎새라는 이름을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    },
+    {
+      "id": "cooking_main",
+      "group": "cooking",
+      "text": "사용자는 수프를 끓일 때 버섯을 넣는다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "cooking_main",
+      "l2Label": "요리"
+    },
+    {
+      "id": "cooking_other",
+      "group": "cooking",
+      "text": "사용자의 동생은 수프를 끓일 때 감자를 넣는다.",
+      "l1Key": "ACTIVITY",
+      "l1Label": "활동",
+      "l2Key": "cooking_main",
+      "l2Label": "요리"
+    },
+    {
+      "id": "cooking_second",
+      "group": "cooking",
+      "text": "사용자는 수프를 먹을 때 호밀빵을 곁들인다.",
+      "l1Key": "PREFERENCE",
+      "l1Label": "선호",
+      "l2Key": "cooking_second",
+      "l2Label": "요리 동반 취향"
+    },
+    {
+      "id": "cooking_unclassified",
+      "group": "cooking",
+      "text": "사용자는 요리용 냄비에 보글이라는 별명을 붙였다.",
+      "l1Key": "",
+      "l1Label": "",
+      "l2Key": "",
+      "l2Label": ""
+    }
+  ],
+  "cases": [
+    {
+      "id": "coffee_direct",
+      "group": "coffee",
+      "category": "direct",
+      "query": "나는 커피 원두를 어떤 종류로 고르지?",
+      "history": [],
+      "gold": [
+        "coffee_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "coffee_paraphrase",
+      "group": "coffee",
+      "category": "paraphrase",
+      "query": "카페인을 피해서 주문하려는데 평소 내 선택이 뭐였어?",
+      "history": [],
+      "gold": [
+        "coffee_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "coffee_subject",
+      "group": "coffee",
+      "category": "subject",
+      "query": "민수 말고 내가 고르는 커피 원두는 뭐야?",
+      "history": [],
+      "gold": [
+        "coffee_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "coffee_followup",
+      "group": "coffee",
+      "category": "followup",
+      "query": "어떤 원두로 달라고 했지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 커피 주문 습관을 얘기하자."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "coffee_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "coffee_multi",
+      "group": "coffee",
+      "category": "multi",
+      "query": "내가 주문하는 커피 원두와 좋아하는 카페 자리를 함께 알려줘.",
+      "history": [],
+      "gold": [
+        "coffee_main",
+        "coffee_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "coffee_unclassified",
+      "group": "coffee",
+      "category": "unclassified",
+      "query": "내 텀블러에 붙인 이름은 뭐야?",
+      "history": [],
+      "gold": [
+        "coffee_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "coffee_missing_attribute",
+      "group": "coffee",
+      "category": "missing_attribute",
+      "query": "내가 사는 디카페인 원두의 브랜드는 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "coffee_unrelated",
+      "group": "coffee",
+      "category": "unrelated",
+      "query": "내 여권 만료일은 언제야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "cycling_direct",
+      "group": "cycling",
+      "category": "direct",
+      "query": "내 자전거 헬멧은 무슨 색이야?",
+      "history": [],
+      "gold": [
+        "cycling_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cycling_paraphrase",
+      "group": "cycling",
+      "category": "paraphrase",
+      "query": "페달을 밟을 때 머리에 쓰는 보호 장비 색을 알려줘.",
+      "history": [],
+      "gold": [
+        "cycling_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cycling_subject",
+      "group": "cycling",
+      "category": "subject",
+      "query": "형의 헬멧 말고 내 헬멧 색이 궁금해.",
+      "history": [],
+      "gold": [
+        "cycling_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cycling_followup",
+      "group": "cycling",
+      "category": "followup",
+      "query": "그건 무슨 색이었지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내 자전거 헬멧에 대해 얘기하자."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "cycling_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cycling_multi",
+      "group": "cycling",
+      "category": "multi",
+      "query": "자전거 타러 갈 때 내 헬멧 색과 출발 전 먹는 음식을 알려줘.",
+      "history": [],
+      "gold": [
+        "cycling_main",
+        "cycling_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "cycling_unclassified",
+      "group": "cycling",
+      "category": "unclassified",
+      "query": "내 자전거 별명이 뭐야?",
+      "history": [],
+      "gold": [
+        "cycling_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cycling_missing_attribute",
+      "group": "cycling",
+      "category": "missing_attribute",
+      "query": "내 파란 헬멧의 제조사는 어디야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "cycling_unrelated",
+      "group": "cycling",
+      "category": "unrelated",
+      "query": "내 운전면허 갱신일은 언제야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "reading_direct",
+      "group": "reading",
+      "category": "direct",
+      "query": "나는 책을 어떤 형태로 읽는 걸 좋아해?",
+      "history": [],
+      "gold": [
+        "reading_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "reading_paraphrase",
+      "group": "reading",
+      "category": "paraphrase",
+      "query": "화면으로 읽는 것과 종이로 읽는 것 중 내 취향은 뭐야?",
+      "history": [],
+      "gold": [
+        "reading_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "reading_subject",
+      "group": "reading",
+      "category": "subject",
+      "query": "지수의 취향 말고 내 독서 매체 취향을 알려줘.",
+      "history": [],
+      "gold": [
+        "reading_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "reading_followup",
+      "group": "reading",
+      "category": "followup",
+      "query": "어느 쪽을 좋아했지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내가 선호하는 책 형태 얘기야."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "reading_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "reading_multi",
+      "group": "reading",
+      "category": "multi",
+      "query": "내가 좋아하는 책 형태와 독서할 때 마시는 음료를 알려줘.",
+      "history": [],
+      "gold": [
+        "reading_main",
+        "reading_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "reading_unclassified",
+      "group": "reading",
+      "category": "unclassified",
+      "query": "내 책갈피 이름은 뭐야?",
+      "history": [],
+      "gold": [
+        "reading_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "reading_missing_attribute",
+      "group": "reading",
+      "category": "missing_attribute",
+      "query": "내가 선호하는 종이책의 출판사는 어디야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "reading_unrelated",
+      "group": "reading",
+      "category": "unrelated",
+      "query": "내 회사 사번은 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    },
+    {
+      "id": "cooking_direct",
+      "group": "cooking",
+      "category": "direct",
+      "query": "나는 수프에 어떤 재료를 넣어?",
+      "history": [],
+      "gold": [
+        "cooking_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cooking_paraphrase",
+      "group": "cooking",
+      "category": "paraphrase",
+      "query": "국물 요리인 수프를 만들 때 내가 넣는 식재료는 뭐였어?",
+      "history": [],
+      "gold": [
+        "cooking_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cooking_subject",
+      "group": "cooking",
+      "category": "subject",
+      "query": "동생이 넣는 재료 말고 내가 수프에 넣는 재료를 알려줘.",
+      "history": [],
+      "gold": [
+        "cooking_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cooking_followup",
+      "group": "cooking",
+      "category": "followup",
+      "query": "뭘 넣었지?",
+      "history": [
+        {
+          "role": "user",
+          "text": "내가 만드는 수프 재료 말이야."
+        },
+        {
+          "role": "assistant",
+          "text": "어떤 점이 궁금해?"
+        }
+      ],
+      "gold": [
+        "cooking_main"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cooking_multi",
+      "group": "cooking",
+      "category": "multi",
+      "query": "내 수프에 들어가는 재료와 함께 먹는 빵을 알려줘.",
+      "history": [],
+      "gold": [
+        "cooking_main",
+        "cooking_second"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "두 속성 모두 답하려면 지정한 두 사실이 필요하다."
+    },
+    {
+      "id": "cooking_unclassified",
+      "group": "cooking",
+      "category": "unclassified",
+      "query": "내 냄비 별명은 뭐야?",
+      "history": [],
+      "gold": [
+        "cooking_unclassified"
+      ],
+      "required": [],
+      "forbidden": [],
+      "rationale": "질문의 사용자·대상·속성에 직접 답하는 사실만 relevant로 지정한다."
+    },
+    {
+      "id": "cooking_missing_attribute",
+      "group": "cooking",
+      "category": "missing_attribute",
+      "query": "내가 수프에 넣는 버섯의 원산지는 어디야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "요청한 속성은 전체 corpus에 없다. 같은 대상 언급만으로 정답이 되지 않는다."
+    },
+    {
+      "id": "cooking_unrelated",
+      "group": "cooking",
+      "category": "unrelated",
+      "query": "내 집 현관 비밀번호는 뭐야?",
+      "history": [],
+      "gold": [],
+      "required": [],
+      "forbidden": [],
+      "rationale": "전체 corpus에 요청한 개인정보가 없다."
+    }
+  ]
+}

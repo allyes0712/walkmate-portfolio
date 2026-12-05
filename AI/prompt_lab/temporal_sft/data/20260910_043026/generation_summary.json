@@ -1,0 +1,20 @@
+{
+  "targets": {
+    "exact_offset": 2000,
+    "approximate_offset": 1600,
+    "calendar": 1600,
+    "window": 1600,
+    "hard_negative": 800,
+    "minimal_pair": 400
+  },
+  "accepted": {
+    "exact_offset": 2000,
+    "approximate_offset": 1600,
+    "calendar": 1600,
+    "window": 1600,
+    "hard_negative": 800,
+    "minimal_pair": 400
+  },
+  "rejected": 26,
+  "output_dir": "temporal_sft/data/20260910_043026"
+}

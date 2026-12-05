@@ -1,0 +1,39 @@
+{
+  "validForMethodComparison": false,
+  "tolerance": 0.0001,
+  "mismatchedCases": [
+    {
+      "case": "cat_followup",
+      "maxBodyCosineDelta": 0.27024089867277523
+    },
+    {
+      "case": "song_followup",
+      "maxBodyCosineDelta": 0.3637476377857634
+    },
+    {
+      "case": "quiet_and_music",
+      "maxBodyCosineDelta": 0.2894918367243932
+    },
+    {
+      "case": "cold_outfit",
+      "maxBodyCosineDelta": 0.19669167308567653
+    },
+    {
+      "case": "rain_plan",
+      "maxBodyCosineDelta": 0.3047849549114406
+    },
+    {
+      "case": "cafe_location",
+      "maxBodyCosineDelta": 0.39916333821946015
+    },
+    {
+      "case": "unclassified",
+      "maxBodyCosineDelta": 0.2369089796836198
+    },
+    {
+      "case": "negative_medical",
+      "maxBodyCosineDelta": 0.1473755711412137
+    }
+  ],
+  "note": "동일 질문·본문의 원래 유사도는 방식 간 같아야 함. 불일치 시 지표는 현재 런타임 관측값일 뿐 검색 정책의 우열을 검증하지 못함."
+}

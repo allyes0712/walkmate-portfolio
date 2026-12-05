@@ -4,14 +4,28 @@
 
 | 질문 | 비교와 판단 | 코드와 근거 |
 | --- | --- | --- |
-| ‘지난주’와 ‘일주일 전’을 구분할 수 있을까? | 시간 조건을 JSON으로 추출하고 구문·스키마·평가 필드 일치를 따로 측정했습니다. 평가 필드 여섯 개가 모두 맞은 문항은 Gemma 4 E2B가 9/10개, 31B가 10/10개였습니다. | [프롬프트](prompt_lab/projects/temporal_resolver/prompt.json) · [평가 코드](prompt_lab/prompt_lab/core/evaluator.py) · [스모크 결과](prompt_lab/results/temporal_smoke_v1/summary.csv) |
-| 기억과 질문이 얼마나 비슷해야 답변에 넣을까? | 작은 합성 평가셋에서 기본 검색의 임계값을 높이면 정답 없는 질문의 오검색은 줄지만 정답 기억도 일부 빠졌습니다. 앱 기본값 0.4를 유지했습니다. | [선택 규칙](memory/frozen_thresholds.py) · [기기 측정 코드](../Android/device-tests/MemoryRetrievalBenchmarkTest.kt) · [앱 검색 정책](../Android/memory/profile/RelevantProfileSelector.kt) |
-| 사용자의 선호가 바뀌면 옛 기억을 어떻게 다룰까? | 같은 두 문장과 질문에서 관계 표시만 바꿔 이전 기억 주입 여부와 최신 선호로 답했는지를 따로 집계했습니다. | [관계 판정 프롬프트](../Android/memory/prompt/templates/memory/memory_l3_relations.md) · [실험 코드](../Android/device-tests/WalkExplicitRelations.kt) · [답변 판독](memory/relations/review.json) |
-| 사진 설명을 저장해 두면 후속 질문도 처리할 수 있을까? | 사진 한 장에서 설명에 빠진 이마 무늬를 텍스트 경로가 두 번 모두 놓쳤습니다. 앱은 시각적 후속 질문에서 원본을 다시 참조할 수 있도록 설계했습니다. | [벤치마크](../Android/device-tests/PhotoContextBenchmark.kt) · [사진 대화](../Android/chat/application/PhotoChat.kt) · [전환 테스트](../Android/tests/chat/PhotoContextRouterTest.kt) |
+| 시간 해석에 생성 모델이 필요할까? | 처음에는 LLM에 미해석 단서를 보내 JSON을 생성했습니다. 합성 47문항에서 LinearSVC가 47개, KLUE RoBERTa-small이 46개를 맞혔고 CPU 단건 중앙값은 각각 0.35ms와 8.88ms였습니다. 앱은 수량 정규화를 포함한 LinearSVC를 사용합니다. | [실험 결과와 해석](#시간-해석을-llm에서-linearsvc로-전환) · [모델 전환 호출부](../Android/app/src/main/java/com/example/chatagent/feature/chat/retrieval/query/QueryInterpretationCoordinator.kt) |
+| 기억과 질문이 얼마나 비슷해야 답변에 넣을까? | 작은 합성 평가셋에서 기본 검색의 임계값을 높이면 정답 없는 질문의 오검색은 줄지만 정답 기억도 일부 빠졌습니다. 앱 기본값 0.4를 유지했습니다. | [선택 규칙](memory/frozen_thresholds.py) · [기기 측정 코드](../Android/app/src/androidTest/java/com/example/chatagent/feature/chat/MemoryRetrievalBenchmarkTest.kt) · [앱 검색 정책](../Android/app/src/main/java/com/example/chatagent/feature/memory/profile/RelevantProfileSelector.kt) |
+| 사용자의 선호가 바뀌면 옛 기억을 어떻게 다룰까? | 같은 두 문장과 질문에서 관계 표시만 바꿔 이전 기억 주입 여부와 최신 선호로 답했는지를 따로 집계했습니다. | [관계 판정 프롬프트](../Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_l3_relations.md) · [실험 코드](../Android/app/src/androidTest/java/com/example/chatagent/feature/chat/WalkExplicitRelations.kt) · [답변 판독](memory/relations/review.json) |
+| 사진 설명을 저장해 두면 후속 질문도 처리할 수 있을까? | 사진 한 장에서 설명에 빠진 이마 무늬를 텍스트 경로가 두 번 모두 놓쳤습니다. 앱은 시각적 후속 질문에서 원본을 다시 참조할 수 있도록 설계했습니다. | [벤치마크](../Android/app/src/androidTest/java/com/example/chatagent/platform/ai/runtime/PhotoContextBenchmark.kt) · [사진 대화](../Android/app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt) · [전환 테스트](../Android/app/src/test/java/com/example/chatagent/feature/chat/PhotoContextRouterTest.kt) |
 
-## 한국어 시간 표현을 검색 조건으로 바꾸기
+## 시간 해석을 LLM에서 LinearSVC로 전환
 
-‘지난주’는 이전 달력 주 전체(`calendar`), ‘일주일 전’은 기준 시점에서의 이동(`offset`), ‘최근 일주일’은 현재까지 이어지는 구간(`window`)입니다. Prompt Lab은 표현을 받아 방향·수량·단위·방식·범위·근사 여부를 추출합니다. 앱은 어휘 규칙, 수량 정규화, 문자 단위 TF-IDF와 LinearSVC로도 시간 조건을 해석합니다. 아래 지연은 Ollama에서 측정한 프롬프트 실행 시간입니다. [평가 설정](prompt_lab/projects/temporal_resolver/config.yaml) · [Android 시간 해석](../Android/chat/retrieval/temporal/TemporalMlInterpreter.kt)
+‘지난주’는 이전 달력 주, ‘일주일 전’은 특정 시점, ‘최근 일주일’은 현재까지 이어지는 구간입니다. 초기 앱은 어휘 규칙이 처리하고 남은 시간 단서를 LLM에 보내 JSON을 생성했습니다. 출력이 제한된 분류 문제로 보고 세 모델을 학습해 비교한 뒤, 이 호출을 기기 CPU에서 실행하는 문자 1~5-gram TF-IDF + LinearSVC로 교체했습니다. 앞 단계의 요청 분류와 검색 단서 추출은 기존 경로를 사용합니다. [앱 호출부](../Android/app/src/main/java/com/example/chatagent/feature/chat/retrieval/query/QueryInterpretationCoordinator.kt) · [Kotlin 분류기](../Android/app/src/main/java/com/example/chatagent/feature/chat/retrieval/temporal/TemporalSvmClassifier.kt)
+
+| 1차 모델 비교 | 중복 제거 합성 평가 47건 · 6필드 완전 일치 | CPU 단건 p50 |
+| --- | ---: | ---: |
+| LinearSVC | 47/47 | 0.35ms |
+| 로지스틱 회귀 | 46/47 | 0.46ms |
+| KLUE RoBERTa-small | 46/47 | 8.88ms |
+
+CPU 수치는 모델을 준비한 뒤 30개 입력을 3회씩 단건 처리한 90회 중앙값입니다. 후속 실험에서는 ‘열세 시간 전’의 수량을 보존하고 텍스트 속 수량을 `[NUM]`으로 치환했습니다. 세 모델 모두 위 47문항과 별도 숫자 진단 34문항을 전부 맞혔고, 더 어려운 합성 진단 40문항에서는 각각 22·21·18개가 일치했습니다. 숫자 전처리를 수정하며 시험 사례를 확인했으므로 이 후속 점수에는 재검증 성격이 있습니다. [비교 결과와 평가 범위](temporal-model-comparison.json) · [앱 수량 정규화](../Android/app/src/main/java/com/example/chatagent/feature/chat/retrieval/temporal/TemporalQuantityNormalizer.kt)
+
+앱에는 숫자 전처리를 포함한 LinearSVC 가중치를 내장했습니다. Python과 Kotlin의 정규화 및 예측 동등성은 예시 662건으로 검사합니다. 앱 전후처리를 연결한 별도 진단에서는 40문항 중 36개의 최종 검색 조건이 정답을 같은 파이프라인에 넣은 결과와 일치했습니다. ‘회의 시작 3시간 전’ 등 사건 기준 시각에서 오류가 남았습니다. [앱 내장 가중치](../Android/app/src/main/resources/temporal/linear_svc_v1.json) · [검증 테스트](../Android/app/src/test/java/com/example/chatagent/feature/chat/retrieval/temporal/TemporalMlInterpreterTest.kt) · [테스트 입력](../Android/app/src/test/resources/temporal/python_parity.jsonl)
+
+### 초기 LLM 프롬프트 평가
+
+아래 표는 Prompt Lab에서 Ollama로 실행한 별도 10문항의 결과입니다. 위 CPU 벤치마크와 입력·실행 환경·시간 집계가 달라 LLM 대비 속도 배수나 동등 정확도를 추정할 수 없습니다. [프롬프트](prompt_lab/projects/temporal_resolver/prompt.json) · [실행 결과](prompt_lab/results/temporal_smoke_v1/summary.csv)
 
 | 10문항 스모크 테스트 | 스키마 통과 | 평가 필드 전부 일치 | 평균 지연 |
 | --- | ---: | ---: | ---: |
@@ -44,7 +58,7 @@ SFT용 표현도 정확한 이동, 근사 이동, 달력 구간, 현재까지의
 
 ## 사진을 다시 보는 비용
 
-같은 실기기와 Gemma 4 E2B에서 고양이 사진의 눈 색·이마 무늬·코 색을 질문하고 두 번씩 반복했습니다. 세 질문 누적 시간은 원본으로 직접 답하면 **15.29초**, 상세 설명을 먼저 만든 뒤 텍스트로 답하면 **33.02초**였습니다. 설명 생성에 15.72초가 들었고 이마 무늬 정보가 빠졌습니다. 누적 시간은 두 반복의 평균이며 공통 모델 로드는 제외했습니다. 앱에서 사진과 글을 함께 보낼 때의 관찰·캐릭터 답변 전체 지연은 별도 측정 대상입니다. [기기 벤치마크](../Android/device-tests/PhotoContextBenchmark.kt) · [실제 턴의 사진 분기](../Android/chat/application/ChatTurnCoordinator.kt)
+같은 실기기와 Gemma 4 E2B에서 고양이 사진의 눈 색·이마 무늬·코 색을 질문하고 두 번씩 반복했습니다. 세 질문 누적 시간은 원본으로 직접 답하면 **15.29초**, 상세 설명을 먼저 만든 뒤 텍스트로 답하면 **33.02초**였습니다. 설명 생성에 15.72초가 들었고 이마 무늬 정보가 빠졌습니다. 누적 시간은 두 반복의 평균이며 공통 모델 로드는 제외했습니다. 앱에서 사진과 글을 함께 보낼 때의 관찰·캐릭터 답변 전체 지연은 별도 측정 대상입니다. [기기 벤치마크](../Android/app/src/androidTest/java/com/example/chatagent/platform/ai/runtime/PhotoContextBenchmark.kt) · [실제 턴의 사진 분기](../Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatTurnCoordinator.kt)
 
 ## 모델 없이 결과 확인하기
 

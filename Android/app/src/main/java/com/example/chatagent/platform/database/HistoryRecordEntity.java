@@ -1,0 +1,60 @@
+package com.example.chatagent.platform.database;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.room.Entity;
+import androidx.room.ForeignKey;
+import androidx.room.Index;
+@Entity(tableName="history_records", primaryKeys={"id"}, indices={@Index("timestamp")})
+public class HistoryRecordEntity {
+    @NonNull public final String id;
+     public final int sortOrder;
+     public final long timestamp;
+    @NonNull public final String locationAddress;
+    @Nullable public final Double latitude;
+    @Nullable public final Double longitude;
+    @NonNull public final String mediaTitle;
+    @NonNull public final String mediaArtist;
+    @NonNull public final String mediaAppName;
+     public final boolean isMediaPlaying;
+    @NonNull public final String note;
+    @Nullable public String linkedPhotoUrisJson;
+    @Nullable public final String photoPath;
+    @Nullable public final String themeMapJson;
+    @Nullable public final String accentColorHex;
+    @Nullable public final String colorFindTargetHex;
+    @Nullable public final Boolean colorFindMatched;
+     public final float walkDistanceMeters;
+     public final long walkDurationSeconds;
+    @Nullable public final Long walkStepCount;
+     public final boolean isWalkRecord;
+    @Nullable public final String weather;
+    @Nullable public final Float temperature;
+    @Nullable public final Float humidity;
+    @Nullable public final String routeMemosJson;
+    public HistoryRecordEntity(@NonNull String id, int sortOrder, long timestamp, @NonNull String locationAddress, @Nullable Double latitude, @Nullable Double longitude, @NonNull String mediaTitle, @NonNull String mediaArtist, @NonNull String mediaAppName, boolean isMediaPlaying, @NonNull String note, @Nullable String photoPath, @Nullable String themeMapJson, @Nullable String accentColorHex, @Nullable String colorFindTargetHex, @Nullable Boolean colorFindMatched, float walkDistanceMeters, long walkDurationSeconds, @Nullable Long walkStepCount, boolean isWalkRecord, @Nullable String weather, @Nullable Float temperature, @Nullable Float humidity, @Nullable String routeMemosJson) {
+        this.id = id;
+        this.sortOrder = sortOrder;
+        this.timestamp = timestamp;
+        this.locationAddress = locationAddress;
+        this.latitude = latitude;
+        this.longitude = longitude;
+        this.mediaTitle = mediaTitle;
+        this.mediaArtist = mediaArtist;
+        this.mediaAppName = mediaAppName;
+        this.isMediaPlaying = isMediaPlaying;
+        this.note = note;
+        this.photoPath = photoPath;
+        this.themeMapJson = themeMapJson;
+        this.accentColorHex = accentColorHex;
+        this.colorFindTargetHex = colorFindTargetHex;
+        this.colorFindMatched = colorFindMatched;
+        this.walkDistanceMeters = walkDistanceMeters;
+        this.walkDurationSeconds = walkDurationSeconds;
+        this.walkStepCount = walkStepCount;
+        this.isWalkRecord = isWalkRecord;
+        this.weather = weather;
+        this.temperature = temperature;
+        this.humidity = humidity;
+        this.routeMemosJson = routeMemosJson;
+    }
+}

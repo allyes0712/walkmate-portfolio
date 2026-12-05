@@ -1,0 +1,104 @@
+--- a/jni.cpp
++++ b/jni.cpp
+@@ -5,6 +5,7 @@
+ #include <android/log.h>
+ #include <cstdlib>
+ #include <ctime>
++#include <chrono>
+ #include <sys/sysinfo.h>
+ #include <string>
+ #include <thread>
+@@ -494,9 +495,24 @@
+     
+     LOGI("doCompletion: prompt='%s', images=%zu, multimodal_enabled=%s", prompt_chars, images.size(), llama->isMultimodalEnabled() ? "yes" : "no");
+     
++    const auto request_started = std::chrono::steady_clock::now();
++    const auto elapsed_ms = [&]() {
++        return std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - request_started).count();
++    };
++    double prepare_ms = 0.0;
++    double first_token_ms = -1.0;
++    int cached_tokens = 0;
++    int generated_tokens = 0;
++    std::string completion_error;
++    llama_perf_context_reset(llama->ctx);
++    if (llama->completion->ctx_sampling) {
++        llama_perf_sampler_reset(common_sampler_get(llama->completion->ctx_sampling));
++    }
+     try {
+         llama->completion->loadPrompt(images);
++        cached_tokens = images.empty() ? llama->completion->n_past : 0;
+         llama->completion->beginCompletion();
++        prepare_ms = elapsed_ms();
+ 
+         jclass cb_class = env->GetObjectClass(partialCompletionCallback);
+         jmethodID onPartialCompletion = env->GetMethodID(cb_class, "onPartialCompletion", "(Ljava/util/Map;)V");
+@@ -505,6 +521,8 @@
+         while (llama->completion->has_next_token && !llama->completion->is_interrupted) {
+             auto token_output = llama->completion->doCompletion();
+             if (token_output.tok == -1) break;
++            ++generated_tokens;
++            if (first_token_ms < 0.0) first_token_ms = elapsed_ms();
+ 
+             if (llama->completion->incomplete) continue;
+ 
+@@ -522,13 +540,47 @@
+         
+         llama->completion->endCompletion();
+     } catch (const std::exception& e) {
++        completion_error = e.what();
+         LOGW("doCompletion: Caught exception: %s", e.what());
+     } catch (...) {
++        completion_error = "Unknown native completion exception";
+         LOGW("doCompletion: Caught unknown exception");
+     }
+ 
++    const double total_ms = elapsed_ms();
++    const auto perf = llama_perf_context(llama->ctx);
++    auto metrics = createHashMap(env);
++    putDoubleHashMap(env, metrics, "prompt_eval_ms", perf.t_p_eval_ms);
++    putIntHashMap(env, metrics, "prompt_eval_tokens", perf.t_p_eval_ms > 0.0 ? perf.n_p_eval : 0);
++    putDoubleHashMap(env, metrics, "decode_ms", perf.t_eval_ms);
++    putIntHashMap(env, metrics, "decode_tokens", perf.t_eval_ms > 0.0 ? perf.n_eval : 0);
++    putDoubleHashMap(env, metrics, "model_load_ms", perf.t_load_ms);
++    putIntHashMap(env, metrics, "graph_reuses", perf.n_reused);
++    putIntHashMap(env, metrics, "input_tokens", (int)llama->completion->num_prompt_tokens);
++    putIntHashMap(env, metrics, "cached_tokens", cached_tokens);
++    // Bridge num_tokens_predicted excludes the first token after a batched prefill.
++    putIntHashMap(env, metrics, "output_tokens", generated_tokens);
++    putIntHashMap(env, metrics, "bridge_predicted_tokens", (int)llama->completion->num_tokens_predicted);
++    putDoubleHashMap(env, metrics, "prompt_prepare_ms", prepare_ms);
++    putDoubleHashMap(env, metrics, "ttft_ms", first_token_ms);
++    putDoubleHashMap(env, metrics, "total_ms", total_ms);
++    if (llama->completion->ctx_sampling) {
++        const auto sample = llama_perf_sampler(common_sampler_get(llama->completion->ctx_sampling));
++        putDoubleHashMap(env, metrics, "sampling_ms", sample.t_sample_ms);
++        putIntHashMap(env, metrics, "sampling_tokens", sample.n_sample);
++    }
++    putBooleanHashMap(env, metrics, "interrupted", llama->completion->is_interrupted);
++    putBooleanHashMap(env, metrics, "stopped_eos", llama->completion->stopped_eos);
++    putBooleanHashMap(env, metrics, "stopped_word", llama->completion->stopped_word);
++    putBooleanHashMap(env, metrics, "stopped_limit", llama->completion->stopped_limit);
++    putBooleanHashMap(env, metrics, "context_full", llama->completion->context_full);
++    putBooleanHashMap(env, metrics, "truncated", llama->completion->truncated);
++    auto result = createHashMap(env);
++    putHashMapHashMap(env, result, "native_metrics", metrics);
++    env->DeleteLocalRef(metrics);
++    if (!completion_error.empty()) putStringHashMap(env, result, "native_error", completion_error.c_str());
+     env->ReleaseStringUTFChars(prompt, prompt_chars);
+-    return createHashMap(env);
++    return result;
+ }
+ 
+ JNIEXPORT void JNICALL
+--- a/rn-completion.cpp
++++ b/rn-completion.cpp
+@@ -222,7 +222,7 @@
+ void llama_rn_context_completion::beginCompletion(int chat_format, common_reasoning_format reasoning_format, const std::string &generation_prompt, const std::string &chat_parser) {
+     // number of tokens to keep when resetting context
+     n_remain = parent_ctx->params.n_predict;
+-    llama_perf_context_reset(parent_ctx->ctx);
++    // JNI resets before loadPrompt so multimodal prompt evaluation is retained.
+     is_predicting = true;
+ 
+     current_chat_format = chat_format;

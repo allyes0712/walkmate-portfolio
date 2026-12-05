@@ -52,3 +52,4 @@ def nested_get(row: dict[str, Any], key: str) -> Any:
 
 def placeholders(template: str) -> set[str]:
     return {match.group(1) for match in TEMPLATE_RE.finditer(template)}
+

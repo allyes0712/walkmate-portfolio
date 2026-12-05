@@ -35,3 +35,4 @@ class OllamaClient:
         if think is not None:
             body["think"] = think
         return http_json(self.base_url + "/api/chat", body, self.timeout_seconds)
+

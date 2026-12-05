@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sample-claim",
+    "sourceMessageId": "sample-message",
+    "historyId": "sample-walk",
+    "mediaId": null,
+    "expression": "가랑비에는 작은 우산을 선호한다.",
+    "reason": "가랑비에는 작은 우산이 편해.",
+    "topic": "가랑비 산책",
+    "historyFields": [
+      "WEATHER"
+    ],
+    "sentiment": "positive",
+    "profile_type": "preference",
+    "createdAt": 0
+  }
+]

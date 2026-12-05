@@ -1,0 +1,4 @@
+*.html
+*.json
+*.png
+!template.html

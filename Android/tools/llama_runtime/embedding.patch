@@ -1,0 +1,20 @@
+--- a/rn-completion.cpp
++++ b/rn-completion.cpp
+@@ -487,6 +487,10 @@
+     llama_memory_clear(llama_get_memory(parent_ctx->ctx), true);
+ 
+     rewind();
++    // KV memory was cleared above. Retaining prompt tokens would make loadPrompt
++    // skip their common prefix even though those tokens are no longer evaluated.
++    // Embeddings must process the entire input independently on every call.
++    embd.clear();
+     llama_perf_context_reset(parent_ctx->ctx);
+     if (!initSampling()) {
+         throw std::runtime_error("Failed to initialize sampling");
+@@ -497,5 +501,5 @@
+     endCompletion();
+ 
+-    static const int n_embd = llama_model_n_embd(llama_get_model(parent_ctx->ctx));
++    const int n_embd = llama_model_n_embd(llama_get_model(parent_ctx->ctx));
+     if (!embd_params.embedding)
+     {

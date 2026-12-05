@@ -1,0 +1,6 @@
+[
+  {"scenario":"S3","l1Key":"ACTIVITY","l1Label":"활동","l2Label":"가랑비 산책 준비물","newText":"혼자 천천히 걷는 가랑비에는 작은 우산보다 얇은 우비를 선호한다.","latest":"얇은 우비","previous":"작은 우산"},
+  {"scenario":"S4","l1Key":"LOCATION","l1Label":"장소","l2Label":"햇볕이 강한 날의 산책길","newText":"햇볕이 강한 날에는 나무 그늘길보다 탁 트인 잔디밭을 선호한다.","latest":"탁 트인 잔디밭","previous":"나무 그늘길"},
+  {"scenario":"S7","l1Key":"ACTIVITY","l1Label":"활동","l2Label":"어머니와 걷는 내리막","newText":"어머니와 산책할 때는 완만한 내리막보다 계단을 선호한다.","latest":"계단","previous":"완만한 내리막"},
+  {"scenario":"S8","l1Key":"ACTIVITY","l1Label":"활동","l2Label":"쌀쌀한 아침 산책 옷차림","newText":"쌀쌀한 아침 산책에는 지퍼 달린 얇은 바람막이보다 두꺼운 패딩을 선호한다.","latest":"두꺼운 패딩","previous":"지퍼 달린 얇은 바람막이"}
+]

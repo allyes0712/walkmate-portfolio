@@ -1,0 +1,4 @@
+﻿model,prompt_id,prompt_fingerprint,options,runs,successes,errors,exact_match_rate,avg_latency_seconds,avg_tokens_per_second
+gemma4:31b,1,f73e8c94e6088a6b7236,"{""num_predict"": 128, ""seed"": 42, ""temperature"": 0}",80,80,0,,7.5093,20.773
+gemma4:e2b,1,f73e8c94e6088a6b7236,"{""num_predict"": 128, ""seed"": 42, ""temperature"": 0}",80,80,0,,3.6637,201.927
+qwen3:1.7b,1,f73e8c94e6088a6b7236,"{""num_predict"": 128, ""seed"": 42, ""temperature"": 0}",80,0,80,,,

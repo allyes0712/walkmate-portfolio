@@ -1,0 +1,12 @@
+{
+  "retrieval_v2_dev.json": {
+    "sha256": "6734d64bf6438661658af7d7ff185349163ca1c05cc9a4d05ec3d7b9bf89ba32",
+    "memories": 16,
+    "cases": 32
+  },
+  "retrieval_v2_test.json": {
+    "sha256": "101be6e8a8cfee2e70e1d64cb4a3375f81c32503cbc7a1255922f7f3abc924d5",
+    "memories": 16,
+    "cases": 32
+  }
+}

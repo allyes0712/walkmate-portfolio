@@ -1,0 +1,122 @@
+{
+  "Q01-all": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q01-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": false,
+    "L2_INDEX": false
+  },
+  "Q02-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": false
+  },
+  "Q02-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q03-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q03-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q04-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": false
+  },
+  "Q04-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q05-all": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": false,
+    "L2_INDEX": false
+  },
+  "Q05-base": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": false,
+    "L2_INDEX": false
+  },
+  "Q06-all": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q06-base": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q07-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q07-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q08-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q08-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q09-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q09-base": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": false
+  },
+  "Q10-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q10-base": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": false,
+    "L2_INDEX": false
+  },
+  "Q11-all": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  },
+  "Q11-base": {
+    "FLAT": false,
+    "CONDITIONAL_HIERARCHY": false,
+    "L2_INDEX": false
+  },
+  "Q12-all": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": false
+  },
+  "Q12-base": {
+    "FLAT": true,
+    "CONDITIONAL_HIERARCHY": true,
+    "L2_INDEX": true
+  }
+}

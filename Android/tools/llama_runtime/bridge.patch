@@ -1,0 +1,588 @@
+--- a/jni.cpp
++++ b/jni.cpp
+@@ -200,6 +200,11 @@
+     env->DeleteLocalRef(jKey);
+ }
+ 
++struct ScopedFds {
++    std::vector<int> fds;
++    ~ScopedFds() { for (int fd : fds) close(fd); }
++};
++
+ std::unordered_map<long, rnllama::llama_rn_context *> context_map;
+ 
+ JNIEXPORT jlong JNICALL
+@@ -224,9 +229,16 @@
+ ) {
+     UNUSED(thiz);
+ 
++    llama_log_set([](enum ggml_log_level level, const char *text, void *) {
++        if (level == GGML_LOG_LEVEL_DEBUG) return;
++        int priority = level == GGML_LOG_LEVEL_ERROR ? ANDROID_LOG_ERROR :
++                       level == GGML_LOG_LEVEL_WARN ? ANDROID_LOG_WARN : ANDROID_LOG_INFO;
++        __android_log_write(priority, "LlamaNative", text);
++    }, nullptr);
++    LOGI("Runtime llama.cpp c479922ac, CPU Android");
+     common_params defaultParams;
+ 
+-    defaultParams.vocab_only = vocab_only;
++    if (vocab_only) { LOGW("vocab_only is not supported by this bridge"); close(model_fd); return 0; }
+     if (vocab_only) defaultParams.warmup = false;
+ 
+     if (model_fd < 0) {
+@@ -234,16 +246,19 @@
+         return 0;
+     }
+ 
++    ScopedFds owned_fds;
+     int dupfd = dup(model_fd);
+     if (dupfd == -1) {
+         LOGW("dup(model_fd=%d) failed errno=%d (%s)",
+              model_fd, errno, strerror(errno));
++        close(model_fd);
+         return 0;
+     }
+     close(model_fd);
++    owned_fds.fds.push_back(dupfd);
+ 
+     char fdString[32];
+-    snprintf(fdString, 32, "%d", dupfd);
++    snprintf(fdString, 32, "/proc/self/fd/%d", dupfd);
+     defaultParams.model.path = fdString;
+ 
+     defaultParams.embedding = embedding;
+@@ -255,9 +270,11 @@
+     defaultParams.cpuparams.n_threads =
+             n_threads > 0 ? n_threads : auto_threads;
+ 
++    defaultParams.cpuparams_batch = defaultParams.cpuparams;
++
+     defaultParams.n_gpu_layers = n_gpu_layers;
+-    defaultParams.use_mlock = use_mlock;
+-    defaultParams.use_mmap = use_mmap;
++    defaultParams.load_mode = use_mmap ? (use_mlock ? LLAMA_LOAD_MODE_MMAP_MLOCK : LLAMA_LOAD_MODE_MMAP)
++                                      : (use_mlock ? LLAMA_LOAD_MODE_MLOCK : LLAMA_LOAD_MODE_NONE);
+ 
+     const char *lora_chars = env->GetStringUTFChars(lora_str, nullptr);
+     if (lora_chars && lora_chars[0] != '\0') {
+@@ -267,8 +284,9 @@
+     if (mmproj_fd >= 0) {
+         int dup_mmproj_fd = dup(mmproj_fd);
+         if (dup_mmproj_fd != -1) {
++            owned_fds.fds.push_back(dup_mmproj_fd);
+             char mmproj_path[32];
+-            snprintf(mmproj_path, 32, "%d", dup_mmproj_fd);
++            snprintf(mmproj_path, 32, "/proc/self/fd/%d", dup_mmproj_fd);
+             defaultParams.mmproj.path = mmproj_path;
+             LOGI("mmproj set to FD: %s", defaultParams.mmproj.path.c_str());
+         }
+@@ -449,8 +467,14 @@
+     llama->params.sampling.min_p = min_p;
+     llama->params.n_predict = n_predict;
+ 
++    const char *grammar_chars = env->GetStringUTFChars(grammar, nullptr);
++    if (grammar_chars && grammar_chars[0]) {
++        llama->params.sampling.grammar = {COMMON_GRAMMAR_TYPE_USER, grammar_chars};
++    }
++    if (grammar_chars) env->ReleaseStringUTFChars(grammar, grammar_chars);
+     llama->completion->initSampling();
+     
++    ScopedFds owned_image_fds;
+     std::vector<std::string> images;
+     if (image_fds != nullptr) {
+         jsize len = env->GetArrayLength(image_fds);
+@@ -458,8 +482,9 @@
+         for (jsize i = 0; i < len; i++) {
+             int dup_img_fd = dup(fds[i]);
+             if (dup_img_fd != -1) {
++                owned_image_fds.fds.push_back(dup_img_fd);
+                 char img_path[32];
+-                snprintf(img_path, 32, "%d", dup_img_fd);
++                snprintf(img_path, 32, "/proc/self/fd/%d", dup_img_fd);
+                 images.push_back(img_path);
+             }
+             close(fds[i]);
+--- a/rn-common.hpp
++++ b/rn-common.hpp
+@@ -13,7 +13,7 @@
+ 
+ // Include backend device support
+ #include "ggml-backend.h"
+-#ifdef LM_GGML_USE_METAL
++#ifdef GGML_USE_METAL
+ #include "ggml-metal/ggml-metal-device.h"
+ #endif
+ 
+@@ -28,36 +28,36 @@
+ inline static std::string backend_devices_info() {
+     json devices_array = json::array();
+ 
+-    const size_t dev_count = lm_ggml_backend_dev_count();
++    const size_t dev_count = ggml_backend_dev_count();
+ 
+     for (size_t i = 0; i < dev_count; i++) {
+-        lm_ggml_backend_dev_t dev = lm_ggml_backend_dev_get(i);
++        ggml_backend_dev_t dev = ggml_backend_dev_get(i);
+         if (dev == nullptr) continue;
+ 
+         // Get basic device properties
+-        lm_ggml_backend_dev_props props;
+-        lm_ggml_backend_dev_get_props(dev, &props);
++        ggml_backend_dev_props props;
++        ggml_backend_dev_get_props(dev, &props);
+ 
+         json device_info;
+ 
+         // Get backend name from the device's backend registry
+-        lm_ggml_backend_reg_t reg = lm_ggml_backend_dev_backend_reg(dev);
+-        const char* backend_name = reg ? lm_ggml_backend_reg_name(reg) : "unknown";
++        ggml_backend_reg_t reg = ggml_backend_dev_backend_reg(dev);
++        const char* backend_name = reg ? ggml_backend_reg_name(reg) : "unknown";
+         device_info["backend"] = backend_name ? backend_name : "unknown";
+ 
+         // Convert device type to string
+         std::string type_str;
+         switch (props.type) {
+-            case LM_GGML_BACKEND_DEVICE_TYPE_CPU:
++            case GGML_BACKEND_DEVICE_TYPE_CPU:
+                 type_str = "cpu";
+                 break;
+-            case LM_GGML_BACKEND_DEVICE_TYPE_GPU:
++            case GGML_BACKEND_DEVICE_TYPE_GPU:
+                 type_str = "gpu";
+                 break;
+-            case LM_GGML_BACKEND_DEVICE_TYPE_IGPU:
++            case GGML_BACKEND_DEVICE_TYPE_IGPU:
+                 type_str = "igpu";
+                 break;
+-            case LM_GGML_BACKEND_DEVICE_TYPE_ACCEL:
++            case GGML_BACKEND_DEVICE_TYPE_ACCEL:
+                 type_str = "accel";
+                 break;
+             default:
+@@ -72,12 +72,12 @@
+         size_t memory_total = props.memory_total;
+ 
+         // For Metal devices, use recommendedMaxWorkingSetSize instead
+-#ifdef LM_GGML_USE_METAL
++#ifdef GGML_USE_METAL
+         if (std::string(backend_name) == "Metal" || std::string(backend_name) == "metal") {
+             // Try to get Metal-specific device properties
+-            lm_ggml_metal_device_t metal_dev = lm_ggml_metal_device_get(0);
++            ggml_metal_device_t metal_dev = ggml_metal_device_get(0);
+             if (metal_dev) {
+-                const lm_ggml_metal_device_props* metal_props = lm_ggml_metal_device_get_props(metal_dev);
++                const ggml_metal_device_props* metal_props = ggml_metal_device_get_props(metal_dev);
+                 if (metal_props) {
+                     // Add Metal-specific metadata
+                     json metadata;
+--- a/rn-completion.cpp
++++ b/rn-completion.cpp
+@@ -122,7 +122,7 @@
+             }
+             truncatePrompt(text_tokens);
+             num_prompt_tokens = text_tokens.size();
+-            LM_GGML_ASSERT(num_prompt_tokens < (size_t)parent_ctx->n_ctx);
++            GGML_ASSERT(num_prompt_tokens < (size_t)parent_ctx->n_ctx);
+         }
+ 
+         // NOTE: Do NOT feed prompt tokens into the sampler.
+@@ -691,14 +691,14 @@
+ 
+         llama_memory_clear(mem, false);
+ 
+-        const auto t_pp_start = lm_ggml_time_us();
++        const auto t_pp_start = ggml_time_us();
+         if (!decode_helper(batch, n_batch, false)) {
+             run_failed = true;
+             break;
+         }
+ 
+         llama_synchronize(ctx);
+-        const auto t_pp_end = lm_ggml_time_us();
++        const auto t_pp_end = ggml_time_us();
+ 
+         if (is_pp_shared && pl > 1) {
+             for (int32_t seq = 1; seq < pl; ++seq) {
+@@ -720,7 +720,7 @@
+             break;
+         }
+ 
+-        const auto t_tg_start = lm_ggml_time_us();
++        const auto t_tg_start = ggml_time_us();
+ 
+         for (int i = 0; i < tg; ++i) {
+             llama_batch_clear(&batch);
+@@ -739,7 +739,7 @@
+             break;
+         }
+ 
+-        const auto t_tg_end = lm_ggml_time_us();
++        const auto t_tg_end = ggml_time_us();
+ 
+         const double t_pp = (t_pp_end - t_pp_start) / 1e6;
+         const double t_tg = (t_tg_end - t_tg_start) / 1e6;
+--- a/rn-llama.cpp
++++ b/rn-llama.cpp
+@@ -19,31 +19,31 @@
+     return backend_devices_info();
+ }
+ 
+-static const std::vector<lm_ggml_type> kv_cache_types = {
+-    LM_GGML_TYPE_F32,
+-    LM_GGML_TYPE_F16,
+-    LM_GGML_TYPE_BF16,
+-    LM_GGML_TYPE_Q8_0,
+-    LM_GGML_TYPE_Q4_0,
+-    LM_GGML_TYPE_Q4_1,
+-    LM_GGML_TYPE_IQ4_NL,
+-    LM_GGML_TYPE_Q5_0,
+-    LM_GGML_TYPE_Q5_1,
++static const std::vector<ggml_type> kv_cache_types = {
++    GGML_TYPE_F32,
++    GGML_TYPE_F16,
++    GGML_TYPE_BF16,
++    GGML_TYPE_Q8_0,
++    GGML_TYPE_Q4_0,
++    GGML_TYPE_Q4_1,
++    GGML_TYPE_IQ4_NL,
++    GGML_TYPE_Q5_0,
++    GGML_TYPE_Q5_1,
+ };
+ 
+-lm_ggml_type kv_cache_type_from_str(const std::string & s) {
++ggml_type kv_cache_type_from_str(const std::string & s) {
+     if (s.empty()) {
+-        return LM_GGML_TYPE_F16; // Default to F16 if empty string
++        return GGML_TYPE_F16; // Default to F16 if empty string
+     }
+ 
+     for (const auto & type : kv_cache_types) {
+-        if (lm_ggml_type_name(type) == s) {
++        if (ggml_type_name(type) == s) {
+             return type;
+         }
+     }
+ 
+     // Return default type instead of throwing to avoid crashes
+-    return LM_GGML_TYPE_F16;
++    return GGML_TYPE_F16;
+ }
+ 
+ enum llama_flash_attn_type flash_attn_type_from_str(const std::string & s) {
+@@ -120,12 +120,12 @@
+     }
+ 
+     if (threadpool_batch != nullptr) {
+-        lm_ggml_threadpool_free(threadpool_batch);
++        ggml_threadpool_free(threadpool_batch);
+         threadpool_batch = nullptr;
+     }
+ 
+     if (threadpool != nullptr) {
+-        lm_ggml_threadpool_free(threadpool);
++        ggml_threadpool_free(threadpool);
+         threadpool = nullptr;
+     }
+ }
+@@ -135,7 +135,7 @@
+         return false;
+     }
+ 
+-    lm_ggml_backend_dev_t cpu_dev = lm_ggml_backend_dev_by_type(LM_GGML_BACKEND_DEVICE_TYPE_CPU);
++    ggml_backend_dev_t cpu_dev = ggml_backend_dev_by_type(GGML_BACKEND_DEVICE_TYPE_CPU);
+     if (cpu_dev == nullptr) {
+         LOG_WARNING("No CPU backend available; skipping threadpool attachment");
+         return false;
+@@ -143,10 +143,10 @@
+ 
+     cleanupThreadpools();
+ 
+-    lm_ggml_threadpool_params tpp =
+-        lm_ggml_threadpool_params_from_cpu_params(params.cpuparams);
+-    lm_ggml_threadpool_params tpp_batch =
+-        lm_ggml_threadpool_params_from_cpu_params(params.cpuparams_batch);
++    ggml_threadpool_params tpp =
++        ggml_threadpool_params_from_cpu_params(params.cpuparams);
++    ggml_threadpool_params tpp_batch =
++        ggml_threadpool_params_from_cpu_params(params.cpuparams_batch);
+ 
+     if (tpp.n_threads <= 0) {
+         LOG_WARNING("Skipping threadpool attachment (n_threads = %d)", tpp.n_threads);
+@@ -154,11 +154,11 @@
+     }
+ 
+     bool need_batch_pool =
+-        !lm_ggml_threadpool_params_match(&tpp, &tpp_batch) && tpp_batch.n_threads > 0;
++        !ggml_threadpool_params_match(&tpp, &tpp_batch) && tpp_batch.n_threads > 0;
+ 
+-    lm_ggml_threadpool *new_batch = nullptr;
++    ggml_threadpool *new_batch = nullptr;
+     if (need_batch_pool) {
+-        new_batch = lm_ggml_threadpool_new(&tpp_batch);
++        new_batch = ggml_threadpool_new(&tpp_batch);
+         if (new_batch == nullptr) {
+             LOG_WARNING("Failed to create batch threadpool (n_threads=%d)", tpp_batch.n_threads);
+             return false;
+@@ -166,11 +166,11 @@
+         tpp.paused = true;
+     }
+ 
+-    lm_ggml_threadpool *new_threadpool = lm_ggml_threadpool_new(&tpp);
++    ggml_threadpool *new_threadpool = ggml_threadpool_new(&tpp);
+     if (new_threadpool == nullptr) {
+         LOG_WARNING("Failed to create threadpool (n_threads=%d)", tpp.n_threads);
+         if (new_batch != nullptr) {
+-            lm_ggml_threadpool_free(new_batch);
++            ggml_threadpool_free(new_batch);
+         }
+         return false;
+     }
+@@ -267,10 +267,10 @@
+ ) const {
+     common_chat_templates_inputs inputs;
+     inputs.use_jinja = true;
+-    inputs.messages = common_chat_msgs_parse_oaicompat(json::parse(messages));
++    inputs.messages = common_chat_msgs_parse_oaicompat(common_json::parse(messages));
+     auto useTools = !tools.empty();
+     if (useTools) {
+-        inputs.tools = common_chat_tools_parse_oaicompat(json::parse(tools));
++        inputs.tools = common_chat_tools_parse_oaicompat(common_json::parse(tools));
+     }
+     inputs.parallel_tool_calls = parallel_tool_calls;
+     if (!tool_choice.empty()) {
+@@ -312,7 +312,7 @@
+   const std::string &chat_template
+ ) const {
+     common_chat_templates_inputs inputs;
+-    inputs.messages = common_chat_msgs_parse_oaicompat(json::parse(messages));
++    inputs.messages = common_chat_msgs_parse_oaicompat(common_json::parse(messages));
+     inputs.use_jinja = false;
+ 
+     // If chat_template is provided, create new one and use it (probably slow)
+--- a/rn-llama.h
++++ b/rn-llama.h
+@@ -28,7 +28,7 @@
+ 
+ std::string tokens_to_str(llama_context *ctx, const std::vector<llama_token>::const_iterator begin, const std::vector<llama_token>::const_iterator end);
+ 
+-lm_ggml_type kv_cache_type_from_str(const std::string & s);
++ggml_type kv_cache_type_from_str(const std::string & s);
+ 
+ enum llama_flash_attn_type flash_attn_type_from_str(const std::string & s);
+ 
+@@ -71,8 +71,8 @@
+     llama_rn_slot_manager *slot_manager = nullptr;
+     bool parallel_mode_enabled = false;
+ 
+-    lm_ggml_threadpool *threadpool = nullptr;
+-    lm_ggml_threadpool *threadpool_batch = nullptr;
++    ggml_threadpool *threadpool = nullptr;
++    ggml_threadpool *threadpool_batch = nullptr;
+ 
+     ~llama_rn_context();
+ 
+--- a/rn-mtmd.hpp
++++ b/rn-mtmd.hpp
+@@ -181,7 +181,7 @@
+             LOG_INFO("[DEBUG] Base64 decoded, size: %zu bytes", media_data.size());
+ 
+             // Load bitmap from memory buffer using direct initialization
+-            mtmd::bitmap bmp(mtmd_helper_bitmap_init_from_buf(mtmd_wrapper->mtmd_ctx, media_data.data(), media_data.size()));
++            mtmd::bitmap bmp(mtmd_helper_bitmap_init_from_buf(mtmd_wrapper->mtmd_ctx, media_data.data(), media_data.size(), false, mtmd_helper_init_opt_default()).bitmap);
+             if (!bmp.ptr) {
+                 bitmaps.entries.clear();
+                 throw std::runtime_error("Failed to load base64 media");
+@@ -202,7 +202,7 @@
+             LOG_INFO("[DEBUG] Loading media from file");
+ 
+             // Check if file exists
+-            FILE* file = lm_ggml_fopen(media_path.c_str(), "rb");
++            FILE* file = ggml_fopen(media_path.c_str(), "rb");
+             if (file == nullptr) {
+                 bitmaps.entries.clear();
+                 throw std::runtime_error("File does not exist or cannot be opened");
+@@ -216,7 +216,7 @@
+             fclose(file);
+ 
+             // Create bitmap directly
+-            mtmd::bitmap bmp(mtmd_helper_bitmap_init_from_file(mtmd_wrapper->mtmd_ctx, media_path.c_str()));
++            mtmd::bitmap bmp(mtmd_helper_bitmap_init_from_file(mtmd_wrapper->mtmd_ctx, media_path.c_str(), false, mtmd_helper_init_opt_default()).bitmap);
+             if (!bmp.ptr) {
+                 bitmaps.entries.clear();
+                 throw std::runtime_error("Failed to load media");
+@@ -242,4 +242,6 @@
+-    mtmd_input_text input_text;
++    mtmd_input_text input_text{};
+     input_text.text = prompt.c_str(); // Use the full prompt with image marker
++    // The pinned mtmd API consumes a byte span, including UTF-8 chat text.
++    input_text.text_len = prompt.size();
+     input_text.add_special = true;  // Add BOS token if this is the first message
+     input_text.parse_special = true;       // Parse special tokens like <__media__>
+@@ -569,7 +571,7 @@
+ 
+     // Check if the model uses M-RoPE or non-causal attention
+     bool uses_mrope = mtmd_decode_use_mrope(mtmd_ctx);
+-    bool uses_non_causal = mtmd_decode_use_non_causal(mtmd_ctx);
++    bool uses_non_causal = mtmd_decode_use_non_causal(mtmd_ctx, nullptr);
+     LOG_INFO("[DEBUG] Model multimodal properties: uses_mrope=%d, uses_non_causal=%d",
+              uses_mrope ? 1 : 0,
+              uses_non_causal ? 1 : 0);
+--- a/rn-slot-manager.cpp
++++ b/rn-slot-manager.cpp
+@@ -341,7 +341,7 @@
+     LOG_VERBOSE("Releasing slot %d", slot->id);
+ 
+     // Update last used timestamp for LRU tracking
+-    slot->t_last_used = lm_ggml_time_us();
++    slot->t_last_used = ggml_time_us();
+ 
+     // Reset slot (cache_tokens is preserved by reset() for potential reuse)
+     slot->reset();
+@@ -492,7 +492,7 @@
+                 }
+ 
+                 // Start timing AFTER state loading completes
+-                slot->t_start_process = lm_ggml_time_us();
++                slot->t_start_process = ggml_time_us();
+ 
+                 // Always load prompt - it will detect and preserve state if appropriate
+                 bool has_media = !request.media_paths.empty();
+@@ -526,7 +526,7 @@
+             case SLOT_TASK_TYPE_EMBEDDING: {
+                 slot->params = &request.params;
+                 // Start timing (no state loading for embeddings)
+-                slot->t_start_process = lm_ggml_time_us();
++                slot->t_start_process = ggml_time_us();
+ 
+                 slot->media_paths.clear();
+                 slot->prompt_text.clear();
+@@ -543,7 +543,7 @@
+             case SLOT_TASK_TYPE_RERANK: {
+                 slot->params = nullptr;
+                 // Start timing (memory clear is part of the task, not overhead)
+-                slot->t_start_process = lm_ggml_time_us();
++                slot->t_start_process = ggml_time_us();
+ 
+                 if (parent_ctx && parent_ctx->ctx) {
+                     llama_memory_clear(llama_get_memory(parent_ctx->ctx), false);
+@@ -880,7 +880,7 @@
+                 slot.generated_text += token_text;
+ 
+                 // Update token generation timing
+-                const int64_t t_current = lm_ggml_time_us();
++                const int64_t t_current = ggml_time_us();
+                 slot.t_token_generation = (t_current - slot.t_start_generation) / 1e6;
+ 
+                 completion_token_output token_output;
+@@ -1103,7 +1103,7 @@
+         // This must happen AFTER batch has been decoded
+         {
+             std::lock_guard<std::mutex> lock(slots_mutex);
+-            const int64_t t_now = lm_ggml_time_us();
++            const int64_t t_now = ggml_time_us();
+             for (auto& slot : slots) {
+                 if (slot.prompt_processing_finished) {
+                     slot.t_start_generation = t_now;
+--- a/rn-slot.cpp
++++ b/rn-slot.cpp
+@@ -363,11 +363,11 @@
+         return false;
+     }
+ 
+-#ifdef LM_GGML_USE_OPENCL
++#ifdef GGML_USE_OPENCL
+     const auto &model_devices = parent_ctx->llama_init->model()->devices;
+     auto has_opencl = false;
+     for (const auto &dev : model_devices) {
+-        const char *dev_name = lm_ggml_backend_dev_name(dev);
++        const char *dev_name = ggml_backend_dev_name(dev);
+         if (strncmp(dev_name, "GPUOpenCL", 9) == 0) {
+             has_opencl = true;
+         }
+@@ -391,7 +391,7 @@
+     LOG_INFO("Slot %d: Loading state from: %s", id, load_state_path.c_str());
+ 
+     // Start timing
+-    const int64_t t_load_start = lm_ggml_time_us();
++    const int64_t t_load_start = ggml_time_us();
+ 
+     const llama_model * model = llama_get_model(parent_ctx->ctx);
+     const bool is_recurrent_or_hybrid = llama_model_is_recurrent(model) || llama_model_is_hybrid(model);
+@@ -436,7 +436,7 @@
+     cache_tokens = std::move(state_tokens);
+ 
+     // Calculate elapsed time
+-    const int64_t t_load_end = lm_ggml_time_us();
++    const int64_t t_load_end = ggml_time_us();
+     const double t_load_ms = (t_load_end - t_load_start) / 1000.0;
+ 
+     LOG_INFO("Slot %d: Loaded %zu tokens (%.2f ms, %.2f KB)",
+@@ -452,11 +452,11 @@
+         return false;
+     }
+ 
+-#ifdef LM_GGML_USE_OPENCL
++#ifdef GGML_USE_OPENCL
+     const auto &model_devices = parent_ctx->llama_init->model()->devices;
+     auto has_opencl = false;
+     for (const auto &dev : model_devices) {
+-        const char *dev_name = lm_ggml_backend_dev_name(dev);
++        const char *dev_name = ggml_backend_dev_name(dev);
+         if (strncmp(dev_name, "GPUOpenCL", 9) == 0) {
+             has_opencl = true;
+         }
+@@ -509,8 +509,8 @@
+         return false;
+     }
+ 
+-    const char * cache_k = lm_ggml_type_name(parent_ctx->params.cache_type_k);
+-    const char * cache_v = lm_ggml_type_name(parent_ctx->params.cache_type_v);
++    const char * cache_k = ggml_type_name(parent_ctx->params.cache_type_k);
++    const char * cache_v = ggml_type_name(parent_ctx->params.cache_type_v);
+     llama_pos pos_min = -1;
+     llama_pos pos_max = -1;
+     if (parent_ctx && parent_ctx->ctx) {
+@@ -559,11 +559,11 @@
+     }
+ 
+ 
+-#ifdef LM_GGML_USE_OPENCL
++#ifdef GGML_USE_OPENCL
+     const auto &model_devices = parent_ctx->llama_init->model()->devices;
+     auto has_opencl = false;
+     for (const auto &dev : model_devices) {
+-        const char *dev_name = lm_ggml_backend_dev_name(dev);
++        const char *dev_name = ggml_backend_dev_name(dev);
+         if (strncmp(dev_name, "GPUOpenCL", 9) == 0) {
+             has_opencl = true;
+         }
+@@ -587,7 +587,7 @@
+     LOG_INFO("Slot %d: Saving state to: %s", id, save_state_path.c_str());
+ 
+     // Start timing
+-    const int64_t t_save_start = lm_ggml_time_us();
++    const int64_t t_save_start = ggml_time_us();
+ 
+     // Check if model is recurrent/hybrid for save behavior
+     const llama_model * model = llama_get_model(parent_ctx->ctx);
+@@ -643,8 +643,8 @@
+         actual_save_size
+     );
+ 
+-    const char * cache_k = lm_ggml_type_name(parent_ctx->params.cache_type_k);
+-    const char * cache_v = lm_ggml_type_name(parent_ctx->params.cache_type_v);
++    const char * cache_k = ggml_type_name(parent_ctx->params.cache_type_k);
++    const char * cache_v = ggml_type_name(parent_ctx->params.cache_type_v);
+     llama_pos pos_min = -1;
+     llama_pos pos_max = -1;
+     if (parent_ctx && parent_ctx->ctx) {
+@@ -673,7 +673,7 @@
+     }
+ 
+     // Calculate elapsed time
+-    const int64_t t_save_end = lm_ggml_time_us();
++    const int64_t t_save_end = ggml_time_us();
+     const double t_save_ms = (t_save_end - t_save_start) / 1000.0;
+ 
+     LOG_INFO("Slot %d: Saved %zu tokens (%.2f ms, %.2f KB)",

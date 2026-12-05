@@ -36,3 +36,4 @@ def git_value(args: list[str], cwd: Path) -> str | None:
         return subprocess.check_output(args, cwd=cwd, text=True, stderr=subprocess.DEVNULL).strip()
     except Exception:
         return None
+
