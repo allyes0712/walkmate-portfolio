@@ -4,12 +4,11 @@
 사용자는 전에 6도에 얇은 맨투맨을 입고 걸었더니 추웠고, 5도에 패딩을 입었을 때는 편했다고 말한 적이 있습니다. 
 오늘 기온은 6.6도! WalkMate는 그때의 경험을 바탕으로 패딩을 권합니다.
 
-WalkMate는 산책 기록과 지난 대화를 기기 안에서 찾아 답하는 Kotlin 기반 Android 챗봇입니다.
+WalkMate는 산책 기록과 지난 대화를 기기 안에서 찾아 답하는 Kotlin 기반 Android 챗봇입니다. SLM을 활용하여, 사용자의 기록을 온디바이스로 관리하고 그에 대해 이야기할 수 있습니다.
 
 | 산책을 다녀와서 나눈 대화 | 다음 산책을 준비할 때 받은 추천 | 이전 기록을 찾아 대화 |
 | --- | --- | --- |
-| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) | <img width="1054" height="777" alt="image" src="https://github.com/user-attachments/assets/22d12e73-5cc1-4ed1-a9e3-38768e7b9300" />
- |
+| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) | <img width="1054" height="777" alt="image" src="https://github.com/user-attachments/assets/22d12e73-5cc1-4ed1-a9e3-38768e7b9300" />|
 
 
 ## WalkMate는 어떻게 기록을 찾아 대화할까?
