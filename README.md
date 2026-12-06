@@ -4,11 +4,12 @@
 
 WalkMate는 산책 기록과 지난 대화를 기기 안에서 찾아 답하는 Kotlin 기반 Android 챗봇입니다.
 
-| 산책을 다녀와서 나눈 대화 | 다음 산책을 준비할 때 받은 추천 |
-| --- | --- |
-| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) |
+| 산책을 다녀와서 나눈 대화 | 다음 산책을 준비할 때 받은 추천 | 이전 기록을 찾아 대화 |
+| --- | --- | --- |
+| ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) | <img width="1080" height="1787" alt="image" src="https://github.com/user-attachments/assets/ca8e96a3-7b8a-450e-8025-8fdbd7d0cf18" /> |
 
-## WalkMate는 어떤 기록을 떠올릴까?
+
+## WalkMate는 어떻게 기록을 찾아 대화할까?
 
 ```mermaid
 flowchart TD
@@ -33,23 +34,12 @@ flowchart TD
 
 ### 기억 설계
 
-작은 우산을 좋아한다던 사용자가 어느 날 “이제 가랑비에는 우산보다 우비가 좋아”라고 말합니다. 앱은 새로 알게 된 취향을 원래 문장과 함께 저장합니다. 다음에 비슷한 질문을 받으면 두 말을 남긴 시점과 새 취향이 예전 취향을 대체하는지 살펴 답변에 쓸 기억을 고릅니다. [사실 추출 프롬프트](Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md) · [기억 후보 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [최종 컨텍스트 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
+사용자가 어느 날 “이제 비가 조금 오면 우산보다 우비 쓰는게 좋아”라고 말합니다. 앱은 새로 알게 된 취향을 원래 문장과 함께 저장합니다. 다음에 비슷한 질문을 받으면 두 말을 남긴 시점과 새 취향이 예전 취향을 대체하는지 살펴 답변에 쓸 기억을 고릅니다. [사실 추출 프롬프트](Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md) · [기억 후보 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [최종 컨텍스트 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
 
 ### 컨텍스트 관리
 
 방금 산책 기록을 보다가 “그때 무슨 노래 들었지?”라고 물으면 ‘그때’는 방금 본 산책을 뜻합니다. 사용자가 “다른 기록”을 요청하면 앱은 전체 산책 기록을 다시 살펴봅니다. 장소나 노래가 다른 산책을 뚜렷하게 가리킬 때도 검색을 다시 할 수 있습니다. 사진을 볼 때도 “왼쪽은?”이라고 하면 같은 사진을 쓰고, 다른 이야기를 하다가 “아까 그 사진”이라고 하면 최근에 첨부한 사진으로 돌아갑니다. [기록 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) · [사진 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt)
 
-## 기억을 잘 찾으면 답변도 좋아질까?
-
-취향이 바뀌는 상황을 네 가지 만들고, 새 선호가 예전 선호를 대체한다는 정보를 표시하기 전과 후를 비교했습니다. 기본 검색이 어느 기억을 모델에 전달했는지, 모델이 실제로 어느 쪽을 골랐는지 따로 셌습니다.
-
-| 취향이 바뀐 상황 4건 | 대체 관계를 표시하기 전 | 표시한 후 |
-| --- | ---: | ---: |
-| 예전 선호를 프롬프트에 포함 | 4/4 | 0/4 |
-| 최신 선호를 프롬프트에 포함 | 4/4 | 4/4 |
-| 실제 답변에서 최신 선호를 선택 | 1/4 | 1/4 |
-
-예전 선호를 프롬프트에서 모두 걸러냈는데도 최신 선호대로 답한 건 여전히 네 번 중 한 번이었습니다. 이 차이를 확인하려고 저장된 기억, 프롬프트에 담긴 기억, 캐릭터가 실제로 한 답변을 따로 기록했습니다. 모델이 두 기억의 관계를 예상과 다르게 판단한 한 조건에는 실험 전에 정해 둔 관계를 적용했습니다. [실험 설계·평가 결과](AI/reports/preference-updates.md) · [조건별 집계](AI/memory/relations/summary.json)
 
 ## 앱 실행하기
 
