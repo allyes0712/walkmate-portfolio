@@ -1,40 +1,40 @@
-# Android | 산책 기록을 대화에 연결하는 코드
+# WalkMate Android 앱
 
 ## Android Studio에서 실행
 
-1. **File → Open**에서 `settings.gradle.kts`가 있는 이 `Android/` 디렉터리를 선택합니다. SDK Manager에서 Android SDK Platform 37과 Build Tools 37.0.0을 설치하고 Gradle JDK는 21을 사용합니다. 프로젝트의 Gradle Wrapper로 동기화합니다.
-2. 실행 구성 **app**을 선택하고 Android 7.0(API 24) 이상 ARM64 기기 또는 하드웨어 그래픽 가속을 사용하는 x86_64 Android 에뮬레이터에서 **Run**을 누릅니다. 첫 실행에서는 **나중에 다운로드**로 온보딩을 진행할 수 있습니다. 3D 홈은 Filament를 사용하므로 AVD 그래픽은 **Hardware**로 설정하세요.
-3. **로컬 AI 대화**는 온보딩에서 지원 모델을 다운로드하거나 앱의 모델 관리에서 호환되는 대화용 GGUF를 불러옵니다. 임베딩 검색은 임베딩용 모델, 사진 대화는 호환되는 비전 모델과 mmproj GGUF까지 지정합니다. 시간 해석용 LinearSVC와 네이티브 추론 런타임은 저장소에 포함됩니다. [AI 모듈](modules/ai-engine/README.md) · [사진 대화 구현](app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt)
-4. **날씨·지도·친구 공유**를 사용할 때는 자신의 `local.properties`에 필요한 키만 추가합니다. 기상청은 `kma.authKey`, Kakao Maps는 `kakao.nativeAppKey`, Google Maps는 `maps.apiKey`를 읽습니다. 실시간 카카오 지도는 ARM64 기기와 등록한 앱 키가 필요합니다. 산책 공유 서버 실행과 주소 설정은 [서버 안내](server/README.md)를 참고하세요. [Gradle 설정](app/build.gradle.kts)
+1. Android Studio에서 **File → Open**을 누르고 `settings.gradle.kts`가 있는 `Android/` 폴더를 여세요. SDK Manager에서 Android SDK Platform 37과 Build Tools 37.0.0을 설치한 뒤, Gradle JDK를 21로 설정하고 프로젝트의 Gradle Wrapper로 동기화하세요.
+2. **app**을 선택하고 **Run**을 누르세요. Android 7.0(API 24) 이상의 ARM64 기기나 x86_64 에뮬레이터에서 실행할 수 있습니다. 에뮬레이터에서는 Filament가 3D 홈을 그릴 수 있도록 AVD의 그래픽을 **Hardware**로 설정하세요. 처음 앱을 열면 **나중에 다운로드**를 눌러 모델 없이도 화면을 둘러볼 수 있습니다.
+3. **AI와 대화하려면** 첫 실행 화면에서 지원 모델을 다운로드하거나 모델 관리에서 호환되는 GGUF 파일을 여세요. 기억을 검색하려면 임베딩 모델이 필요하고, 사진에 대해 물으려면 비전 모델과 그에 맞는 mmproj GGUF를 함께 지정해야 합니다. 시간 표현을 해석하는 LinearSVC와 기기에서 모델을 실행하는 런타임은 프로젝트에 들어 있습니다. [AI 모듈](modules/ai-engine/README.md) · [사진 대화 구현](app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt)
+4. **날씨와 지도**를 쓰려면 `local.properties`에 사용할 서비스의 키를 입력하세요. 기상청은 `kma.authKey`, 카카오 지도는 `kakao.nativeAppKey`, Google Maps는 `maps.apiKey`를 사용합니다. 실시간 카카오 지도에는 ARM64 기기와 등록된 앱 키가 필요합니다. 친구와 산책을 공유하려면 서버를 실행하고 앱에 서버 주소를 설정하세요. [서버 안내](server/README.md) · [Gradle 설정](app/build.gradle.kts)
 
-터미널에서는 이 폴더에서 실행합니다. Windows는 `gradlew.bat`, macOS·Linux는 `./gradlew`를 사용합니다.
+`Android/` 폴더에서 아래 명령으로 앱을 빌드하고 단위 테스트를 실행할 수 있습니다. Windows PowerShell에서는 `./gradlew` 대신 `.\gradlew.bat`를 사용하세요.
 
 ```sh
 ./gradlew :app:assembleDebug
 ./gradlew :app:testDebugUnitTest :ai-engine:testDebugUnitTest :colorfind:testDebugUnitTest :music:testDebugUnitTest
 ```
 
-공개본 검증 환경은 API 36 x86_64 에뮬레이터와 하드웨어 그래픽 가속입니다. 별도 서비스 키 없이 디버그 APK를 설치한 뒤 모델 다운로드를 건너뛰고 3D 홈·기록·채팅 화면을 열었습니다. 생성 응답은 호환되는 대화 모델을 준비한 뒤 확인할 수 있습니다.
+API 36 x86_64 에뮬레이터에서 하드웨어 그래픽 가속을 켜고 디버그 APK를 설치해 봤습니다. 서비스 키를 입력하거나 모델을 다운로드하지 않아도 3D 홈과 기록·채팅 화면까지 열렸습니다. 캐릭터의 답변을 생성하려면 대화 모델을 불러와야 합니다.
 
-앱 소스는 [app](app/), 라이브러리는 [modules](modules/), 측정·변환 도구는 [tools](tools/), 기기 실험 결과는 [artifacts](artifacts/)에 있습니다. 공개본의 시각화 예시는 합성 입력을 사용합니다. 실기기 위치·청취 이력·개인 메모 스냅샷, 비공개 키와 설치용 대형 대화 모델은 각자 로컬에서 준비합니다.
+앱 코드와 라이브러리는 `app/`과 `modules/`에, 측정·변환 도구와 기기에서 얻은 실험 결과는 `tools/`와 `artifacts/`에 모았습니다. 공개 시각화에는 합성 데이터를 사용했습니다. 개인 위치·청취 기록과 메모, 서비스 키, 대화 모델은 로컬에서 관리합니다. [app](app/) · [modules](modules/) · [tools](tools/) · [artifacts](artifacts/)
 
 ## 기록을 찾고 답변하기
 
-1. 사용자 발화를 받으면 활성 사진, 검색 모드, 최근 대화에 따라 처리 경로가 갈라집니다. 사진 턴은 시각 추론을 마치고 결과를 저장합니다. [턴 진입점](app/src/main/java/com/example/chatagent/feature/chat/application/ChatTurnCoordinator.kt)
-2. 기록 조회에서는 시간·장소 단서로 검색 범위를 좁히고 관련 후보를 모읍니다. 요청 실행기는 후보와 현재 선택된 기록을 받아 조회·집계·요약 등 요청 목적에 맞는 결과를 반환합니다. [검색 조정](app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [요청 실행기](app/src/main/java/com/example/chatagent/feature/chat/retrieval/HistoryRequestExecutor.kt)
-3. 옷차림을 묻는 경우에는 기록과 연결된 기온이나 발화에 명시한 기온, 사용자가 실제 입어 보고 남긴 체감을 연결합니다. 명시한 기온이 있는 착용 경험은 현재 기온과 5도 이내인지 확인합니다. [기온과 착용 경험 비교](app/src/main/java/com/example/chatagent/feature/chat/recommendation/WeatherPerception.kt) · [회귀 사례](app/src/test/java/com/example/chatagent/feature/chat/WeatherPerceptionSelectorTest.kt)
+1. **지금 어떤 대화인지 확인합니다.** 새 메시지가 오면 현재 보고 있는 사진이 있는지, 어느 검색 모드를 쓰는지, 직전에 무슨 이야기를 했는지 확인합니다. 사진에 대한 질문이면 시각 모델로 답한 뒤 그 답변을 저장합니다. [메시지 처리 코드](app/src/main/java/com/example/chatagent/feature/chat/application/ChatTurnCoordinator.kt)
+2. **질문에 맞는 기록을 찾습니다.** 시간과 장소로 범위를 좁힌 뒤, 사용자가 기록 하나를 보려는지, 횟수를 묻는지, 여러 기록을 요약해 달라는지에 맞춰 결과를 고릅니다. 이때 대화에서 이미 선택한 기록도 함께 고려합니다. [검색 조정](app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [요청 실행기](app/src/main/java/com/example/chatagent/feature/chat/retrieval/HistoryRequestExecutor.kt)
+3. **옷차림 추천에는 그날의 체감도 참고합니다.** 사용자가 말한 기온이나 산책 기록에 남은 기온을 그날 옷을 입고 느낀 점과 연결합니다. 사용자가 직접 기온을 언급했다면 그날과 오늘의 기온 차이가 5도 이내인지 확인합니다. [기온과 착용 경험 비교](app/src/main/java/com/example/chatagent/feature/chat/recommendation/WeatherPerception.kt) · [회귀 사례](app/src/test/java/com/example/chatagent/feature/chat/WeatherPerceptionSelectorTest.kt)
 
 ## 기억을 저장하고 검색하기
 
-한 발화에 섞인 사실을 개별 기억으로 추출합니다. 기억에는 근거가 된 발화와 연결된 기록을 보존합니다. 주제 배정과 사실 간 관계를 사용해 답변 후보를 만들고, 질문에 관련된 후보만 고릅니다. 검색 추적에서는 후보 선택, 길이 제한에 따른 제외, 최종 프롬프트 포함 여부를 확인할 수 있습니다. [추출 처리](app/src/main/java/com/example/chatagent/feature/memory/extraction/AtomicClaimExtractionProcessor.kt) · [저장 구조](app/src/main/java/com/example/chatagent/feature/memory/data/db/AtomicClaimEntity.java) · [후보 구성](app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [검색과 주입](app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
+한 메시지에 취향과 그날 있었던 일이 섞여 있으면 각각의 기억으로 저장합니다. 어떤 말에서 나온 기억인지, 어느 산책에 관한 이야기인지도 남깁니다. 답할 때는 주제와 기억 사이의 관계를 고려해 지금 질문에 필요한 사실을 고릅니다. 검색 로그를 보면 어떤 기억을 골랐고, 길이 제한으로 무엇이 빠졌고, 마지막에 모델이 어떤 근거를 받았는지 확인할 수 있습니다. [추출 처리](app/src/main/java/com/example/chatagent/feature/memory/extraction/AtomicClaimExtractionProcessor.kt) · [저장 구조](app/src/main/java/com/example/chatagent/feature/memory/data/db/AtomicClaimEntity.java) · [후보 구성](app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [답변에 쓸 기억 선택](app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
 
-## 후속 질문의 대상 결정하기
+## “그때”와 “아까 그 사진”은 무엇을 가리킬까?
 
-| 예시 상황 | 동작 | 확인할 코드 |
+| 대화 상황 | 앱의 동작 | 관련 코드 |
 | --- | --- | --- |
-| 선택한 산책을 두고 “그때는?” | 새 기록을 가리키는 단서가 없으면 활성 기록을 유지합니다. | [전환 판단](app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) |
-| “다른 기록”이라고 요청 | 현재 기록을 해제하고 전체 기록을 대상으로 돌아갑니다. | [컨텍스트 갱신](app/src/main/java/com/example/chatagent/feature/chat/context/LightweightContextUpdater.kt) · [전환 테스트](app/src/test/java/com/example/chatagent/feature/chat/ContextSwitchDetectorTest.kt) |
-| 새 날짜·위치로 제한했지만 일치 기록이 없음 | 이전 활성 기록으로 되돌아가 엉뚱한 날의 정보를 답하는 일을 막습니다. | [빈 검색 결과 처리](app/src/main/java/com/example/chatagent/feature/chat/context/LightweightContextUpdater.kt) |
-| 사진을 보며 “왼쪽은?”, 주제가 바뀐 뒤 “아까 그 사진” | 활성 사진을 유지하거나 최근 첨부를 다시 선택합니다. 사진을 직접 골랐다면 사용자의 선택이 우선합니다. | [사진 참조](app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt) · [상태별 테스트](app/src/test/java/com/example/chatagent/feature/chat/PhotoContextRouterTest.kt) |
+| 산책 기록을 보고 “그때는?”이라고 물을 때 | 다른 산책을 가리키는 단서가 없으면 방금 보던 기록으로 답합니다. | [전환 판단](app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) |
+| “다른 기록”을 요청할 때 | 방금 보던 기록의 선택을 풀고 전체 기록으로 돌아갑니다. | [컨텍스트 갱신](app/src/main/java/com/example/chatagent/feature/chat/context/LightweightContextUpdater.kt) · [전환 테스트](app/src/test/java/com/example/chatagent/feature/chat/ContextSwitchDetectorTest.kt) |
+| 새 날짜나 장소를 말했는데 맞는 기록이 없을 때 | 검색 결과를 빈 상태로 둡니다. 직전에 본 산책을 새 질문의 답으로 가져오는 일을 막기 위해서입니다. | [빈 검색 결과 처리](app/src/main/java/com/example/chatagent/feature/chat/context/LightweightContextUpdater.kt) |
+| 사진을 보며 “왼쪽은?”이라고 묻거나 다른 이야기 뒤에 “아까 그 사진”을 언급할 때 | 첫 질문에는 같은 사진을 보고 답하고, 두 번째에는 최근에 첨부한 사진으로 돌아갑니다. 사용자가 직접 사진을 고르면 그 선택을 따릅니다. | [사진 참조](app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt) · [상태별 테스트](app/src/test/java/com/example/chatagent/feature/chat/PhotoContextRouterTest.kt) |
 
-현재 사진 대화의 범위는 첨부 사진과 그 사진에 대한 후속 질문입니다. 사진 촬영 시각으로 산책·재생 곡을 찾아 결합하는 경로는 후속 과제입니다. [사진 답변 생성](app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt) · [사진 경로와 기록 경로의 분기](app/src/main/java/com/example/chatagent/feature/chat/application/ChatTurnCoordinator.kt)
+지금은 첨부한 사진을 보며 대화를 이어갈 수 있습니다. “이 사진을 찍을 때 무슨 곡을 듣고 있었지?”처럼 촬영 시각으로 산책 기록과 재생 곡을 찾아야 하는 질문은 앞으로 연결할 부분입니다. [사진 답변 생성](app/src/main/java/com/example/chatagent/feature/chat/application/PhotoChat.kt) · [사진 경로와 기록 경로의 분기](app/src/main/java/com/example/chatagent/feature/chat/application/ChatTurnCoordinator.kt)

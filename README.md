@@ -1,58 +1,64 @@
 # WalkMate | 지난 산책을 기억하는 온디바이스 캐릭터 챗봇
 
-“오늘 산책할 때 입을 옷을 추천해 줘.” WalkMate는 현재 기온과 사용자가 전에 남긴 경험을 함께 읽습니다. 아래 대화에서는 6도에 얇은 맨투맨을 입고 추웠던 날과 5도에 패딩을 입고 편했던 날을 근거로 옷을 권합니다. Kotlin Android 앱에서 산책 기록을 조회하고, 대화 중 얻은 사실을 기억으로 저장하고, 후속 질문이 어느 기록을 가리키는지 추적합니다.
+“오늘 산책할 때 입을 옷을 추천해 줘.” 사용자는 전에 6도에 얇은 맨투맨을 입고 걸었더니 추웠고, 5도에 패딩을 입었을 때는 편했다고 말했습니다. 오늘 기온은 6.6도라서 WalkMate는 그때의 경험을 바탕으로 패딩을 권합니다.
 
-| 경험을 알려주는 대화 | 나중에 그 경험을 활용한 답변 |
+WalkMate는 산책 기록과 지난 대화를 기기 안에서 찾아 답하는 Kotlin 기반 Android 챗봇입니다.
+
+| 산책을 다녀와서 나눈 대화 | 다음 산책을 준비할 때 받은 추천 |
 | --- | --- |
 | ![5도에 패딩을 입고 걸었을 때 편했다고 알려주는 앱 대화](assets/screens/01-conversation.png) | ![6.6도 날씨에 과거 두 옷차림을 비교해 패딩을 권하는 앱 답변](assets/screens/05-temperature-matched-outfit.png) |
 
-## 한 대화에서 기록과 기억을 쓰는 과정
+## WalkMate는 어떤 기록을 떠올릴까?
 
 ```mermaid
 flowchart TD
-    msg["현재 발화와 최근 대화"] --> focus{"어떤 대상을 가리키는가?"}
+    msg["사용자의 질문과 최근 대화"] --> focus{"지금 무엇을 묻고 있나?"}
     focus -->|산책 기록| search["시간·장소·날씨 단서로 기록 조회"]
     focus -->|기록에 대한 후속 질문| active["현재 선택된 산책 기록 유지"]
     focus -->|사진에 대한 질문| vision["선택한 원본 사진과 같은 사진의 최근 대화"]
     msg --> recall["저장된 사실에서 관련 기억 검색"]
-    search --> prompt["질문에 필요한 기록 필드와 기억으로 답변 구성"]
+    search --> prompt["질문에 필요한 기록과 기억을 프롬프트에 담기"]
     active --> prompt
     recall --> prompt
     prompt --> answer["캐릭터 답변"]
     vision --> answer
-    past["이전 대화에서 저장할 발화"] --> claim["근거 문장과 함께 사실 단위로 추출"]
-    claim --> rel["주제 연결 및 기존 사실과의 관계 정리"]
+    past["사용자가 전에 한 말"] --> claim["사실을 하나씩 나누고 근거 문장 남기기"]
+    claim --> rel["주제별로 묶고 이전 기억과의 관계 확인"]
     rel --> recall
 ```
 
-**기록 기반 대화.** “지난주 비 오던 날 어디 걸었지?”에서 ‘지난주’는 이전 달력 주를, ‘비 오던 날’은 날씨 조건을 가리킵니다. 앱은 조건과 관련도에 따라 기록 후보를 좁히고, 요청 종류에 맞춰 답변에 사용할 기록 ID를 고릅니다. 초기에는 어휘 규칙으로 남은 시간 단서를 LLM이 JSON으로 해석했습니다. 모델 비교 후 이 단계를 수량 정규화와 CPU LinearSVC로 교체해 시간 해석용 생성 호출을 제거했습니다. [모델 선택과 앱 검증](AI/README.md#시간-해석을-llm에서-linearsvc로-전환) [기록 조회 코드](Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [시간 표현 평가셋](AI/prompt_lab/projects/temporal_resolver/data/eval.csv)
+### 기록 기반 대화
 
-**기억 설계.** “이제 가랑비에는 우산보다 우비가 좋아”라는 발화가 들어오면 같은 조건에 대한 이전 선호가 남아 있을 수 있습니다. 앱은 발화에서 사실을 추출하고, 근거 시각과 사실 간 관계를 반영해 검색 후보를 구성합니다. 어느 기억이 검색됐는지와 그 기억이 답변에 반영됐는지를 따로 확인했습니다. [사실 추출 프롬프트](Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md) · [기억 후보 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [최종 컨텍스트 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
+“지난주 비 오던 날 어디 걸었지?”라고 물으면 지난주 산책 중 비가 온 날의 기록을 찾습니다. 처음에는 규칙으로 해석하기 어려운 시간 표현을 LLM에 맡겼습니다. 이후 수량을 따로 읽어 내고 기기에서 LinearSVC로 시간 조건을 분류하면서, 이 단계에 필요했던 LLM 호출을 없앴습니다. [모델 선택과 앱 검증](AI/README.md#시간-해석을-llm에서-linearsvc로-전환) · [기록 조회 코드](Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [시간 표현 평가셋](AI/prompt_lab/projects/temporal_resolver/data/eval.csv)
 
-**컨텍스트 관리.** 산책 기록을 고른 뒤 “그때 무슨 노래 들었지?”라고 하면 현재 기록이 다음 턴의 참조점이 됩니다. “다른 기록”은 현재 대상을 해제하고, 다른 기록에만 강하게 맞는 장소·음악 단서는 재검색을 허용합니다. 사진 대화에는 별도 규칙이 있습니다. “왼쪽은?”에는 활성 사진을 유지하고, 주제가 바뀐 뒤 “아까 그 사진”이라고 하면 최근 첨부를 다시 선택합니다. [기록 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) · [사진 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt)
+### 기억 설계
+
+작은 우산을 좋아한다던 사용자가 어느 날 “이제 가랑비에는 우산보다 우비가 좋아”라고 말합니다. 앱은 새로 알게 된 취향을 원래 문장과 함께 저장합니다. 다음에 비슷한 질문을 받으면 두 말을 남긴 시점과 새 취향이 예전 취향을 대체하는지 살펴 답변에 쓸 기억을 고릅니다. [사실 추출 프롬프트](Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md) · [기억 후보 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [최종 컨텍스트 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
+
+### 컨텍스트 관리
+
+방금 산책 기록을 보다가 “그때 무슨 노래 들었지?”라고 물으면 ‘그때’는 방금 본 산책을 뜻합니다. 사용자가 “다른 기록”을 요청하면 앱은 전체 산책 기록을 다시 살펴봅니다. 장소나 노래가 다른 산책을 뚜렷하게 가리킬 때도 검색을 다시 할 수 있습니다. 사진을 볼 때도 “왼쪽은?”이라고 하면 같은 사진을 쓰고, 다른 이야기를 하다가 “아까 그 사진”이라고 하면 최근에 첨부한 사진으로 돌아갑니다. [기록 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) · [사진 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt)
 
 ## 기억을 잘 찾으면 답변도 좋아질까?
 
-합성 산책 선호 네 쌍에서 오래된 선호와 새 선호 사이에 대체 관계를 표시하고, 기본 검색의 최종 프롬프트와 생성 답변을 비교했습니다.
+취향이 바뀌는 상황을 네 가지 만들고, 새 선호가 예전 선호를 대체한다는 정보를 표시하기 전과 후를 비교했습니다. 기본 검색이 어느 기억을 모델에 전달했는지, 모델이 실제로 어느 쪽을 골랐는지 따로 셌습니다.
 
-| 더 최근의 선호가 있는 질문 4개 | 관계 표시 전 | 관계 표시 후 |
+| 취향이 바뀐 상황 4건 | 대체 관계를 표시하기 전 | 표시한 후 |
 | --- | ---: | ---: |
 | 예전 선호를 프롬프트에 포함 | 4/4 | 0/4 |
 | 최신 선호를 프롬프트에 포함 | 4/4 | 4/4 |
 | 실제 답변에서 최신 선호를 선택 | 1/4 | 1/4 |
 
-예전 기억을 걸러낸 뒤에도 모델은 사용자가 지금 어느 쪽을 선호하는지 잘못 답했습니다. 그래서 기억 검색 실험에서는 **저장된 사실, 프롬프트에 들어간 근거, 최종 답변**을 따로 기록했습니다. 관계 판정이 예상과 달랐던 한 조건에는 사전에 지정한 관계를 적용했습니다. [실험 설계·평가 결과](AI/README.md#선호가-바뀌었을-때) · [조건별 집계](AI/memory/relations/summary.json)
+예전 선호를 프롬프트에서 모두 걸러냈는데도 최신 선호대로 답한 건 여전히 네 번 중 한 번이었습니다. 이 차이를 확인하려고 저장된 기억, 프롬프트에 담긴 기억, 캐릭터가 실제로 한 답변을 따로 기록했습니다. 모델이 두 기억의 관계를 예상과 다르게 판단한 한 조건에는 실험 전에 정해 둔 관계를 적용했습니다. [실험 설계·평가 결과](AI/README.md#선호가-바뀌었을-때) · [조건별 집계](AI/memory/relations/summary.json)
 
 ## 앱 실행하기
 
-Android Studio에서 이 저장소의 **Android/** 폴더를 엽니다. Gradle 동기화가 끝나면 **app**을 선택하고 Run을 누릅니다. 로컬 키 없이 앱을 열 수 있습니다. 온디바이스 대화용 GGUF, 지도·날씨 키, 에뮬레이터 지원 범위는 [Android 실행 안내](Android/README.md#android-studio에서-실행)에 정리했습니다.
+Android Studio에서 `Android/` 폴더를 열고 Gradle 동기화가 끝나면 `app`을 선택해 **Run**을 누르세요. API 키 없이도 첫 화면을 열 수 있습니다. 대화 모델(GGUF)을 불러오는 방법과 지도·날씨 키, 에뮬레이터 설정은 실행 안내에 담았습니다. [Android 실행 안내](Android/README.md#android-studio에서-실행)
 
 ## 코드를 따라가기
 
-| 위치 | 시작점 |
+| 폴더 | 살펴볼 내용 |
 | --- | --- |
-| [Android](Android/README.md) | Android Studio에서 열 수 있는 전체 앱, AI 추론·음악·렌더링 등 4개 라이브러리, 단위·기기 테스트와 산책 공유 서버 |
-| [AI](AI/README.md) | 실험 질문별 가설과 비교 결과, 실기기 검색 점수 재생, 모델 응답과 오류 기록 |
-| [Prompt Lab](AI/prompt_lab/) | 시간 표현을 구조화하는 프롬프트·스키마·평가셋과 Python 실험 도구 |
-
-
+| [Android](Android/README.md) | 전체 앱과 라이브러리 4개(AI 추론·색상 탐색·음악·3D 렌더링), 단위 테스트와 기기 테스트, 산책 공유 서버 |
+| [AI](AI/README.md) | 모델을 고른 이유, 실기기에서 측정한 검색 결과, 캐릭터가 잘못 답한 사례와 실제 답변 |
+| [Prompt Lab](AI/prompt_lab/) | 한국어 시간 표현을 평가하는 Python 도구와 실험에 쓴 프롬프트·스키마·평가셋 |
