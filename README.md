@@ -29,7 +29,7 @@ flowchart TD
 
 ### 기록 기반 대화
 
-“지난주 비 오던 날 어디 걸었지?”라고 물으면 지난주 산책 중 비가 온 날의 기록을 찾습니다. 처음에는 규칙으로 해석하기 어려운 시간 표현을 LLM에 맡겼습니다. 이후 수량을 따로 읽어 내고 기기에서 LinearSVC로 시간 조건을 분류하면서, 이 단계에 필요했던 LLM 호출을 없앴습니다. [모델 선택과 앱 검증](AI/README.md#시간-해석을-llm에서-linearsvc로-전환) · [기록 조회 코드](Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [시간 표현 평가셋](AI/prompt_lab/projects/temporal_resolver/data/eval.csv)
+“지난주 비 오던 날 어디 걸었지?”라고 물으면 지난주 산책 중 비가 온 날의 기록을 찾습니다. 처음에는 규칙으로 해석하기 어려운 시간 표현을 LLM에 맡겼습니다. 이후 수량을 따로 읽어 내고 기기에서 LinearSVC로 시간 조건을 분류하면서, 이 단계에 필요했던 LLM 호출을 없앴습니다. [모델 선택과 앱 검증](AI/reports/temporal-search.md) · [기록 조회 코드](Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [시간 표현 평가셋](AI/prompt_lab/projects/temporal_resolver/data/eval.csv)
 
 ### 기억 설계
 
@@ -49,7 +49,7 @@ flowchart TD
 | 최신 선호를 프롬프트에 포함 | 4/4 | 4/4 |
 | 실제 답변에서 최신 선호를 선택 | 1/4 | 1/4 |
 
-예전 선호를 프롬프트에서 모두 걸러냈는데도 최신 선호대로 답한 건 여전히 네 번 중 한 번이었습니다. 이 차이를 확인하려고 저장된 기억, 프롬프트에 담긴 기억, 캐릭터가 실제로 한 답변을 따로 기록했습니다. 모델이 두 기억의 관계를 예상과 다르게 판단한 한 조건에는 실험 전에 정해 둔 관계를 적용했습니다. [실험 설계·평가 결과](AI/README.md#선호가-바뀌었을-때) · [조건별 집계](AI/memory/relations/summary.json)
+예전 선호를 프롬프트에서 모두 걸러냈는데도 최신 선호대로 답한 건 여전히 네 번 중 한 번이었습니다. 이 차이를 확인하려고 저장된 기억, 프롬프트에 담긴 기억, 캐릭터가 실제로 한 답변을 따로 기록했습니다. 모델이 두 기억의 관계를 예상과 다르게 판단한 한 조건에는 실험 전에 정해 둔 관계를 적용했습니다. [실험 설계·평가 결과](AI/reports/preference-updates.md) · [조건별 집계](AI/memory/relations/summary.json)
 
 ## 앱 실행하기
 
