@@ -28,18 +28,6 @@ flowchart TD
     rel --> recall
 ```
 
-### 기록 기반 대화
-
-“지난주 비 오던 날 어디 걸었지?”라고 물으면 지난주 산책 중 비가 온 날의 기록을 찾습니다. 처음에는 규칙으로 해석하기 어려운 시간 표현을 LLM에 맡겼습니다. 이후 수량을 따로 읽어 내고 기기에서 LinearSVC로 시간 조건을 분류하면서, 이 단계에 필요했던 LLM 호출을 없앴습니다. [모델 선택과 앱 검증](AI/reports/temporal-search.md) · [기록 조회 코드](Android/app/src/main/java/com/example/chatagent/feature/chat/application/ChatRetrievalCoordinator.kt) · [시간 표현 평가셋](AI/prompt_lab/projects/temporal_resolver/data/eval.csv)
-
-### 기억 설계
-
-사용자가 어느 날 “이제 비가 조금 오면 우산보다 우비 쓰는게 좋아”라고 말합니다. 앱은 새로 알게 된 취향을 원래 문장과 함께 저장합니다. 다음에 비슷한 질문을 받으면 두 말을 남긴 시점과 새 취향이 예전 취향을 대체하는지 살펴 답변에 쓸 기억을 고릅니다. [사실 추출 프롬프트](Android/app/src/main/java/com/example/chatagent/feature/memory/prompt/templates/memory/memory_extraction.md) · [기억 후보 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/profile/GraphProfileProjector.kt) · [최종 컨텍스트 구성](Android/app/src/main/java/com/example/chatagent/feature/memory/retrieval/GraphMemoryRetriever.kt)
-
-### 컨텍스트 관리
-
-방금 산책 기록을 보다가 “그때 무슨 노래 들었지?”라고 물으면 ‘그때’는 방금 본 산책을 뜻합니다. 사용자가 “다른 기록”을 요청하면 앱은 전체 산책 기록을 다시 살펴봅니다. 장소나 노래가 다른 산책을 뚜렷하게 가리킬 때도 검색을 다시 할 수 있습니다. 사진을 볼 때도 “왼쪽은?”이라고 하면 같은 사진을 쓰고, 다른 이야기를 하다가 “아까 그 사진”이라고 하면 최근에 첨부한 사진으로 돌아갑니다. [기록 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/ContextSwitchDetector.kt) · [사진 전환 규칙](Android/app/src/main/java/com/example/chatagent/feature/chat/context/PhotoContextRouter.kt)
-
 
 ## 앱 실행하기
 
